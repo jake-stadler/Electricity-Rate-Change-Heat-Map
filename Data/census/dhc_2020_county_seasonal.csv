@@ -1,0 +1,3222 @@
+NAME,H5_006N,state,county
+"Madera County, California",1898,06,039
+"Marin County, California",2560,06,041
+"Mariposa County, California",1579,06,043
+"Mendocino County, California",2853,06,045
+"Merced County, California",384,06,047
+"Modoc County, California",400,06,049
+"Mono County, California",6909,06,051
+"Monterey County, California",5882,06,053
+"Napa County, California",2809,06,055
+"Nevada County, California",8467,06,057
+"Orange County, California",12539,06,059
+"Placer County, California",14574,06,061
+"Plumas County, California",5191,06,063
+"Riverside County, California",49673,06,065
+"Sacramento County, California",1870,06,067
+"San Benito County, California",109,06,069
+"San Bernardino County, California",31585,06,071
+"Alachua County, Florida",1030,12,001
+"New Castle County, Delaware",837,10,003
+"Sussex County, Delaware",35046,10,005
+"District of Columbia, District of Columbia",2820,11,001
+"Baker County, Florida",96,12,003
+"Bay County, Florida",19044,12,005
+"Bradford County, Florida",216,12,007
+"Brevard County, Florida",13907,12,009
+"Broward County, Florida",56007,12,011
+"Calhoun County, Florida",139,12,013
+"Charlotte County, Florida",17303,12,015
+"Citrus County, Florida",6485,12,017
+"Clay County, Florida",847,12,019
+"Manassas Park city, Virginia",1,51,685
+"Martinsville city, Virginia",71,51,690
+"Newport News city, Virginia",178,51,700
+"Norfolk city, Virginia",555,51,710
+"Norton city, Virginia",18,51,720
+"Petersburg city, Virginia",59,51,730
+"Poquoson city, Virginia",33,51,735
+"Portsmouth city, Virginia",107,51,740
+"Radford city, Virginia",18,51,750
+"Richmond city, Virginia",425,51,760
+"Roanoke city, Virginia",254,51,770
+"Salem city, Virginia",112,51,775
+"Staunton city, Virginia",143,51,790
+"Suffolk city, Virginia",131,51,800
+"San Diego County, California",20227,06,073
+"San Francisco County, California",4815,06,075
+"San Joaquin County, California",868,06,077
+"San Luis Obispo County, California",10038,06,079
+"San Mateo County, California",2022,06,081
+"Santa Barbara County, California",3741,06,083
+"Santa Clara County, California",3193,06,085
+"Santa Cruz County, California",5686,06,087
+"Shasta County, California",2029,06,089
+"Sierra County, California",512,06,091
+"Siskiyou County, California",1885,06,093
+"Solano County, California",631,06,095
+"Sonoma County, California",7775,06,097
+"Stanislaus County, California",555,06,099
+"Sutter County, California",157,06,101
+"Tehama County, California",720,06,103
+"Trinity County, California",1423,06,105
+"Tulare County, California",2437,06,107
+"Tuolumne County, California",7034,06,109
+"Ventura County, California",3807,06,111
+"Yolo County, California",353,06,113
+"Yuba County, California",330,06,115
+"Adams County, Colorado",383,08,001
+"Alamosa County, Colorado",160,08,003
+"Arapahoe County, Colorado",864,08,005
+"Archuleta County, Colorado",2936,08,007
+"Baca County, Colorado",73,08,009
+"Bent County, Colorado",48,08,011
+"Boulder County, Colorado",2474,08,013
+"Broomfield County, Colorado",159,08,014
+"Chaffee County, Colorado",1906,08,015
+"Cheyenne County, Colorado",23,08,017
+"Clear Creek County, Colorado",977,08,019
+"Conejos County, Colorado",678,08,021
+"Costilla County, Colorado",556,08,023
+"Crowley County, Colorado",16,08,025
+"Custer County, Colorado",1675,08,027
+"Delta County, Colorado",722,08,029
+"Denver County, Colorado",2621,08,031
+"Missoula County, Montana",1661,30,063
+"Madison County, Montana",1940,30,057
+"Meagher County, Montana",339,30,059
+"Mineral County, Montana",353,30,061
+"Musselshell County, Montana",181,30,065
+"Park County, Montana",1059,30,067
+"Petroleum County, Montana",69,30,069
+"Phillips County, Montana",187,30,071
+"Pondera County, Montana",158,30,073
+"Powder River County, Montana",124,30,075
+"Powell County, Montana",298,30,077
+"Prairie County, Montana",58,30,079
+"Ravalli County, Montana",1382,30,081
+"Richland County, Montana",109,30,083
+"Roosevelt County, Montana",62,30,085
+"Rosebud County, Montana",157,30,087
+"Sanders County, Montana",816,30,089
+"Sheridan County, Montana",102,30,091
+"Silver Bow County, Montana",300,30,093
+"Stillwater County, Montana",530,30,095
+"Sweet Grass County, Montana",223,30,097
+"Teton County, Montana",169,30,099
+"Collier County, Florida",57494,12,021
+"Columbia County, Florida",700,12,023
+"DeSoto County, Florida",1847,12,027
+"Dixie County, Florida",1990,12,029
+"Galax city, Virginia",52,51,640
+"Falls Church city, Virginia",72,51,610
+"Franklin city, Virginia",22,51,620
+"Fredericksburg city, Virginia",71,51,630
+"Hampton city, Virginia",328,51,650
+"Harrisonburg city, Virginia",45,51,660
+"Hopewell city, Virginia",12,51,670
+"Lexington city, Virginia",106,51,678
+"Lynchburg city, Virginia",246,51,680
+"Manassas city, Virginia",11,51,683
+"Jackson County, Texas",509,48,239
+"Hutchinson County, Texas",127,48,233
+"Irion County, Texas",84,48,235
+"Jack County, Texas",256,48,237
+"Jasper County, Texas",1197,48,241
+"Jeff Davis County, Texas",349,48,243
+"Jefferson County, Texas",466,48,245
+"Jim Hogg County, Texas",95,48,247
+"Jim Wells County, Texas",360,48,249
+"Otero County, New Mexico",2808,35,035
+"Quay County, New Mexico",581,35,037
+"Rio Arriba County, New Mexico",1638,35,039
+"Roosevelt County, New Mexico",36,35,041
+"Sandoval County, New Mexico",1307,35,043
+"San Juan County, New Mexico",732,35,045
+"San Miguel County, New Mexico",1651,35,047
+"Santa Fe County, New Mexico",4127,35,049
+"Sierra County, New Mexico",1217,35,051
+"Socorro County, New Mexico",165,35,053
+"Taos County, New Mexico",3258,35,055
+"Torrance County, New Mexico",192,35,057
+"Union County, New Mexico",177,35,059
+"Valencia County, New Mexico",212,35,061
+"Colfax County, New Mexico",2910,35,007
+"Catron County, New Mexico",901,35,003
+"Chaves County, New Mexico",257,35,005
+"Cibola County, New Mexico",883,35,006
+"Curry County, New Mexico",81,35,009
+"De Baca County, New Mexico",84,35,011
+"Doña Ana County, New Mexico",790,35,013
+"Eddy County, New Mexico",334,35,015
+"Grant County, New Mexico",522,35,017
+"Guadalupe County, New Mexico",97,35,019
+"Harding County, New Mexico",75,35,021
+"Hidalgo County, New Mexico",64,35,023
+"Lea County, New Mexico",151,35,025
+"Lincoln County, New Mexico",6619,35,027
+"Los Alamos County, New Mexico",91,35,028
+"Luna County, New Mexico",274,35,029
+"McKinley County, New Mexico",439,35,031
+"Mora County, New Mexico",539,35,033
+"Murray County, Georgia",127,13,213
+"Monroe County, Georgia",163,13,207
+"Montgomery County, Georgia",132,13,209
+"Morgan County, Georgia",222,13,211
+"Muscogee County, Georgia",322,13,215
+"Newton County, Georgia",284,13,217
+"Oconee County, Georgia",62,13,219
+"Oglethorpe County, Georgia",95,13,221
+"Paulding County, Georgia",111,13,223
+"Peach County, Georgia",58,13,225
+"Pickens County, Georgia",1068,13,227
+"Pierce County, Georgia",130,13,229
+"Pike County, Georgia",49,13,231
+"Polk County, Georgia",91,13,233
+"Pulaski County, Georgia",88,13,235
+"Putnam County, Georgia",3002,13,237
+"Quitman County, Georgia",459,13,239
+"Brown County, Kansas",46,20,013
+"Barber County, Kansas",206,20,007
+"Barton County, Kansas",120,20,009
+"Bourbon County, Kansas",307,20,011
+"Butler County, Kansas",180,20,015
+"Chase County, Kansas",130,20,017
+"Chautauqua County, Kansas",148,20,019
+"Cherokee County, Kansas",97,20,021
+"Cheyenne County, Kansas",88,20,023
+"Clark County, Kansas",41,20,025
+"Clay County, Kansas",62,20,027
+"Cloud County, Kansas",81,20,029
+"Coffey County, Kansas",83,20,031
+"Comanche County, Kansas",44,20,033
+"Duval County, Florida",2743,12,031
+"Escambia County, Florida",3788,12,033
+"Flagler County, Florida",3662,12,035
+"Franklin County, Florida",2498,12,037
+"Gadsden County, Florida",270,12,039
+"Gilchrist County, Florida",388,12,041
+"Glades County, Florida",1408,12,043
+"Gulf County, Florida",2106,12,045
+"Hamilton County, Florida",230,12,047
+"Hardee County, Florida",837,12,049
+"Hendry County, Florida",1192,12,051
+"Hernando County, Florida",4054,12,053
+"Highlands County, Florida",8418,12,055
+"Hillsborough County, Florida",7264,12,057
+"Holmes County, Florida",256,12,059
+"Indian River County, Florida",6995,12,061
+"Jackson County, Florida",449,12,063
+"Jefferson County, Florida",219,12,065
+"Lafayette County, Florida",243,12,067
+"Lake County, Florida",8337,12,069
+"Lee County, Florida",69007,12,071
+"Leon County, Florida",985,12,073
+"Levy County, Florida",1308,12,075
+"Liberty County, Florida",361,12,077
+"Madison County, Florida",331,12,079
+"Manatee County, Florida",23844,12,081
+"Marion County, Florida",6930,12,083
+"Martin County, Florida",7854,12,085
+"Miami-Dade County, Florida",38194,12,086
+"Monroe County, Florida",12495,12,087
+"Nassau County, Florida",2947,12,089
+"Okaloosa County, Florida",8341,12,091
+"Okeechobee County, Florida",2551,12,093
+"Orange County, Florida",7543,12,095
+"Osceola County, Florida",11817,12,097
+"Palm Beach County, Florida",57056,12,099
+"Pasco County, Florida",14914,12,101
+"Pinellas County, Florida",40936,12,103
+"Polk County, Florida",20790,12,105
+"Putnam County, Florida",2856,12,107
+"Virginia Beach city, Virginia",4135,51,810
+"Waynesboro city, Virginia",42,51,820
+"Williamsburg city, Virginia",143,51,830
+"Winchester city, Virginia",75,51,840
+"Adams County, Washington",86,53,001
+"Asotin County, Washington",176,53,003
+"Benton County, Washington",336,53,005
+"Chelan County, Washington",4977,53,007
+"Clallam County, Washington",1731,53,009
+"Clark County, Washington",788,53,011
+"Columbia County, Washington",231,53,013
+"Cowlitz County, Washington",488,53,015
+"Douglas County, Washington",1072,53,017
+"Ferry County, Washington",571,53,019
+"Franklin County, Washington",119,53,021
+"Garfield County, Washington",100,53,023
+"Grant County, Washington",2277,53,025
+"Grays Harbor County, Washington",3550,53,027
+"Island County, Washington",4082,53,029
+"Jefferson County, Washington",2370,53,031
+"King County, Washington",7545,53,033
+"Kitsap County, Washington",2281,53,035
+"Kittitas County, Washington",3713,53,037
+"Klickitat County, Washington",656,53,039
+"Lewis County, Washington",1843,53,041
+"Lincoln County, Washington",723,53,043
+"Mason County, Washington",6107,53,045
+"Okanogan County, Washington",3231,53,047
+"Pacific County, Washington",4455,53,049
+"Pend Oreille County, Washington",1710,53,051
+"Pierce County, Washington",3596,53,053
+"San Juan County, Washington",4449,53,055
+"Cameron Parish, Louisiana",158,22,023
+"Caddo Parish, Louisiana",675,22,017
+"Calcasieu Parish, Louisiana",660,22,019
+"Caldwell Parish, Louisiana",281,22,021
+"Catahoula Parish, Louisiana",396,22,025
+"Claiborne Parish, Louisiana",368,22,027
+"Concordia Parish, Louisiana",522,22,029
+"De Soto Parish, Louisiana",282,22,031
+"East Baton Rouge Parish, Louisiana",657,22,033
+"East Carroll Parish, Louisiana",61,22,035
+"East Feliciana Parish, Louisiana",223,22,037
+"Evangeline Parish, Louisiana",286,22,039
+"Franklin Parish, Louisiana",208,22,041
+"Grant Parish, Louisiana",261,22,043
+"Iberia Parish, Louisiana",275,22,045
+"Iberville Parish, Louisiana",551,22,047
+"Jackson Parish, Louisiana",222,22,049
+"Jefferson Parish, Louisiana",1927,22,051
+"Jefferson Davis Parish, Louisiana",176,22,053
+"Lafayette Parish, Louisiana",389,22,055
+"Lafourche Parish, Louisiana",379,22,057
+"LaSalle Parish, Louisiana",200,22,059
+"Lincoln Parish, Louisiana",150,22,061
+"Livingston Parish, Louisiana",594,22,063
+"Madison Parish, Louisiana",67,22,065
+"Morehouse Parish, Louisiana",174,22,067
+"Natchitoches Parish, Louisiana",688,22,069
+"Orleans Parish, Louisiana",5532,22,071
+"Ouachita Parish, Louisiana",363,22,073
+"Plaquemines Parish, Louisiana",476,22,075
+"Pointe Coupee Parish, Louisiana",882,22,077
+"Rapides Parish, Louisiana",501,22,079
+"Red River Parish, Louisiana",63,22,081
+"Richland Parish, Louisiana",161,22,083
+"Sabine Parish, Louisiana",2596,22,085
+"St. Bernard Parish, Louisiana",319,22,087
+"St. Charles Parish, Louisiana",52,22,089
+"St. Helena Parish, Louisiana",168,22,091
+"Douglas County, Georgia",106,13,097
+"Dodge County, Georgia",154,13,091
+"Dooly County, Georgia",130,13,093
+"Dougherty County, Georgia",136,13,095
+"Early County, Georgia",113,13,099
+"Echols County, Georgia",25,13,101
+"Effingham County, Georgia",126,13,103
+"Elbert County, Georgia",308,13,105
+"Emanuel County, Georgia",189,13,107
+"Evans County, Georgia",63,13,109
+"Fannin County, Georgia",4658,13,111
+"Fayette County, Georgia",182,13,113
+"Floyd County, Georgia",218,13,115
+"Forsyth County, Georgia",725,13,117
+"Franklin County, Georgia",534,13,119
+"Fulton County, Georgia",3296,13,121
+"Gilmer County, Georgia",3336,13,123
+"Glascock County, Georgia",53,13,125
+"Glynn County, Georgia",3768,13,127
+"Gordon County, Georgia",149,13,129
+"Grady County, Georgia",225,13,131
+"Greene County, Georgia",1502,13,133
+"Gwinnett County, Georgia",563,13,135
+"Habersham County, Georgia",520,13,137
+"Toole County, Montana",90,30,101
+"Treasure County, Montana",38,30,103
+"Valley County, Montana",413,30,105
+"Wheatland County, Montana",136,30,107
+"Wibaux County, Montana",24,30,109
+"Yellowstone County, Montana",491,30,111
+"Adams County, Nebraska",105,31,001
+"Antelope County, Nebraska",75,31,003
+"Arthur County, Nebraska",17,31,005
+"Banner County, Nebraska",16,31,007
+"Blaine County, Nebraska",24,31,009
+"Boone County, Nebraska",33,31,011
+"Box Butte County, Nebraska",49,31,013
+"Boyd County, Nebraska",176,31,015
+"Brown County, Nebraska",97,31,017
+"Buffalo County, Nebraska",86,31,019
+"Burt County, Nebraska",159,31,021
+"Butler County, Nebraska",233,31,023
+"Cass County, Nebraska",659,31,025
+"Cedar County, Nebraska",171,31,027
+"Chase County, Nebraska",43,31,029
+"Cherry County, Nebraska",148,31,031
+"Cheyenne County, Nebraska",72,31,033
+"Clay County, Nebraska",19,31,035
+"Colfax County, Nebraska",112,31,037
+"Cuming County, Nebraska",78,31,039
+"Custer County, Nebraska",110,31,041
+"Dakota County, Nebraska",20,31,043
+"Dawes County, Nebraska",112,31,045
+"Dawson County, Nebraska",160,31,047
+"Deuel County, Nebraska",32,31,049
+"Dixon County, Nebraska",82,31,051
+"Dodge County, Nebraska",337,31,053
+"Douglas County, Nebraska",1161,31,055
+"Dundy County, Nebraska",44,31,057
+"Kiowa County, Colorado",32,08,061
+"Kit Carson County, Colorado",62,08,063
+"Lake County, Colorado",890,08,065
+"La Plata County, Colorado",3034,08,067
+"Larimer County, Colorado",6811,08,069
+"Las Animas County, Colorado",744,08,071
+"Lincoln County, Colorado",42,08,073
+"Logan County, Colorado",69,08,075
+"Mesa County, Colorado",1023,08,077
+"Mineral County, Colorado",714,08,079
+"Moffat County, Colorado",283,08,081
+"Montezuma County, Colorado",720,08,083
+"Montrose County, Colorado",418,08,085
+"Morgan County, Colorado",232,08,087
+"Otero County, Colorado",111,08,089
+"Ouray County, Colorado",681,08,091
+"Park County, Colorado",5566,08,093
+"Phillips County, Colorado",22,08,095
+"Pitkin County, Colorado",4391,08,097
+"Prowers County, Colorado",40,08,099
+"Pueblo County, Colorado",715,08,101
+"Rio Blanco County, Colorado",244,08,103
+"Rio Grande County, Colorado",1174,08,105
+"Routt County, Colorado",4689,08,107
+"Saguache County, Colorado",523,08,109
+"San Juan County, Colorado",306,08,111
+"San Miguel County, Colorado",2308,08,113
+"Sedgwick County, Colorado",49,08,115
+"Summit County, Colorado",15337,08,117
+"Teller County, Colorado",1930,08,119
+"Adjuntas Municipio, Puerto Rico",219,72,001
+"Aguada Municipio, Puerto Rico",588,72,003
+"Aguadilla Municipio, Puerto Rico",854,72,005
+"Aguas Buenas Municipio, Puerto Rico",92,72,007
+"Aibonito Municipio, Puerto Rico",180,72,009
+"Añasco Municipio, Puerto Rico",314,72,011
+"Arecibo Municipio, Puerto Rico",629,72,013
+"Arroyo Municipio, Puerto Rico",457,72,015
+"Barceloneta Municipio, Puerto Rico",172,72,017
+"Barranquitas Municipio, Puerto Rico",168,72,019
+"Bayamón Municipio, Puerto Rico",624,72,021
+"Cabo Rojo Municipio, Puerto Rico",4036,72,023
+"Caguas Municipio, Puerto Rico",465,72,025
+"Camuy Municipio, Puerto Rico",275,72,027
+"Canóvanas Municipio, Puerto Rico",216,72,029
+"Carolina Municipio, Puerto Rico",2694,72,031
+"Cataño Municipio, Puerto Rico",63,72,033
+"Cayey Municipio, Puerto Rico",347,72,035
+"Ceiba Municipio, Puerto Rico",421,72,037
+"Ciales Municipio, Puerto Rico",165,72,039
+"Cidra Municipio, Puerto Rico",167,72,041
+"Coamo Municipio, Puerto Rico",436,72,043
+"Comerío Municipio, Puerto Rico",113,72,045
+"Corozal Municipio, Puerto Rico",202,72,047
+"Culebra Municipio, Puerto Rico",477,72,049
+"Dorado Municipio, Puerto Rico",685,72,051
+"Fajardo Municipio, Puerto Rico",1838,72,053
+"Florida Municipio, Puerto Rico",67,72,054
+"Guánica Municipio, Puerto Rico",490,72,055
+"Guayama Municipio, Puerto Rico",434,72,057
+"Guayanilla Municipio, Puerto Rico",181,72,059
+"Guaynabo Municipio, Puerto Rico",462,72,061
+"Gurabo Municipio, Puerto Rico",215,72,063
+"Hatillo Municipio, Puerto Rico",249,72,065
+"Hormigueros Municipio, Puerto Rico",134,72,067
+"Humacao Municipio, Puerto Rico",1855,72,069
+"Isabela Municipio, Puerto Rico",913,72,071
+"Jayuya Municipio, Puerto Rico",150,72,073
+"Juana Díaz Municipio, Puerto Rico",336,72,075
+"Juncos Municipio, Puerto Rico",163,72,077
+"Lajas Municipio, Puerto Rico",949,72,079
+"Lares Municipio, Puerto Rico",235,72,081
+"Las Marías Municipio, Puerto Rico",72,72,083
+"Las Piedras Municipio, Puerto Rico",166,72,085
+"Loíza Municipio, Puerto Rico",947,72,087
+"Luquillo Municipio, Puerto Rico",1809,72,089
+"Spokane County, Washington",1859,53,063
+"Skagit County, Washington",3039,53,057
+"Skamania County, Washington",753,53,059
+"Snohomish County, Washington",3339,53,061
+"Stevens County, Washington",2265,53,065
+"Thurston County, Washington",1322,53,067
+"Wahkiakum County, Washington",144,53,069
+"Walla Walla County, Washington",395,53,071
+"Whatcom County, Washington",5822,53,073
+"Whitman County, Washington",271,53,075
+"Yakima County, Washington",860,53,077
+"Barbour County, West Virginia",263,54,001
+"Berkeley County, West Virginia",924,54,003
+"Boone County, West Virginia",62,54,005
+"Braxton County, West Virginia",412,54,007
+"Brooke County, West Virginia",79,54,009
+"Cabell County, West Virginia",219,54,011
+"Calhoun County, West Virginia",143,54,013
+"Clay County, West Virginia",262,54,015
+"Doddridge County, West Virginia",214,54,017
+"Fayette County, West Virginia",381,54,019
+"Gilmer County, West Virginia",195,54,021
+"Grant County, West Virginia",443,54,023
+"Greenbrier County, West Virginia",1214,54,025
+"Hampshire County, West Virginia",1766,54,027
+"Hancock County, West Virginia",86,54,029
+"Hardy County, West Virginia",1303,54,031
+"Harrison County, West Virginia",229,54,033
+"Jackson County, West Virginia",262,54,035
+"Jefferson County, West Virginia",568,54,037
+"Kanawha County, West Virginia",561,54,039
+"Lewis County, West Virginia",240,54,041
+"Lincoln County, West Virginia",168,54,043
+"Logan County, West Virginia",103,54,045
+"McDowell County, West Virginia",236,54,047
+"Marion County, West Virginia",263,54,049
+"Marshall County, West Virginia",240,54,051
+"Mason County, West Virginia",370,54,053
+"Mercer County, West Virginia",570,54,055
+"Mineral County, West Virginia",236,54,057
+"Mingo County, West Virginia",102,54,059
+"Monongalia County, West Virginia",469,54,061
+"Monroe County, West Virginia",548,54,063
+"Sarasota County, Florida",34015,12,115
+"St. Johns County, Florida",5975,12,109
+"St. Lucie County, Florida",10525,12,111
+"Santa Rosa County, Florida",2056,12,113
+"Seminole County, Florida",1226,12,117
+"Sumter County, Florida",6575,12,119
+"Suwannee County, Florida",724,12,121
+"Taylor County, Florida",1780,12,123
+"Union County, Florida",56,12,125
+"Volusia County, Florida",21484,12,127
+"Wakulla County, Florida",843,12,129
+"Walton County, Florida",17916,12,131
+"Washington County, Florida",486,12,133
+"Appling County, Georgia",310,13,001
+"Atkinson County, Georgia",45,13,003
+"Bacon County, Georgia",52,13,005
+"Baker County, Georgia",44,13,007
+"Baldwin County, Georgia",811,13,009
+"Banks County, Georgia",81,13,011
+"Barrow County, Georgia",55,13,013
+"Bartow County, Georgia",173,13,015
+"Ben Hill County, Georgia",113,13,017
+"Berrien County, Georgia",108,13,019
+"Bibb County, Georgia",283,13,021
+"Bleckley County, Georgia",47,13,023
+"Brantley County, Georgia",402,13,025
+"Brooks County, Georgia",218,13,027
+"Bryan County, Georgia",164,13,029
+"Bulloch County, Georgia",229,13,031
+"Burke County, Georgia",181,13,033
+"Butts County, Georgia",417,13,035
+"Calhoun County, Georgia",48,13,037
+"Johnson County, Texas",292,48,251
+"Jones County, Texas",191,48,253
+"Karnes County, Texas",294,48,255
+"Kaufman County, Texas",325,48,257
+"Kendall County, Texas",600,48,259
+"Kenedy County, Texas",21,48,261
+"Kent County, Texas",129,48,263
+"Kerr County, Texas",1340,48,265
+"Kimble County, Texas",589,48,267
+"King County, Texas",37,48,269
+"Kinney County, Texas",152,48,271
+"Kleberg County, Texas",260,48,273
+"Knox County, Texas",109,48,275
+"Lamar County, Texas",307,48,277
+"Lamb County, Texas",42,48,279
+"Lampasas County, Texas",497,48,281
+"La Salle County, Texas",169,48,283
+"Lavaca County, Texas",861,48,285
+"Lee County, Texas",516,48,287
+"Leon County, Texas",1358,48,289
+"Liberty County, Texas",590,48,291
+"Limestone County, Texas",816,48,293
+"Lipscomb County, Texas",84,48,295
+"Live Oak County, Texas",996,48,297
+"Llano County, Texas",4144,48,299
+"Loving County, Texas",3,48,301
+"Lubbock County, Texas",612,48,303
+"Lynn County, Texas",51,48,305
+"McCulloch County, Texas",322,48,307
+"McLennan County, Texas",730,48,309
+"McMullen County, Texas",114,48,311
+"Madison County, Texas",292,48,313
+"Marion County, Texas",485,48,315
+"Martin County, Texas",41,48,317
+"Mason County, Texas",491,48,319
+"Matagorda County, Texas",2396,48,321
+"Maverick County, Texas",164,48,323
+"Medina County, Texas",708,48,325
+"Menard County, Texas",267,48,327
+"Midland County, Texas",363,48,329
+"Milam County, Texas",457,48,331
+"Mills County, Texas",311,48,333
+"Mitchell County, Texas",310,48,335
+"Montague County, Texas",777,48,337
+"Montgomery County, Texas",3051,48,339
+"Moore County, Texas",55,48,341
+"Morris County, Texas",158,48,343
+"Motley County, Texas",111,48,345
+"Nacogdoches County, Texas",593,48,347
+"Elbert County, Colorado",90,08,039
+"Dolores County, Colorado",279,08,033
+"Douglas County, Colorado",942,08,035
+"Eagle County, Colorado",9992,08,037
+"El Paso County, Colorado",2257,08,041
+"Fremont County, Colorado",1094,08,043
+"Garfield County, Colorado",763,08,045
+"Gilpin County, Colorado",682,08,047
+"Grand County, Colorado",8682,08,049
+"Gunnison County, Colorado",4440,08,051
+"Hinsdale County, Colorado",908,08,053
+"Huerfano County, Colorado",1092,08,055
+"Jackson County, Colorado",425,08,057
+"Jefferson County, Colorado",1921,08,059
+"Loudoun County, Virginia",651,51,107
+"King William County, Virginia",78,51,101
+"Lancaster County, Virginia",1505,51,103
+"Lee County, Virginia",269,51,105
+"Louisa County, Virginia",1623,51,109
+"Lunenburg County, Virginia",240,51,111
+"Madison County, Virginia",336,51,113
+"Mathews County, Virginia",1185,51,115
+"Mecklenburg County, Virginia",3819,51,117
+"Middlesex County, Virginia",1834,51,119
+"Montgomery County, Virginia",523,51,121
+"Nelson County, Virginia",2535,51,125
+"New Kent County, Virginia",93,51,127
+"Northampton County, Virginia",1097,51,131
+"Northumberland County, Virginia",2413,51,133
+"Nottoway County, Virginia",149,51,135
+"Orange County, Virginia",583,51,137
+"Page County, Virginia",866,51,139
+"Patrick County, Virginia",1029,51,141
+"Pittsylvania County, Virginia",936,51,143
+"Powhatan County, Virginia",82,51,145
+"Prince Edward County, Virginia",212,51,147
+"Prince George County, Virginia",47,51,149
+"Prince William County, Virginia",359,51,153
+"Pulaski County, Virginia",1094,51,155
+"Rappahannock County, Virginia",405,51,157
+"Richmond County, Virginia",329,51,159
+"Roanoke County, Virginia",244,51,161
+"Rockbridge County, Virginia",567,51,163
+"Rockingham County, Virginia",1538,51,165
+"Russell County, Virginia",148,51,167
+"Scott County, Virginia",624,51,169
+"Shenandoah County, Virginia",1615,51,171
+"Smyth County, Virginia",510,51,173
+"Southampton County, Virginia",178,51,175
+"Spotsylvania County, Virginia",854,51,177
+"Stafford County, Virginia",168,51,179
+"Surry County, Virginia",230,51,181
+"Sussex County, Virginia",157,51,183
+"Tazewell County, Virginia",330,51,185
+"Warren County, Virginia",512,51,187
+"Washington County, Virginia",685,51,191
+"Westmoreland County, Virginia",2150,51,193
+"Wise County, Virginia",189,51,195
+"Wythe County, Virginia",355,51,197
+"York County, Virginia",467,51,199
+"Alexandria city, Virginia",661,51,510
+"Bristol city, Virginia",59,51,520
+"Buena Vista city, Virginia",10,51,530
+"Charlottesville city, Virginia",251,51,540
+"Chesapeake city, Virginia",153,51,550
+"Colonial Heights city, Virginia",22,51,570
+"Kittson County, Minnesota",113,27,069
+"Jackson County, Minnesota",144,27,063
+"Kanabec County, Minnesota",847,27,065
+"McLean County, Kentucky",32,21,149
+"Lyon County, Kentucky",989,21,143
+"McCracken County, Kentucky",221,21,145
+"Calloway County, Kentucky",713,21,035
+"Bullitt County, Kentucky",115,21,029
+"Butler County, Kentucky",76,21,031
+"Caldwell County, Kentucky",156,21,033
+"Campbell County, Kentucky",286,21,037
+"Carlisle County, Kentucky",18,21,039
+"Carroll County, Kentucky",85,21,041
+"Carter County, Kentucky",129,21,043
+"Casey County, Kentucky",186,21,045
+"Christian County, Kentucky",186,21,047
+"Clark County, Kentucky",93,21,049
+"Clay County, Kentucky",129,21,051
+"Clinton County, Kentucky",280,21,053
+"Crittenden County, Kentucky",177,21,055
+"Cumberland County, Kentucky",297,21,057
+"Daviess County, Kentucky",198,21,059
+"Edmonson County, Kentucky",943,21,061
+"Elliott County, Kentucky",75,21,063
+"Estill County, Kentucky",142,21,065
+"Fayette County, Kentucky",1087,21,067
+"Fleming County, Kentucky",166,21,069
+"Floyd County, Kentucky",104,21,071
+"Franklin County, Kentucky",110,21,073
+"Fulton County, Kentucky",42,21,075
+"Gallatin County, Kentucky",174,21,077
+"Garrard County, Kentucky",148,21,079
+"Grant County, Kentucky",447,21,081
+"Graves County, Kentucky",129,21,083
+"Grayson County, Kentucky",1921,21,085
+"Green County, Kentucky",111,21,087
+"Greenup County, Kentucky",172,21,089
+"Hancock County, Kentucky",44,21,091
+"Hardin County, Kentucky",187,21,093
+"Harlan County, Kentucky",114,21,095
+"Albany County, New York",1616,36,001
+"Allegany County, New York",3745,36,003
+"Bronx County, New York",736,36,005
+"Broome County, New York",1765,36,007
+"Cattaraugus County, New York",5153,36,009
+"Cayuga County, New York",2743,36,011
+"Chautauqua County, New York",7456,36,013
+"Chemung County, New York",373,36,015
+"Chenango County, New York",2265,36,017
+"Clinton County, New York",2313,36,019
+"Columbia County, New York",3990,36,021
+"Cortland County, New York",608,36,023
+"Delaware County, New York",7874,36,025
+"Dutchess County, New York",3140,36,027
+"Erie County, New York",3768,36,029
+"Essex County, New York",7137,36,031
+"Franklin County, New York",4285,36,033
+"Fulton County, New York",3343,36,035
+"Genesee County, New York",229,36,037
+"Greene County, New York",6167,36,039
+"Hamilton County, New York",5042,36,041
+"Herkimer County, New York",4269,36,043
+"Jefferson County, New York",10005,36,045
+"Kings County, New York",3054,36,047
+"Morton County, Kansas",15,20,129
+"Mitchell County, Kansas",182,20,123
+"Montgomery County, Kansas",203,20,125
+"Morris County, Kansas",337,20,127
+"Nemaha County, Kansas",78,20,131
+"Neosho County, Kansas",80,20,133
+"Ness County, Kansas",42,20,135
+"Norton County, Kansas",77,20,137
+"Osage County, Kansas",198,20,139
+"Osborne County, Kansas",114,20,141
+"Ottawa County, Kansas",32,20,143
+"Pawnee County, Kansas",50,20,145
+"Phillips County, Kansas",125,20,147
+"Pottawatomie County, Kansas",71,20,149
+"Pratt County, Kansas",61,20,151
+"Rawlins County, Kansas",42,20,153
+"Reno County, Kansas",234,20,155
+"Republic County, Kansas",88,20,157
+"Rice County, Kansas",91,20,159
+"Riley County, Kansas",360,20,161
+"Rooks County, Kansas",110,20,163
+"Rush County, Kansas",64,20,165
+"Russell County, Kansas",168,20,167
+"Saline County, Kansas",85,20,169
+"Scott County, Kansas",24,20,171
+"Prentiss County, Mississippi",129,28,117
+"Perry County, Mississippi",163,28,111
+"Pike County, Mississippi",482,28,113
+"Pontotoc County, Mississippi",46,28,115
+"Quitman County, Mississippi",40,28,119
+"Rankin County, Mississippi",375,28,121
+"Scott County, Mississippi",69,28,123
+"Sharkey County, Mississippi",37,28,125
+"Simpson County, Mississippi",172,28,127
+"Smith County, Mississippi",129,28,129
+"Stone County, Mississippi",154,28,131
+"Sunflower County, Mississippi",59,28,133
+"Tallahatchie County, Mississippi",99,28,135
+"Tate County, Mississippi",55,28,137
+"Tippah County, Mississippi",133,28,139
+"Tishomingo County, Mississippi",1114,28,141
+"Tunica County, Mississippi",51,28,143
+"Union County, Mississippi",80,28,145
+"Walthall County, Mississippi",309,28,147
+"Warren County, Mississippi",401,28,149
+"Washington County, Mississippi",120,28,151
+"Wayne County, Mississippi",166,28,153
+"Webster County, Mississippi",109,28,155
+"Wilkinson County, Mississippi",552,28,157
+"Winston County, Mississippi",140,28,159
+"Yalobusha County, Mississippi",144,28,161
+"Yazoo County, Mississippi",133,28,163
+"Adair County, Missouri",208,29,001
+"Andrew County, Missouri",66,29,003
+"Atchison County, Missouri",50,29,005
+"Audrain County, Missouri",86,29,007
+"Barry County, Missouri",1830,29,009
+"Barton County, Missouri",73,29,011
+"Bates County, Missouri",127,29,013
+"Benton County, Missouri",4021,29,015
+"Bollinger County, Missouri",249,29,017
+"Boone County, Missouri",451,29,019
+"Buchanan County, Missouri",185,29,021
+"Butler County, Missouri",214,29,023
+"McIntosh County, Georgia",1171,13,191
+"Macon County, Georgia",136,13,193
+"Madison County, Georgia",76,13,195
+"Marion County, Georgia",101,13,197
+"Meriwether County, Georgia",121,13,199
+"Miller County, Georgia",15,13,201
+"Mitchell County, Georgia",81,13,205
+"Franklin County, Indiana",297,18,047
+"Fayette County, Indiana",64,18,041
+"Floyd County, Indiana",137,18,043
+"Fountain County, Indiana",246,18,045
+"Fulton County, Indiana",652,18,049
+"Gibson County, Indiana",77,18,051
+"Grant County, Indiana",203,18,053
+"Greene County, Indiana",237,18,055
+"Hamilton County, Indiana",843,18,057
+"Hancock County, Indiana",99,18,059
+"Harrison County, Indiana",171,18,061
+"Hendricks County, Indiana",272,18,063
+"Henry County, Indiana",100,18,065
+"Howard County, Indiana",245,18,067
+"Huntington County, Indiana",99,18,069
+"Jackson County, Indiana",144,18,071
+"Jasper County, Indiana",91,18,073
+"Jay County, Indiana",61,18,075
+"Jefferson County, Indiana",360,18,077
+"Jennings County, Indiana",125,18,079
+"Johnson County, Indiana",456,18,081
+"Knox County, Indiana",173,18,083
+"Kosciusko County, Indiana",4666,18,085
+"LaGrange County, Indiana",1491,18,087
+"Lake County, Indiana",1008,18,089
+"LaPorte County, Indiana",2499,18,091
+"Lawrence County, Indiana",249,18,093
+"Madison County, Indiana",302,18,095
+"Rabun County, Georgia",3799,13,241
+"Randolph County, Georgia",222,13,243
+"Richmond County, Georgia",447,13,245
+"Rockdale County, Georgia",136,13,247
+"Schley County, Georgia",26,13,249
+"Screven County, Georgia",146,13,251
+"Seminole County, Georgia",520,13,253
+"Spalding County, Georgia",116,13,255
+"Stephens County, Georgia",648,13,257
+"Stewart County, Georgia",167,13,259
+"Sumter County, Georgia",418,13,261
+"Talbot County, Georgia",142,13,263
+"Taliaferro County, Georgia",61,13,265
+"Tattnall County, Georgia",266,13,267
+"Taylor County, Georgia",184,13,269
+"Telfair County, Georgia",133,13,271
+"Terrell County, Georgia",51,13,273
+"Thomas County, Georgia",336,13,275
+"Tift County, Georgia",133,13,277
+"Toombs County, Georgia",192,13,279
+"Towns County, Georgia",2385,13,281
+"Treutlen County, Georgia",77,13,283
+"Troup County, Georgia",242,13,285
+"Turner County, Georgia",41,13,287
+"Twiggs County, Georgia",44,13,289
+"Union County, Georgia",3141,13,291
+"Upson County, Georgia",119,13,293
+"Walker County, Georgia",304,13,295
+"Walton County, Georgia",82,13,297
+"Ware County, Georgia",154,13,299
+"Warren County, Georgia",62,13,301
+"Washington County, Georgia",192,13,303
+"Wayne County, Georgia",206,13,305
+"Webster County, Georgia",34,13,307
+"Wheeler County, Georgia",76,13,309
+"White County, Georgia",1325,13,311
+"Whitfield County, Georgia",138,13,313
+"Wilcox County, Georgia",141,13,315
+"Wilkes County, Georgia",291,13,317
+"Wilkinson County, Georgia",117,13,319
+"Union County, Indiana",101,18,161
+"Switzerland County, Indiana",171,18,155
+"Tippecanoe County, Indiana",421,18,157
+"Tipton County, Indiana",48,18,159
+"Vanderburgh County, Indiana",316,18,163
+"Vermillion County, Indiana",70,18,165
+"Vigo County, Indiana",264,18,167
+"Wabash County, Indiana",158,18,169
+"Warren County, Indiana",56,18,171
+"Warrick County, Indiana",143,18,173
+"Washington County, Indiana",142,18,175
+"Wayne County, Indiana",190,18,177
+"Wells County, Indiana",59,18,179
+"White County, Indiana",2211,18,181
+"Whitley County, Indiana",349,18,183
+"Adair County, Iowa",44,19,001
+"Adams County, Iowa",48,19,003
+"Allamakee County, Iowa",1350,19,005
+"Appanoose County, Iowa",320,19,007
+"Audubon County, Iowa",49,19,009
+"Benton County, Iowa",125,19,011
+"Black Hawk County, Iowa",243,19,013
+"Cowley County, Kansas",123,20,035
+"Crawford County, Kansas",215,20,037
+"Decatur County, Kansas",68,20,039
+"Dickinson County, Kansas",77,20,041
+"Doniphan County, Kansas",13,20,043
+"Douglas County, Kansas",336,20,045
+"Edwards County, Kansas",36,20,047
+"Elk County, Kansas",146,20,049
+"Ellis County, Kansas",102,20,051
+"Ellsworth County, Kansas",353,20,053
+"Finney County, Kansas",43,20,055
+"Ford County, Kansas",79,20,057
+"Franklin County, Kansas",136,20,059
+"Geary County, Kansas",78,20,061
+"Gove County, Kansas",38,20,063
+"Graham County, Kansas",89,20,065
+"Grant County, Kansas",21,20,067
+"Gray County, Kansas",20,20,069
+"Greeley County, Kansas",10,20,071
+"Greenwood County, Kansas",390,20,073
+"Hamilton County, Kansas",27,20,075
+"Harper County, Kansas",113,20,077
+"Harvey County, Kansas",52,20,079
+"Haskell County, Kansas",19,20,081
+"Hodgeman County, Kansas",21,20,083
+"Jackson County, Kansas",54,20,085
+"Jefferson County, Kansas",219,20,087
+"Jewell County, Kansas",114,20,089
+"Johnson County, Kansas",896,20,091
+"Kearny County, Kansas",1,20,093
+"Kingman County, Kansas",102,20,095
+"Kiowa County, Kansas",62,20,097
+"Labette County, Kansas",68,20,099
+"Lane County, Kansas",25,20,101
+"Leavenworth County, Kansas",109,20,103
+"Lincoln County, Kansas",81,20,105
+"Linn County, Kansas",631,20,107
+"Logan County, Kansas",18,20,109
+"Lyon County, Kansas",84,20,111
+"McPherson County, Kansas",111,20,113
+"Marion County, Kansas",204,20,115
+"Marshall County, Kansas",61,20,117
+"Meade County, Kansas",39,20,119
+"Miami County, Kansas",132,20,121
+"Clark County, Illinois",233,17,023
+"Cass County, Illinois",58,17,017
+"Champaign County, Illinois",468,17,019
+"Christian County, Illinois",134,17,021
+"Clay County, Illinois",92,17,025
+"Clinton County, Illinois",460,17,027
+"Coles County, Illinois",258,17,029
+"Cook County, Illinois",12953,17,031
+"Crawford County, Illinois",114,17,033
+"Cumberland County, Illinois",121,17,035
+"DeKalb County, Illinois",162,17,037
+"De Witt County, Illinois",62,17,039
+"Douglas County, Illinois",72,17,041
+"DuPage County, Illinois",1712,17,043
+"Edgar County, Illinois",125,17,045
+"Edwards County, Illinois",51,17,047
+"Effingham County, Illinois",294,17,049
+"St. James Parish, Louisiana",36,22,093
+"St. John the Baptist Parish, Louisiana",125,22,095
+"St. Landry Parish, Louisiana",501,22,097
+"St. Martin Parish, Louisiana",809,22,099
+"St. Mary Parish, Louisiana",301,22,101
+"St. Tammany Parish, Louisiana",931,22,103
+"Tangipahoa Parish, Louisiana",477,22,105
+"Tensas Parish, Louisiana",435,22,107
+"Terrebonne Parish, Louisiana",1376,22,109
+"Union Parish, Louisiana",448,22,111
+"Vermilion Parish, Louisiana",609,22,113
+"Vernon Parish, Louisiana",252,22,115
+"Washington Parish, Louisiana",477,22,117
+"Webster Parish, Louisiana",318,22,119
+"West Baton Rouge Parish, Louisiana",60,22,121
+"West Carroll Parish, Louisiana",40,22,123
+"West Feliciana Parish, Louisiana",535,22,125
+"DeWitt County, Texas",495,48,123
+"Deaf Smith County, Texas",47,48,117
+"Delta County, Texas",55,48,119
+"Denton County, Texas",696,48,121
+"Dickens County, Texas",101,48,125
+"Dimmit County, Texas",190,48,127
+"Donley County, Texas",281,48,129
+"Duval County, Texas",201,48,131
+"Eastland County, Texas",632,48,133
+"Ector County, Texas",458,48,135
+"Edwards County, Texas",288,48,137
+"Ellis County, Texas",218,48,139
+"El Paso County, Texas",956,48,141
+"Erath County, Texas",438,48,143
+"Falls County, Texas",288,48,145
+"Fannin County, Texas",444,48,147
+"Fayette County, Texas",1603,48,149
+"Fisher County, Texas",127,48,151
+"Floyd County, Texas",104,48,153
+"Foard County, Texas",26,48,155
+"Fort Bend County, Texas",511,48,157
+"Franklin County, Texas",678,48,159
+"Freestone County, Texas",725,48,161
+"Frio County, Texas",331,48,163
+"Gaines County, Texas",56,48,165
+"Galveston County, Texas",10880,48,167
+"Garza County, Texas",197,48,169
+"Gillespie County, Texas",1516,48,171
+"Glasscock County, Texas",11,48,173
+"Goliad County, Texas",272,48,175
+"Gonzales County, Texas",500,48,177
+"Gray County, Texas",119,48,179
+"Grayson County, Texas",1660,48,181
+"Gregg County, Texas",311,48,183
+"Grimes County, Texas",672,48,185
+"Guadalupe County, Texas",1168,48,187
+"Hale County, Texas",100,48,189
+"Hall County, Texas",179,48,191
+"Hamilton County, Texas",349,48,193
+"Hansford County, Texas",24,48,195
+"Hardeman County, Texas",41,48,197
+"Hardin County, Texas",197,48,199
+"Harris County, Texas",5777,48,201
+"Harrison County, Texas",571,48,203
+"Hartley County, Texas",46,48,205
+"Limestone County, Alabama",642,01,083
+"Lauderdale County, Alabama",1023,01,077
+"Lawrence County, Alabama",211,01,079
+"Lee County, Alabama",1406,01,081
+"Lowndes County, Alabama",74,01,085
+"Macon County, Alabama",164,01,087
+"Madison County, Alabama",882,01,089
+"Marengo County, Alabama",339,01,091
+"Marion County, Alabama",198,01,093
+"Marshall County, Alabama",1118,01,095
+"Mobile County, Alabama",1970,01,097
+"Monroe County, Alabama",429,01,099
+"Montgomery County, Alabama",303,01,101
+"Morgan County, Alabama",221,01,103
+"Perry County, Alabama",130,01,105
+"Pickens County, Alabama",212,01,107
+"Pike County, Alabama",133,01,109
+"Randolph County, Alabama",1532,01,111
+"Russell County, Alabama",208,01,113
+"St. Clair County, Alabama",883,01,115
+"Shelby County, Alabama",756,01,117
+"Sumter County, Alabama",234,01,119
+"Talladega County, Alabama",910,01,121
+"Tallapoosa County, Alabama",2902,01,123
+"Tuscaloosa County, Alabama",1231,01,125
+"Walker County, Alabama",555,01,127
+"Washington County, Alabama",391,01,129
+"Wilcox County, Alabama",295,01,131
+"Winston County, Alabama",1652,01,133
+"Aleutians East Borough, Alaska",84,02,013
+"Aleutians West Census Area, Alaska",189,02,016
+"Anchorage Municipality, Alaska",1532,02,020
+"Bethel Census Area, Alaska",584,02,050
+"Bristol Bay Borough, Alaska",420,02,060
+"Chugach Census Area, Alaska",500,02,063
+"Copper River Census Area, Alaska",1172,02,066
+"Denali Borough, Alaska",551,02,068
+"Dillingham Census Area, Alaska",612,02,070
+"Fairbanks North Star Borough, Alaska",1539,02,090
+"Haines Borough, Alaska",277,02,100
+"Hoonah-Angoon Census Area, Alaska",588,02,105
+"Juneau City and Borough, Alaska",318,02,110
+"Kenai Peninsula Borough, Alaska",6202,02,122
+"Ketchikan Gateway Borough, Alaska",445,02,130
+"Kodiak Island Borough, Alaska",639,02,150
+"Hall County, Georgia",1126,13,139
+"Hancock County, Georgia",1095,13,141
+"Haralson County, Georgia",60,13,143
+"Harris County, Georgia",573,13,145
+"Hart County, Georgia",1389,13,147
+"Heard County, Georgia",46,13,149
+"Henry County, Georgia",249,13,151
+"Houston County, Georgia",306,13,153
+"Irwin County, Georgia",94,13,155
+"Jackson County, Georgia",119,13,157
+"Jasper County, Georgia",406,13,159
+"Jeff Davis County, Georgia",76,13,161
+"Jefferson County, Georgia",110,13,163
+"Jenkins County, Georgia",179,13,165
+"Johnson County, Georgia",78,13,167
+"Jones County, Georgia",98,13,169
+"Lamar County, Georgia",61,13,171
+"Lanier County, Georgia",66,13,173
+"Laurens County, Georgia",324,13,175
+"Lee County, Georgia",64,13,177
+"Liberty County, Georgia",335,13,179
+"Lincoln County, Georgia",763,13,181
+"Long County, Georgia",31,13,183
+"Lowndes County, Georgia",347,13,185
+"Lumpkin County, Georgia",457,13,187
+"McDuffie County, Georgia",87,13,189
+"Kalawao County, Hawaii",23,15,005
+"Worth County, Georgia",125,13,321
+"Hawaii County, Hawaii",8140,15,001
+"Honolulu County, Hawaii",9385,15,003
+"Kauai County, Hawaii",2638,15,007
+"Maui County, Hawaii",8748,15,009
+"Ada County, Idaho",1379,16,001
+"Adams County, Idaho",545,16,003
+"Bannock County, Idaho",434,16,005
+"Bear Lake County, Idaho",1164,16,007
+"Benewah County, Idaho",416,16,009
+"Bingham County, Idaho",147,16,011
+"Blaine County, Idaho",4325,16,013
+"Boise County, Idaho",1763,16,015
+"Bonner County, Idaho",5384,16,017
+"Bonneville County, Idaho",643,16,019
+"Boundary County, Idaho",234,16,021
+"Butte County, Idaho",54,16,023
+"Camas County, Idaho",147,16,025
+"Canyon County, Idaho",301,16,027
+"Caribou County, Idaho",243,16,029
+"Cassia County, Idaho",141,16,031
+"Clark County, Idaho",118,16,033
+"Clearwater County, Idaho",510,16,035
+"Custer County, Idaho",857,16,037
+"Elmore County, Idaho",637,16,039
+"Franklin County, Idaho",168,16,041
+"Fremont County, Idaho",3296,16,043
+"Gem County, Idaho",78,16,045
+"Gooding County, Idaho",92,16,047
+"Idaho County, Idaho",1231,16,049
+"Jefferson County, Idaho",92,16,051
+"Jerome County, Idaho",56,16,053
+"Kootenai County, Idaho",4789,16,055
+"Latah County, Idaho",251,16,057
+"Lemhi County, Idaho",599,16,059
+"Lewis County, Idaho",81,16,061
+"Lincoln County, Idaho",32,16,063
+"Madison County, Idaho",88,16,065
+"Randolph County, North Carolina",332,37,151
+"Person County, North Carolina",657,37,145
+"Pitt County, North Carolina",473,37,147
+"Manatí Municipio, Puerto Rico",322,72,091
+"Maricao Municipio, Puerto Rico",62,72,093
+"Maunabo Municipio, Puerto Rico",322,72,095
+"Morgan County, West Virginia",1267,54,065
+"Nicholas County, West Virginia",510,54,067
+"Ohio County, West Virginia",180,54,069
+"Pendleton County, West Virginia",548,54,071
+"Pleasants County, West Virginia",69,54,073
+"Pocahontas County, West Virginia",1891,54,075
+"Preston County, West Virginia",876,54,077
+"Putnam County, West Virginia",179,54,079
+"Raleigh County, West Virginia",517,54,081
+"Randolph County, West Virginia",808,54,083
+"Ritchie County, West Virginia",109,54,085
+"Roane County, West Virginia",305,54,087
+"Camden County, Georgia",604,13,039
+"Candler County, Georgia",111,13,043
+"Carroll County, Georgia",289,13,045
+"Catoosa County, Georgia",84,13,047
+"Charlton County, Georgia",109,13,049
+"Chatham County, Georgia",2976,13,051
+"Chattahoochee County, Georgia",25,13,053
+"Chattooga County, Georgia",135,13,055
+"Cherokee County, Georgia",445,13,057
+"Clarke County, Georgia",577,13,059
+"Clay County, Georgia",414,13,061
+"Clayton County, Georgia",171,13,063
+"Clinch County, Georgia",54,13,065
+"Cobb County, Georgia",767,13,067
+"Coffee County, Georgia",157,13,069
+"Colquitt County, Georgia",171,13,071
+"Columbia County, Georgia",385,13,073
+"Cook County, Georgia",88,13,075
+"Coweta County, Georgia",220,13,077
+"Crawford County, Georgia",50,13,079
+"Crisp County, Georgia",426,13,081
+"Dade County, Georgia",257,13,083
+"Dawson County, Georgia",1033,13,085
+"Decatur County, Georgia",304,13,087
+"DeKalb County, Georgia",853,13,089
+"Nueces County, Texas",6129,48,355
+"Navarro County, Texas",729,48,349
+"Newton County, Texas",661,48,351
+"Nolan County, Texas",163,48,353
+"Ochiltree County, Texas",36,48,357
+"Oldham County, Texas",23,48,359
+"Orange County, Texas",107,48,361
+"Palo Pinto County, Texas",2508,48,363
+"Panola County, Texas",388,48,365
+"Parker County, Texas",722,48,367
+"Parmer County, Texas",21,48,369
+"Pecos County, Texas",145,48,371
+"Polk County, Texas",3049,48,373
+"Potter County, Texas",246,48,375
+"Presidio County, Texas",302,48,377
+"Rains County, Texas",431,48,379
+"Randall County, Texas",410,48,381
+"Reagan County, Texas",40,48,383
+"Real County, Texas",395,48,385
+"Red River County, Texas",269,48,387
+"Reeves County, Texas",144,48,389
+"Refugio County, Texas",204,48,391
+"Roberts County, Texas",22,48,393
+"Robertson County, Texas",808,48,395
+"Rockwall County, Texas",105,48,397
+"Runnels County, Texas",177,48,399
+"Rusk County, Texas",724,48,401
+"Sabine County, Texas",2425,48,403
+"San Augustine County, Texas",925,48,405
+"San Jacinto County, Texas",1878,48,407
+"San Patricio County, Texas",960,48,409
+"San Saba County, Texas",358,48,411
+"Schleicher County, Texas",122,48,413
+"Scurry County, Texas",124,48,415
+"Shackelford County, Texas",118,48,417
+"Shelby County, Texas",643,48,419
+"Sherman County, Texas",31,48,421
+"Smith County, Texas",1158,48,423
+"Somervell County, Texas",204,48,425
+"Starr County, Texas",562,48,427
+"Stephens County, Texas",556,48,429
+"Sterling County, Texas",39,48,431
+"Stonewall County, Texas",110,48,433
+"Sutton County, Texas",152,48,435
+"Swisher County, Texas",35,48,437
+"Tarrant County, Texas",1791,48,439
+"Minidoka County, Idaho",71,16,067
+"Nez Perce County, Idaho",284,16,069
+"Oneida County, Idaho",151,16,071
+"Owyhee County, Idaho",187,16,073
+"Payette County, Idaho",57,16,075
+"Power County, Idaho",50,16,077
+"Washington County, Colorado",42,08,121
+"Weld County, Colorado",406,08,123
+"Yuma County, Colorado",71,08,125
+"Fairfield County, Connecticut",5086,09,001
+"Hartford County, Connecticut",2224,09,003
+"Litchfield County, Connecticut",5195,09,005
+"Middlesex County, Connecticut",4018,09,007
+"New Haven County, Connecticut",4221,09,009
+"New London County, Connecticut",5628,09,011
+"Tolland County, Connecticut",923,09,013
+"Windham County, Connecticut",965,09,015
+"Kent County, Delaware",475,10,001
+"Roseau County, Minnesota",254,27,135
+"St. Louis County, Minnesota",10875,27,137
+"Scott County, Minnesota",408,27,139
+"Sherburne County, Minnesota",815,27,141
+"Sibley County, Minnesota",59,27,143
+"Stearns County, Minnesota",2336,27,145
+"Steele County, Minnesota",115,27,147
+"Stevens County, Minnesota",114,27,149
+"Swift County, Minnesota",144,27,151
+"Todd County, Minnesota",2156,27,153
+"Traverse County, Minnesota",212,27,155
+"Wabasha County, Minnesota",713,27,157
+"Wadena County, Minnesota",579,27,159
+"Waseca County, Minnesota",124,27,161
+"Washington County, Minnesota",1307,27,163
+"Watonwan County, Minnesota",73,27,165
+"Wilkin County, Minnesota",37,27,167
+"Winona County, Minnesota",295,27,169
+"Wright County, Minnesota",2286,27,171
+"Yellow Medicine County, Minnesota",81,27,173
+"Covington city, Virginia",52,51,580
+"Danville city, Virginia",159,51,590
+"Emporia city, Virginia",22,51,595
+"Fairfax city, Virginia",25,51,600
+"Pottawatomie County, Oklahoma",219,40,125
+"Payne County, Oklahoma",464,40,119
+"Pittsburg County, Oklahoma",2070,40,121
+"Pontotoc County, Oklahoma",119,40,123
+"Pushmataha County, Oklahoma",551,40,127
+"Roger Mills County, Oklahoma",118,40,129
+"Rogers County, Oklahoma",189,40,131
+"Seminole County, Oklahoma",163,40,133
+"Sequoyah County, Oklahoma",773,40,135
+"Stephens County, Oklahoma",316,40,137
+"Texas County, Oklahoma",69,40,139
+"Tillman County, Oklahoma",86,40,141
+"Tulsa County, Oklahoma",1009,40,143
+"Wagoner County, Oklahoma",436,40,145
+"Washington County, Oklahoma",135,40,147
+"Washita County, Oklahoma",40,40,149
+"Woods County, Oklahoma",180,40,151
+"Woodward County, Oklahoma",140,40,153
+"Baker County, Oregon",816,41,001
+"Benton County, Oregon",334,41,003
+"Clackamas County, Oregon",2864,41,005
+"Clatsop County, Oregon",4128,41,007
+"Columbia County, Oregon",237,41,009
+"Coos County, Oregon",1515,41,011
+"Crook County, Oregon",579,41,013
+"Curry County, Oregon",1171,41,015
+"Deschutes County, Oregon",9479,41,017
+"Douglas County, Oregon",961,41,019
+"Gilliam County, Oregon",92,41,021
+"Grant County, Oregon",467,41,023
+"Harney County, Oregon",179,41,025
+"Hood River County, Oregon",568,41,027
+"Jackson County, Oregon",1292,41,029
+"Jefferson County, Oregon",1114,41,031
+"Josephine County, Oregon",552,41,033
+"Klamath County, Oregon",1624,41,035
+"Lake County, Oregon",345,41,037
+"Lane County, Oregon",2670,41,039
+"Lincoln County, Oregon",7142,41,041
+"Linn County, Oregon",426,41,043
+"Malheur County, Oregon",234,41,045
+"Marion County, Oregon",995,41,047
+"Morrow County, Oregon",197,41,049
+"Multnomah County, Oregon",3210,41,051
+"Polk County, Oregon",169,41,053
+"Sherman County, Oregon",22,41,055
+"Tillamook County, Oregon",6050,41,057
+"Umatilla County, Oregon",997,41,059
+"Union County, Oregon",181,41,061
+"Wallowa County, Oregon",740,41,063
+"Wasco County, Oregon",734,41,065
+"Washington County, Oregon",809,41,067
+"Wheeler County, Oregon",179,41,069
+"Yamhill County, Oregon",371,41,071
+"Adams County, Pennsylvania",862,42,001
+"Allegheny County, Pennsylvania",3006,42,003
+"Armstrong County, Pennsylvania",1170,42,005
+"Reynolds County, Missouri",618,29,179
+"Ralls County, Missouri",608,29,173
+"Randolph County, Missouri",180,29,175
+"Ray County, Missouri",69,29,177
+"Ripley County, Missouri",149,29,181
+"St. Charles County, Missouri",655,29,183
+"St. Clair County, Missouri",812,29,185
+"Ste. Genevieve County, Missouri",629,29,186
+"St. Francois County, Missouri",1507,29,187
+"St. Louis County, Missouri",1890,29,189
+"Saline County, Missouri",146,29,195
+"Schuyler County, Missouri",42,29,197
+"Scotland County, Missouri",95,29,199
+"Scott County, Missouri",74,29,201
+"Shannon County, Missouri",170,29,203
+"Shelby County, Missouri",134,29,205
+"Stoddard County, Missouri",116,29,207
+"Stone County, Missouri",4803,29,209
+"Sullivan County, Missouri",85,29,211
+"Taney County, Missouri",3677,29,213
+"Texas County, Missouri",250,29,215
+"Vernon County, Missouri",131,29,217
+"Warren County, Missouri",838,29,219
+"Washington County, Missouri",704,29,221
+"Wayne County, Missouri",666,29,223
+"Webster County, Missouri",106,29,225
+"Worth County, Missouri",52,29,227
+"Wright County, Missouri",147,29,229
+"St. Louis city, Missouri",1142,29,510
+"Beaverhead County, Montana",443,30,001
+"Big Horn County, Montana",211,30,003
+"Blaine County, Montana",47,30,005
+"Broadwater County, Montana",186,30,007
+"Carbon County, Montana",1216,30,009
+"Carter County, Montana",107,30,011
+"Cascade County, Montana",1196,30,013
+"Chouteau County, Montana",166,30,015
+"Custer County, Montana",176,30,017
+"Daniels County, Montana",93,30,019
+"Dawson County, Montana",93,30,021
+"Deer Lodge County, Montana",632,30,023
+"Fallon County, Montana",60,30,025
+"Fergus County, Montana",333,30,027
+"Flathead County, Montana",4901,30,029
+"Gallatin County, Montana",3029,30,031
+"Garfield County, Montana",211,30,033
+"Kandiyohi County, Minnesota",1746,27,067
+"Koochiching County, Minnesota",1224,27,071
+"Lac qui Parle County, Minnesota",119,27,073
+"Lake County, Minnesota",2086,27,075
+"Lake of the Woods County, Minnesota",1444,27,077
+"Le Sueur County, Minnesota",934,27,079
+"Lincoln County, Minnesota",237,27,081
+"Lyon County, Minnesota",85,27,083
+"McLeod County, Minnesota",128,27,085
+"Mahnomen County, Minnesota",412,27,087
+"Marshall County, Minnesota",183,27,089
+"Martin County, Minnesota",176,27,091
+"Meeker County, Minnesota",850,27,093
+"Mille Lacs County, Minnesota",1547,27,095
+"Morrison County, Minnesota",1686,27,097
+"Mower County, Minnesota",89,27,099
+"Murray County, Minnesota",496,27,101
+"Nicollet County, Minnesota",67,27,103
+"Nobles County, Minnesota",71,27,105
+"Norman County, Minnesota",66,27,107
+"Olmsted County, Minnesota",592,27,109
+"Otter Tail County, Minnesota",9596,27,111
+"Pennington County, Minnesota",97,27,113
+"Pine County, Minnesota",4680,27,115
+"Pipestone County, Minnesota",30,27,117
+"Polk County, Minnesota",998,27,119
+"Pope County, Minnesota",1173,27,121
+"Ramsey County, Minnesota",1048,27,123
+"Red Lake County, Minnesota",45,27,125
+"Redwood County, Minnesota",84,27,127
+"Renville County, Minnesota",118,27,129
+"Rice County, Minnesota",664,27,131
+"Rock County, Minnesota",38,27,133
+"McCreary County, Kentucky",142,21,147
+"Madison County, Kentucky",163,21,151
+"Magoffin County, Kentucky",50,21,153
+"Marion County, Kentucky",64,21,155
+"Marshall County, Kentucky",1616,21,157
+"Martin County, Kentucky",43,21,159
+"Mason County, Kentucky",120,21,161
+"Meade County, Kentucky",132,21,163
+"Menifee County, Kentucky",465,21,165
+"Mercer County, Kentucky",384,21,167
+"Metcalfe County, Kentucky",68,21,169
+"Monroe County, Kentucky",96,21,171
+"Montgomery County, Kentucky",73,21,173
+"Morgan County, Kentucky",197,21,175
+"Muhlenberg County, Kentucky",191,21,177
+"Nelson County, Kentucky",191,21,179
+"Nicholas County, Kentucky",56,21,181
+"Ohio County, Kentucky",94,21,183
+"Oldham County, Kentucky",214,21,185
+"Owen County, Kentucky",468,21,187
+"Owsley County, Kentucky",52,21,189
+"Pendleton County, Kentucky",164,21,191
+"Perry County, Kentucky",119,21,193
+"Pike County, Kentucky",325,21,195
+"Powell County, Kentucky",51,21,197
+"Pulaski County, Kentucky",2250,21,199
+"Robertson County, Kentucky",52,21,201
+"Rockcastle County, Kentucky",84,21,203
+"Rowan County, Kentucky",160,21,205
+"Russell County, Kentucky",1712,21,207
+"Scott County, Kentucky",171,21,209
+"Shelby County, Kentucky",143,21,211
+"Simpson County, Kentucky",39,21,213
+"Spencer County, Kentucky",43,21,215
+"Taylor County, Kentucky",121,21,217
+"Todd County, Kentucky",53,21,219
+"Trigg County, Kentucky",1080,21,221
+"Trimble County, Kentucky",129,21,223
+"Union County, Kentucky",32,21,225
+"Warren County, Kentucky",217,21,227
+"Washington County, Kentucky",112,21,229
+"Wayne County, Kentucky",1235,21,231
+"Webster County, Kentucky",57,21,233
+"Whitley County, Kentucky",172,21,235
+"Wolfe County, Kentucky",46,21,237
+"Woodford County, Kentucky",116,21,239
+"Acadia Parish, Louisiana",158,22,001
+"Allen Parish, Louisiana",178,22,003
+"Ascension Parish, Louisiana",158,22,005
+"Assumption Parish, Louisiana",499,22,007
+"Avoyelles Parish, Louisiana",633,22,009
+"Beauregard Parish, Louisiana",272,22,011
+"Bienville Parish, Louisiana",260,22,013
+"Bossier Parish, Louisiana",365,22,015
+"Harrison County, Kentucky",104,21,097
+"Hart County, Kentucky",392,21,099
+"Henderson County, Kentucky",93,21,101
+"Henry County, Kentucky",67,21,103
+"Hickman County, Kentucky",14,21,105
+"Hopkins County, Kentucky",131,21,107
+"Jackson County, Kentucky",135,21,109
+"Jefferson County, Kentucky",1537,21,111
+"Jessamine County, Kentucky",115,21,113
+"Johnson County, Kentucky",54,21,115
+"Yukon-Koyukuk Census Area, Alaska",1200,02,290
+"Wrangell City and Borough, Alaska",251,02,275
+"Yakutat City and Borough, Alaska",137,02,282
+"Apache County, Arizona",3528,04,001
+"Cochise County, Arizona",1779,04,003
+"Coconino County, Arizona",12844,04,005
+"Gila County, Arizona",7090,04,007
+"Graham County, Arizona",239,04,009
+"Greenlee County, Arizona",146,04,011
+"La Paz County, Arizona",4941,04,012
+"Maricopa County, Arizona",64992,04,013
+"Mohave County, Arizona",18158,04,015
+"Navajo County, Arizona",14659,04,017
+"Pima County, Arizona",13285,04,019
+"Pinal County, Arizona",15755,04,021
+"Santa Cruz County, Arizona",691,04,023
+"Yavapai County, Arizona",8888,04,025
+"Yuma County, Arizona",15834,04,027
+"Arkansas County, Arkansas",320,05,001
+"Ashley County, Arkansas",153,05,003
+"Baxter County, Arkansas",2075,05,005
+"Benton County, Arkansas",2119,05,007
+"Boone County, Arkansas",385,05,009
+"Bradley County, Arkansas",124,05,011
+"Calhoun County, Arkansas",71,05,013
+"Carroll County, Arkansas",867,05,015
+"Chicot County, Arkansas",227,05,017
+"Clark County, Arkansas",156,05,019
+"Clay County, Arkansas",211,05,021
+"Cleburne County, Arkansas",3196,05,023
+"Cleveland County, Arkansas",83,05,025
+"Columbia County, Arkansas",219,05,027
+"Conway County, Arkansas",159,05,029
+"Craighead County, Arkansas",165,05,031
+"Crawford County, Arkansas",307,05,033
+"Crittenden County, Arkansas",214,05,035
+"Cross County, Arkansas",74,05,037
+"Dallas County, Arkansas",100,05,039
+"Desha County, Arkansas",109,05,041
+"Drew County, Arkansas",84,05,043
+"Faulkner County, Arkansas",247,05,045
+"Franklin County, Arkansas",154,05,047
+"Fulton County, Arkansas",463,05,049
+"Garland County, Arkansas",4248,05,051
+"Grant County, Arkansas",46,05,053
+"Greene County, Arkansas",91,05,055
+"Autauga County, Alabama",247,01,001
+"Baldwin County, Alabama",18445,01,003
+"Barbour County, Alabama",495,01,005
+"Bibb County, Alabama",114,01,007
+"Blount County, Alabama",243,01,009
+"Bullock County, Alabama",77,01,011
+"Butler County, Alabama",189,01,013
+"Calhoun County, Alabama",301,01,015
+"Chambers County, Alabama",233,01,017
+"Cherokee County, Alabama",2723,01,019
+"Chilton County, Alabama",453,01,021
+"Choctaw County, Alabama",301,01,023
+"Clarke County, Alabama",363,01,025
+"Clay County, Alabama",215,01,027
+"Cleburne County, Alabama",104,01,029
+"Coffee County, Alabama",223,01,031
+"Colbert County, Alabama",591,01,033
+"Conecuh County, Alabama",292,01,035
+"Coosa County, Alabama",729,01,037
+"Covington County, Alabama",738,01,039
+"Crenshaw County, Alabama",93,01,041
+"Cullman County, Alabama",1522,01,043
+"Dale County, Alabama",125,01,045
+"Dallas County, Alabama",352,01,047
+"DeKalb County, Alabama",662,01,049
+"Elmore County, Alabama",1751,01,051
+"Escambia County, Alabama",220,01,053
+"Etowah County, Alabama",375,01,055
+"Fayette County, Alabama",157,01,057
+"Franklin County, Alabama",349,01,059
+"Geneva County, Alabama",162,01,061
+"Greene County, Alabama",285,01,063
+"Hale County, Alabama",274,01,065
+"Henry County, Alabama",645,01,067
+"Houston County, Alabama",235,01,069
+"Jackson County, Alabama",574,01,071
+"Jefferson County, Alabama",1306,01,073
+"Lamar County, Alabama",127,01,075
+"Rutland County, Vermont",4805,50,021
+"Lamoille County, Vermont",1976,50,015
+"Orange County, Vermont",1671,50,017
+"Orleans County, Vermont",3626,50,019
+"Washington County, Vermont",2993,50,023
+"Windham County, Vermont",7849,50,025
+"Windsor County, Vermont",6611,50,027
+"Accomack County, Virginia",5096,51,001
+"Albemarle County, Virginia",923,51,003
+"Alleghany County, Virginia",334,51,005
+"Amelia County, Virginia",79,51,007
+"Amherst County, Virginia",335,51,009
+"Appomattox County, Virginia",134,51,011
+"Arlington County, Virginia",808,51,013
+"Augusta County, Virginia",602,51,015
+"Bath County, Virginia",842,51,017
+"Bedford County, Virginia",2225,51,019
+"Bland County, Virginia",252,51,021
+"Botetourt County, Virginia",386,51,023
+"Brunswick County, Virginia",758,51,025
+"Buchanan County, Virginia",132,51,027
+"Buckingham County, Virginia",317,51,029
+"Campbell County, Virginia",228,51,031
+"Caroline County, Virginia",257,51,033
+"Carroll County, Virginia",2006,51,035
+"Charles City County, Virginia",57,51,036
+"Charlotte County, Virginia",234,51,037
+"Chesterfield County, Virginia",299,51,041
+"Clarke County, Virginia",192,51,043
+"Craig County, Virginia",236,51,045
+"Culpeper County, Virginia",203,51,047
+"Cumberland County, Virginia",217,51,049
+"Dickenson County, Virginia",148,51,051
+"Dinwiddie County, Virginia",81,51,053
+"Essex County, Virginia",634,51,057
+"Fairfax County, Virginia",1407,51,059
+"Sedgwick County, Kansas",535,20,173
+"Seward County, Kansas",33,20,175
+"Shawnee County, Kansas",284,20,177
+"Sheridan County, Kansas",28,20,179
+"Sherman County, Kansas",33,20,181
+"Smith County, Kansas",107,20,183
+"Stafford County, Kansas",71,20,185
+"Stanton County, Kansas",13,20,187
+"Stevens County, Kansas",29,20,189
+"Sumner County, Kansas",141,20,191
+"Thomas County, Kansas",28,20,193
+"Trego County, Kansas",125,20,195
+"Wabaunsee County, Kansas",190,20,197
+"Wallace County, Kansas",19,20,199
+"Washington County, Kansas",61,20,201
+"Wichita County, Kansas",18,20,203
+"Wilson County, Kansas",115,20,205
+"Woodson County, Kansas",171,20,207
+"Wyandotte County, Kansas",222,20,209
+"Adair County, Kentucky",328,21,001
+"Allen County, Kentucky",356,21,003
+"Anderson County, Kentucky",122,21,005
+"Ballard County, Kentucky",36,21,007
+"Barren County, Kentucky",430,21,009
+"Bath County, Kentucky",99,21,011
+"Bell County, Kentucky",93,21,013
+"Boone County, Kentucky",252,21,015
+"Bourbon County, Kentucky",131,21,017
+"Boyd County, Kentucky",118,21,019
+"Boyle County, Kentucky",163,21,021
+"Bracken County, Kentucky",149,21,023
+"Breathitt County, Kentucky",64,21,025
+"Breckinridge County, Kentucky",1720,21,027
+"Mountrail County, North Dakota",419,38,061
+"McLean County, North Dakota",951,38,055
+"Mercer County, North Dakota",472,38,057
+"Morton County, North Dakota",162,38,059
+"Nelson County, North Dakota",127,38,063
+"Oliver County, North Dakota",31,38,065
+"Pembina County, North Dakota",106,38,067
+"Pierce County, North Dakota",59,38,069
+"Ramsey County, North Dakota",278,38,071
+"Ransom County, North Dakota",65,38,073
+"Renville County, North Dakota",119,38,075
+"Richland County, North Dakota",85,38,077
+"Rolette County, North Dakota",46,38,079
+"Sargent County, North Dakota",40,38,081
+"Sheridan County, North Dakota",74,38,083
+"Sioux County, North Dakota",15,38,085
+"Slope County, North Dakota",35,38,087
+"Stark County, North Dakota",126,38,089
+"Steele County, North Dakota",168,38,091
+"Stutsman County, North Dakota",303,38,093
+"Towner County, North Dakota",117,38,095
+"Traill County, North Dakota",52,38,097
+"Walsh County, North Dakota",122,38,099
+"Ward County, North Dakota",354,38,101
+"Wells County, North Dakota",128,38,103
+"Williams County, North Dakota",426,38,105
+"Adams County, Ohio",427,39,001
+"Allen County, Ohio",256,39,003
+"Ashland County, Ohio",411,39,005
+"Ashtabula County, Ohio",3447,39,007
+"Athens County, Ohio",420,39,009
+"Auglaize County, Ohio",242,39,011
+"Belmont County, Ohio",640,39,013
+"Brown County, Ohio",729,39,015
+"Butler County, Ohio",556,39,017
+"Carroll County, Ohio",1411,39,019
+"Champaign County, Ohio",107,39,021
+"Clark County, Ohio",272,39,023
+"Clermont County, Ohio",390,39,025
+"Clinton County, Ohio",98,39,027
+"Columbiana County, Ohio",573,39,029
+"Coshocton County, Ohio",432,39,031
+"Crawford County, Ohio",92,39,033
+"Cuyahoga County, Ohio",2783,39,035
+"Darke County, Ohio",145,39,037
+"Defiance County, Ohio",110,39,039
+"Delaware County, Ohio",477,39,041
+"Erie County, Ohio",3165,39,043
+"Fairfield County, Ohio",718,39,045
+"Caldwell County, Missouri",206,29,025
+"Callaway County, Missouri",474,29,027
+"Camden County, Missouri",18378,29,029
+"Cape Girardeau County, Missouri",225,29,031
+"Carroll County, Missouri",124,29,033
+"Carter County, Missouri",242,29,035
+"Cass County, Missouri",230,29,037
+"Cedar County, Missouri",517,29,039
+"Chariton County, Missouri",214,29,041
+"Christian County, Missouri",194,29,043
+"Clark County, Missouri",157,29,045
+"Clay County, Missouri",198,29,047
+"Clinton County, Missouri",87,29,049
+"Cole County, Missouri",341,29,051
+"Cooper County, Missouri",114,29,053
+"Crawford County, Missouri",1071,29,055
+"Dade County, Missouri",184,29,057
+"Kenton County, Kentucky",341,21,117
+"Knott County, Kentucky",106,21,119
+"Knox County, Kentucky",88,21,121
+"Larue County, Kentucky",56,21,123
+"Laurel County, Kentucky",328,21,125
+"Lawrence County, Kentucky",270,21,127
+"Lee County, Kentucky",98,21,129
+"Leslie County, Kentucky",57,21,131
+"Letcher County, Kentucky",142,21,133
+"Lewis County, Kentucky",202,21,135
+"Lincoln County, Kentucky",78,21,137
+"Livingston County, Kentucky",255,21,139
+"Logan County, Kentucky",423,21,141
+"St. Joseph County, Indiana",1501,18,141
+"Scott County, Indiana",72,18,143
+"Shelby County, Indiana",147,18,145
+"Spencer County, Indiana",156,18,147
+"Starke County, Indiana",1122,18,149
+"Steuben County, Indiana",4016,18,151
+"Sullivan County, Indiana",166,18,153
+"Antrim County, Michigan",6318,26,009
+"Alger County, Michigan",2037,26,003
+"Allegan County, Michigan",3955,26,005
+"Alpena County, Michigan",1635,26,007
+"Arenac County, Michigan",2277,26,011
+"Baraga County, Michigan",1158,26,013
+"Barry County, Michigan",2121,26,015
+"Bay County, Michigan",557,26,017
+"Benzie County, Michigan",3645,26,019
+"Berrien County, Michigan",7543,26,021
+"Branch County, Michigan",2668,26,023
+"Calhoun County, Michigan",603,26,025
+"Cass County, Michigan",3173,26,027
+"Charlevoix County, Michigan",5039,26,029
+"Cheboygan County, Michigan",5212,26,031
+"Chippewa County, Michigan",4940,26,033
+"Clare County, Michigan",7126,26,035
+"Clinton County, Michigan",288,26,037
+"Crawford County, Michigan",3896,26,039
+"Delta County, Michigan",2186,26,041
+"Dickinson County, Michigan",1489,26,043
+"Eaton County, Michigan",345,26,045
+"Emmet County, Michigan",5540,26,047
+"Genesee County, Michigan",1267,26,049
+"Gladwin County, Michigan",4947,26,051
+"Gogebic County, Michigan",2342,26,053
+"Grand Traverse County, Michigan",3810,26,055
+"Gratiot County, Michigan",197,26,057
+"Hillsdale County, Michigan",1957,26,059
+"Houghton County, Michigan",2508,26,061
+"Huron County, Michigan",4967,26,063
+"Ingham County, Michigan",593,26,065
+"Boone County, Iowa",89,19,015
+"Bremer County, Iowa",96,19,017
+"Buchanan County, Iowa",146,19,019
+"Buena Vista County, Iowa",123,19,021
+"Butler County, Iowa",73,19,023
+"Calhoun County, Iowa",227,19,025
+"Carroll County, Iowa",101,19,027
+"Cass County, Iowa",72,19,029
+"Cedar County, Iowa",57,19,031
+"Cerro Gordo County, Iowa",1417,19,033
+"Cherokee County, Iowa",56,19,035
+"Chickasaw County, Iowa",63,19,037
+"Clarke County, Iowa",55,19,039
+"Clay County, Iowa",128,19,041
+"Clayton County, Iowa",806,19,043
+"Clinton County, Iowa",141,19,045
+"Crawford County, Iowa",55,19,047
+"Dallas County, Iowa",241,19,049
+"Davis County, Iowa",59,19,051
+"Decatur County, Iowa",150,19,053
+"Delaware County, Iowa",528,19,055
+"Des Moines County, Iowa",205,19,057
+"Dickinson County, Iowa",4887,19,059
+"Dubuque County, Iowa",280,19,061
+"Emmet County, Iowa",93,19,063
+"Fayette County, Iowa",217,19,065
+"Floyd County, Iowa",85,19,067
+"Franklin County, Iowa",64,19,069
+"Fremont County, Iowa",39,19,071
+"Greene County, Iowa",49,19,073
+"Grundy County, Iowa",41,19,075
+"Guthrie County, Iowa",661,19,077
+"Hamilton County, Iowa",79,19,079
+"Hancock County, Iowa",63,19,081
+"Hardin County, Iowa",105,19,083
+"Harrison County, Iowa",125,19,085
+"Walker County, Texas",842,48,471
+"Val Verde County, Texas",889,48,465
+"Van Zandt County, Texas",794,48,467
+"Victoria County, Texas",366,48,469
+"Waller County, Texas",347,48,473
+"Ward County, Texas",55,48,475
+"Washington County, Texas",1290,48,477
+"Webb County, Texas",664,48,479
+"Wharton County, Texas",220,48,481
+"Wheeler County, Texas",88,48,483
+"Wichita County, Texas",150,48,485
+"Wilbarger County, Texas",66,48,487
+"Willacy County, Texas",392,48,489
+"Williamson County, Texas",682,48,491
+"Wilson County, Texas",287,48,493
+"Winkler County, Texas",64,48,495
+"Wise County, Texas",656,48,497
+"Wood County, Texas",1684,48,499
+"Yoakum County, Texas",28,48,501
+"Young County, Texas",259,48,503
+"Zapata County, Texas",657,48,505
+"Zavala County, Texas",82,48,507
+"Beaver County, Utah",326,49,001
+"Box Elder County, Utah",188,49,003
+"Cache County, Utah",615,49,005
+"Carbon County, Utah",570,49,007
+"Fayette County, Illinois",155,17,051
+"Ford County, Illinois",46,17,053
+"Franklin County, Illinois",214,17,055
+"Fulton County, Illinois",232,17,057
+"Gallatin County, Illinois",37,17,059
+"Greene County, Illinois",108,17,061
+"Grundy County, Illinois",185,17,063
+"Hamilton County, Illinois",88,17,065
+"Hancock County, Illinois",343,17,067
+"Hardin County, Illinois",234,17,069
+"Henderson County, Illinois",216,17,071
+"Henry County, Illinois",216,17,073
+"Iroquois County, Illinois",349,17,075
+"Jackson County, Illinois",330,17,077
+"Jasper County, Illinois",71,17,079
+"Jefferson County, Illinois",165,17,081
+"Jersey County, Illinois",330,17,083
+"Jo Daviess County, Illinois",2583,17,085
+"Johnson County, Illinois",461,17,087
+"Kane County, Illinois",817,17,089
+"Kankakee County, Illinois",389,17,091
+"Kendall County, Illinois",101,17,093
+"Knox County, Illinois",721,17,095
+"Lake County, Illinois",3606,17,097
+"LaSalle County, Illinois",760,17,099
+"Lawrence County, Illinois",84,17,101
+"Lee County, Illinois",267,17,103
+"Livingston County, Illinois",138,17,105
+"Logan County, Illinois",65,17,107
+"McDonough County, Illinois",90,17,109
+"McHenry County, Illinois",1163,17,111
+"McLean County, Illinois",417,17,113
+"Macon County, Illinois",235,17,115
+"Macoupin County, Illinois",394,17,117
+"Madison County, Illinois",459,17,119
+"Marion County, Illinois",244,17,121
+"Marshall County, Illinois",330,17,123
+"Mason County, Illinois",235,17,125
+"Massac County, Illinois",82,17,127
+"Menard County, Illinois",149,17,129
+"Clay County, North Carolina",1658,37,043
+"Chatham County, North Carolina",430,37,037
+"Cherokee County, North Carolina",3252,37,039
+"Chowan County, North Carolina",446,37,041
+"Cleveland County, North Carolina",278,37,045
+"Columbus County, North Carolina",552,37,047
+"Craven County, North Carolina",812,37,049
+"Cumberland County, North Carolina",376,37,051
+"Currituck County, North Carolina",4228,37,053
+"Dare County, North Carolina",15960,37,055
+"Davidson County, North Carolina",1222,37,057
+"Davie County, North Carolina",125,37,059
+"Duplin County, North Carolina",178,37,061
+"Durham County, North Carolina",542,37,063
+"Edgecombe County, North Carolina",167,37,065
+"Forsyth County, North Carolina",821,37,067
+"Franklin County, North Carolina",938,37,069
+"Gaston County, North Carolina",333,37,071
+"Gates County, North Carolina",66,37,073
+"Graham County, North Carolina",1190,37,075
+"Granville County, North Carolina",198,37,077
+"Haskell County, Texas",517,48,207
+"Hays County, Texas",1156,48,209
+"Hemphill County, Texas",113,48,211
+"Henderson County, Texas",4525,48,213
+"Hidalgo County, Texas",12654,48,215
+"Hill County, Texas",758,48,217
+"Hockley County, Texas",66,48,219
+"Hood County, Texas",1546,48,221
+"Hopkins County, Texas",298,48,223
+"Houston County, Texas",1154,48,225
+"Howard County, Texas",161,48,227
+"Hudspeth County, Texas",55,48,229
+"Hunt County, Texas",870,48,231
+"Kusilvak Census Area, Alaska",248,02,158
+"Lake and Peninsula Borough, Alaska",764,02,164
+"Matanuska-Susitna Borough, Alaska",8750,02,170
+"Nome Census Area, Alaska",605,02,180
+"North Slope Borough, Alaska",164,02,185
+"Northwest Arctic Borough, Alaska",421,02,188
+"Petersburg Borough, Alaska",207,02,195
+"Prince of Wales-Hyder Census Area, Alaska",374,02,198
+"Sitka City and Borough, Alaska",306,02,220
+"Skagway Municipality, Alaska",136,02,230
+"Southeast Fairbanks Census Area, Alaska",507,02,240
+"Marion County, Indiana",1512,18,097
+"Marshall County, Indiana",1045,18,099
+"Martin County, Indiana",129,18,101
+"Miami County, Indiana",79,18,103
+"Monroe County, Indiana",956,18,105
+"Montgomery County, Indiana",143,18,107
+"Morgan County, Indiana",208,18,109
+"Newton County, Indiana",71,18,111
+"Noble County, Indiana",746,18,113
+"Ohio County, Indiana",76,18,115
+"Orange County, Indiana",341,18,117
+"Owen County, Indiana",478,18,119
+"Parke County, Indiana",801,18,121
+"Perry County, Indiana",200,18,123
+"Pike County, Indiana",82,18,125
+"Porter County, Indiana",842,18,127
+"Posey County, Indiana",100,18,129
+"Pulaski County, Indiana",280,18,131
+"Putnam County, Indiana",614,18,133
+"Randolph County, Indiana",110,18,135
+"Ripley County, Indiana",124,18,137
+"Rush County, Indiana",58,18,139
+"Shoshone County, Idaho",594,16,079
+"Teton County, Idaho",966,16,081
+"Twin Falls County, Idaho",212,16,083
+"Valley County, Idaho",6516,16,085
+"Washington County, Idaho",138,16,087
+"Adams County, Illinois",232,17,001
+"Alexander County, Illinois",42,17,003
+"Bond County, Illinois",150,17,005
+"Boone County, Illinois",177,17,007
+"Brown County, Illinois",104,17,009
+"Bureau County, Illinois",206,17,011
+"Calhoun County, Illinois",240,17,013
+"Carroll County, Illinois",970,17,015
+"Henry County, Ohio",109,39,069
+"Hancock County, Ohio",162,39,063
+"Hardin County, Ohio",66,39,065
+"Harrison County, Ohio",505,39,067
+"Highland County, Ohio",483,39,071
+"Hocking County, Ohio",611,39,073
+"Holmes County, Ohio",421,39,075
+"Huron County, Ohio",269,39,077
+"Jackson County, Ohio",196,39,079
+"Jefferson County, Ohio",302,39,081
+"Knox County, Ohio",907,39,083
+"Lake County, Ohio",924,39,085
+"Lawrence County, Ohio",265,39,087
+"Licking County, Ohio",615,39,089
+"Logan County, Ohio",3244,39,091
+"Lorain County, Ohio",890,39,093
+"Lucas County, Ohio",862,39,095
+"Madison County, Ohio",123,39,097
+"Mahoning County, Ohio",953,39,099
+"Marion County, Ohio",96,39,101
+"Medina County, Ohio",586,39,103
+"Meigs County, Ohio",284,39,105
+"Mercer County, Ohio",715,39,107
+"Miami County, Ohio",188,39,109
+"Monroe County, Ohio",495,39,111
+"Montgomery County, Ohio",938,39,113
+"Morgan County, Ohio",701,39,115
+"Morrow County, Ohio",256,39,117
+"Muskingum County, Ohio",456,39,119
+"Noble County, Ohio",448,39,121
+"Ottawa County, Ohio",9355,39,123
+"Paulding County, Ohio",167,39,125
+"Perry County, Ohio",258,39,127
+"Pickaway County, Ohio",111,39,129
+"Pike County, Ohio",163,39,131
+"Portage County, Ohio",701,39,133
+"Preble County, Ohio",455,39,135
+"Putnam County, Ohio",93,39,137
+"Richland County, Ohio",435,39,139
+"Ross County, Ohio",252,39,141
+"Sandusky County, Ohio",293,39,143
+"Scioto County, Ohio",301,39,145
+"Seneca County, Ohio",130,39,147
+"Shelby County, Ohio",116,39,149
+"Stark County, Ohio",832,39,151
+"Summit County, Ohio",1303,39,153
+"Polk County, North Carolina",1149,37,149
+"Richmond County, North Carolina",164,37,153
+"Robeson County, North Carolina",195,37,155
+"Rockingham County, North Carolina",347,37,157
+"Rowan County, North Carolina",660,37,159
+"Rutherford County, North Carolina",2404,37,161
+"Sampson County, North Carolina",240,37,163
+"Scotland County, North Carolina",102,37,165
+"Stanly County, North Carolina",737,37,167
+"Stokes County, North Carolina",406,37,169
+"Surry County, North Carolina",570,37,171
+"Swain County, North Carolina",1567,37,173
+"Transylvania County, North Carolina",3260,37,175
+"Tyrrell County, North Carolina",278,37,177
+"Union County, North Carolina",322,37,179
+"Vance County, North Carolina",641,37,181
+"Wake County, North Carolina",1626,37,183
+"Warren County, North Carolina",1997,37,185
+"Washington County, North Carolina",218,37,187
+"Watauga County, North Carolina",7969,37,189
+"Wayne County, North Carolina",225,37,191
+"Wilkes County, North Carolina",1055,37,193
+"Wilson County, North Carolina",89,37,195
+"Yadkin County, North Carolina",147,37,197
+"Yancey County, North Carolina",1990,37,199
+"Adams County, North Dakota",74,38,001
+"Barnes County, North Dakota",282,38,003
+"Benson County, North Dakota",248,38,005
+"Billings County, North Dakota",103,38,007
+"Bottineau County, North Dakota",706,38,009
+"Bowman County, North Dakota",75,38,011
+"Burke County, North Dakota",110,38,013
+"Burleigh County, North Dakota",283,38,015
+"Cass County, North Dakota",382,38,017
+"Cavalier County, North Dakota",148,38,019
+"Dickey County, North Dakota",88,38,021
+"Divide County, North Dakota",114,38,023
+"Dunn County, North Dakota",225,38,025
+"Eddy County, North Dakota",38,38,027
+"Emmons County, North Dakota",251,38,029
+"Foster County, North Dakota",102,38,031
+"Golden Valley County, North Dakota",38,38,033
+"Grand Forks County, North Dakota",167,38,035
+"Grant County, North Dakota",328,38,037
+"Griggs County, North Dakota",179,38,039
+"Hettinger County, North Dakota",112,38,041
+"Kidder County, North Dakota",360,38,043
+"LaMoure County, North Dakota",95,38,045
+"Logan County, North Dakota",138,38,047
+"McHenry County, North Dakota",156,38,049
+"McIntosh County, North Dakota",237,38,051
+"McKenzie County, North Dakota",355,38,053
+"Taylor County, Texas",353,48,441
+"Terrell County, Texas",134,48,443
+"Terry County, Texas",32,48,445
+"Throckmorton County, Texas",149,48,447
+"Titus County, Texas",156,48,449
+"Tom Green County, Texas",558,48,451
+"Travis County, Texas",5520,48,453
+"Trinity County, Texas",978,48,455
+"Tyler County, Texas",981,48,457
+"Upshur County, Texas",272,48,459
+"Upton County, Texas",23,48,461
+"Uvalde County, Texas",402,48,463
+"Trumbull County, Ohio",636,39,155
+"Tuscarawas County, Ohio",398,39,157
+"Union County, Ohio",105,39,159
+"Blaine County, Oklahoma",317,40,011
+"Atoka County, Oklahoma",208,40,005
+"Beaver County, Oklahoma",32,40,007
+"Beckham County, Oklahoma",119,40,009
+"Bryan County, Oklahoma",626,40,013
+"Caddo County, Oklahoma",396,40,015
+"Canadian County, Oklahoma",359,40,017
+"Carter County, Oklahoma",183,40,019
+"Cherokee County, Oklahoma",1508,40,021
+"Choctaw County, Oklahoma",185,40,023
+"Cimarron County, Oklahoma",39,40,025
+"Cleveland County, Oklahoma",463,40,027
+"Coal County, Oklahoma",46,40,029
+"Comanche County, Oklahoma",355,40,031
+"Cotton County, Oklahoma",42,40,033
+"Craig County, Oklahoma",162,40,035
+"Creek County, Oklahoma",236,40,037
+"Custer County, Oklahoma",163,40,039
+"Delaware County, Oklahoma",5339,40,041
+"Dewey County, Oklahoma",123,40,043
+"Ellis County, Oklahoma",80,40,045
+"Garfield County, Oklahoma",134,40,047
+"Garvin County, Oklahoma",106,40,049
+"Grady County, Oklahoma",145,40,051
+"Grant County, Oklahoma",70,40,053
+"Greer County, Oklahoma",62,40,055
+"Harmon County, Oklahoma",41,40,057
+"Harper County, Oklahoma",30,40,059
+"Haskell County, Oklahoma",410,40,061
+"Hughes County, Oklahoma",165,40,063
+"Jackson County, Oklahoma",107,40,065
+"Jefferson County, Oklahoma",81,40,067
+"Johnston County, Oklahoma",145,40,069
+"Kay County, Oklahoma",339,40,071
+"Kingfisher County, Oklahoma",103,40,073
+"Kiowa County, Oklahoma",152,40,075
+"Latimer County, Oklahoma",190,40,077
+"Le Flore County, Oklahoma",360,40,079
+"Lincoln County, Oklahoma",116,40,081
+"Logan County, Oklahoma",230,40,083
+"Love County, Oklahoma",180,40,085
+"McClain County, Oklahoma",73,40,087
+"McCurtain County, Oklahoma",460,40,089
+"McIntosh County, Oklahoma",2665,40,091
+"Major County, Oklahoma",88,40,093
+"Marshall County, Oklahoma",1871,40,095
+"Mayes County, Oklahoma",989,40,097
+"Murray County, Oklahoma",373,40,099
+"Muskogee County, Oklahoma",148,40,101
+"Noble County, Oklahoma",72,40,103
+"Calvert County, Maryland",1280,24,009
+"Caroline County, Maryland",160,24,011
+"Carroll County, Maryland",199,24,013
+"Cecil County, Maryland",2008,24,015
+"Charles County, Maryland",481,24,017
+"Dorchester County, Maryland",1244,24,019
+"Frederick County, Maryland",455,24,021
+"Garrett County, Maryland",5025,24,023
+"Harford County, Maryland",458,24,025
+"Howard County, Maryland",394,24,027
+"Kent County, Maryland",1416,24,029
+"Montgomery County, Maryland",1591,24,031
+"Prince George's County, Maryland",578,24,033
+"Queen Anne's County, Maryland",944,24,035
+"St. Mary's County, Maryland",1086,24,037
+"Somerset County, Maryland",959,24,039
+"Tyler County, West Virginia",214,54,095
+"Summers County, West Virginia",902,54,089
+"Taylor County, West Virginia",126,54,091
+"Tucker County, West Virginia",1255,54,093
+"Upshur County, West Virginia",574,54,097
+"Wayne County, West Virginia",194,54,099
+"Webster County, West Virginia",333,54,101
+"Wetzel County, West Virginia",203,54,103
+"Wirt County, West Virginia",236,54,105
+"Wood County, West Virginia",371,54,107
+"Wyoming County, West Virginia",108,54,109
+"Adams County, Wisconsin",6805,55,001
+"Ashland County, Wisconsin",1904,55,003
+"Barron County, Wisconsin",2983,55,005
+"Bayfield County, Wisconsin",4999,55,007
+"Brown County, Wisconsin",858,55,009
+"Buffalo County, Wisconsin",441,55,011
+"Burnett County, Wisconsin",7128,55,013
+"Calumet County, Wisconsin",327,55,015
+"Chippewa County, Wisconsin",1380,55,017
+"Clark County, Wisconsin",1048,55,019
+"Columbia County, Wisconsin",1536,55,021
+"Crawford County, Wisconsin",1255,55,023
+"Dane County, Wisconsin",1782,55,025
+"Dodge County, Wisconsin",971,55,027
+"Ida County, Iowa",27,19,093
+"Henry County, Iowa",64,19,087
+"Howard County, Iowa",67,19,089
+"Humboldt County, Iowa",68,19,091
+"Iowa County, Iowa",82,19,095
+"Jackson County, Iowa",358,19,097
+"Jasper County, Iowa",97,19,099
+"Jefferson County, Iowa",111,19,101
+"Johnson County, Iowa",335,19,103
+"Jones County, Iowa",91,19,105
+"Keokuk County, Iowa",37,19,107
+"Kossuth County, Iowa",77,19,109
+"Lee County, Iowa",151,19,111
+"Linn County, Iowa",630,19,113
+"Louisa County, Iowa",172,19,115
+"Lucas County, Iowa",78,19,117
+"Lyon County, Iowa",56,19,119
+"Madison County, Iowa",95,19,121
+"Mahaska County, Iowa",117,19,123
+"Marion County, Iowa",127,19,125
+"Marshall County, Iowa",134,19,127
+"Mills County, Iowa",77,19,129
+"Mitchell County, Iowa",106,19,131
+"Monona County, Iowa",105,19,133
+"Monroe County, Iowa",232,19,135
+"Montgomery County, Iowa",54,19,137
+"Muscatine County, Iowa",158,19,139
+"O'Brien County, Iowa",76,19,141
+"Osceola County, Iowa",50,19,143
+"Page County, Iowa",71,19,145
+"Palo Alto County, Iowa",241,19,147
+"Plymouth County, Iowa",78,19,149
+"Pocahontas County, Iowa",60,19,151
+"Polk County, Iowa",830,19,153
+"Pottawattamie County, Iowa",255,19,155
+"Poweshiek County, Iowa",783,19,157
+"Ringgold County, Iowa",477,19,159
+"Sac County, Iowa",320,19,161
+"Scott County, Iowa",469,19,163
+"Shelby County, Iowa",53,19,165
+"Sioux County, Iowa",78,19,167
+"Story County, Iowa",214,19,169
+"Tama County, Iowa",122,19,171
+"Perkins County, South Dakota",143,46,105
+"Moody County, South Dakota",26,46,101
+"Oglala Lakota County, South Dakota",28,46,102
+"Pennington County, South Dakota",1398,46,103
+"Potter County, South Dakota",259,46,107
+"Roberts County, South Dakota",596,46,109
+"Sanborn County, South Dakota",48,46,111
+"Spink County, South Dakota",181,46,115
+"Stanley County, South Dakota",63,46,117
+"Sully County, South Dakota",146,46,119
+"Todd County, South Dakota",33,46,121
+"Tripp County, South Dakota",116,46,123
+"Turner County, South Dakota",79,46,125
+"Union County, South Dakota",71,46,127
+"Walworth County, South Dakota",331,46,129
+"Yankton County, South Dakota",210,46,135
+"Ziebach County, South Dakota",14,46,137
+"Anderson County, Tennessee",342,47,001
+"Bedford County, Tennessee",170,47,003
+"Benton County, Tennessee",813,47,005
+"Bledsoe County, Tennessee",218,47,007
+"Blount County, Tennessee",1467,47,009
+"Bradley County, Tennessee",229,47,011
+"Campbell County, Tennessee",1717,47,013
+"Cannon County, Tennessee",54,47,015
+"Carroll County, Tennessee",232,47,017
+"Carter County, Tennessee",853,47,019
+"Cheatham County, Tennessee",130,47,021
+"Chester County, Tennessee",66,47,023
+"Claiborne County, Tennessee",431,47,025
+"Clay County, Tennessee",273,47,027
+"Cocke County, Tennessee",796,47,029
+"Coffee County, Tennessee",205,47,031
+"Crockett County, Tennessee",42,47,033
+"Cumberland County, Tennessee",1274,47,035
+"Davidson County, Tennessee",3284,47,037
+"Decatur County, Tennessee",944,47,039
+"DeKalb County, Tennessee",1058,47,041
+"Dickson County, Tennessee",138,47,043
+"Dyer County, Tennessee",127,47,045
+"Fayette County, Tennessee",129,47,047
+"Fentress County, Tennessee",465,47,049
+"Franklin County, Tennessee",1184,47,051
+"Gibson County, Tennessee",135,47,053
+"Giles County, Tennessee",346,47,055
+"Grainger County, Tennessee",760,47,057
+"Greene County, Tennessee",296,47,059
+"Grundy County, Tennessee",253,47,061
+"Hamblen County, Tennessee",169,47,063
+"Hamilton County, Tennessee",1047,47,065
+"Hancock County, Tennessee",234,47,067
+"Hardeman County, Tennessee",326,47,069
+"Hardin County, Tennessee",2165,47,071
+"Hawkins County, Tennessee",492,47,073
+"Haywood County, Tennessee",88,47,075
+"Henderson County, Tennessee",196,47,077
+"Glacier County, Montana",366,30,035
+"Golden Valley County, Montana",28,30,037
+"Granite County, Montana",961,30,039
+"Hill County, Montana",161,30,041
+"Jefferson County, Montana",204,30,043
+"Judith Basin County, Montana",182,30,045
+"Lake County, Montana",2957,30,047
+"Lewis and Clark County, Montana",1891,30,049
+"Liberty County, Montana",33,30,051
+"Lincoln County, Montana",1390,30,053
+"McCone County, Montana",127,30,055
+"Naguabo Municipio, Puerto Rico",263,72,103
+"Mayagüez Municipio, Puerto Rico",681,72,097
+"Moca Municipio, Puerto Rico",588,72,099
+"Morovis Municipio, Puerto Rico",187,72,101
+"Naranjito Municipio, Puerto Rico",126,72,105
+"Orocovis Municipio, Puerto Rico",304,72,107
+"Patillas Municipio, Puerto Rico",387,72,109
+"Peñuelas Municipio, Puerto Rico",219,72,111
+"Ponce Municipio, Puerto Rico",869,72,113
+"Quebradillas Municipio, Puerto Rico",257,72,115
+"Rincón Municipio, Puerto Rico",1341,72,117
+"Río Grande Municipio, Puerto Rico",2219,72,119
+"Sabana Grande Municipio, Puerto Rico",228,72,121
+"Salinas Municipio, Puerto Rico",433,72,123
+"San Germán Municipio, Puerto Rico",354,72,125
+"San Juan Municipio, Puerto Rico",3971,72,127
+"San Lorenzo Municipio, Puerto Rico",306,72,129
+"San Sebastián Municipio, Puerto Rico",520,72,131
+"Santa Isabel Municipio, Puerto Rico",210,72,133
+"Toa Alta Municipio, Puerto Rico",266,72,135
+"Toa Baja Municipio, Puerto Rico",230,72,137
+"Trujillo Alto Municipio, Puerto Rico",166,72,139
+"Utuado Municipio, Puerto Rico",430,72,141
+"Vega Alta Municipio, Puerto Rico",531,72,143
+"Vega Baja Municipio, Puerto Rico",802,72,145
+"Vieques Municipio, Puerto Rico",523,72,147
+"Villalba Municipio, Puerto Rico",199,72,149
+"Yabucoa Municipio, Puerto Rico",285,72,151
+"Yauco Municipio, Puerto Rico",364,72,153
+"Monroe County, New York",1848,36,055
+"Lewis County, New York",3652,36,049
+"Livingston County, New York",1208,36,051
+"Madison County, New York",1709,36,053
+"Montgomery County, New York",343,36,057
+"Nassau County, New York",3170,36,059
+"New York County, New York",17266,36,061
+"Niagara County, New York",1347,36,063
+"Oneida County, New York",3267,36,065
+"Onondaga County, New York",2587,36,067
+"Ontario County, New York",2769,36,069
+"Orange County, New York",2158,36,071
+"Orleans County, New York",983,36,073
+"Oswego County, New York",3759,36,075
+"Otsego County, New York",3293,36,077
+"Putnam County, New York",1249,36,079
+"Queens County, New York",4134,36,081
+"Rensselaer County, New York",1409,36,083
+"Richmond County, New York",545,36,085
+"Rockland County, New York",599,36,087
+"St. Lawrence County, New York",6042,36,089
+"Saratoga County, New York",5097,36,091
+"Schenectady County, New York",495,36,093
+"Schoharie County, New York",2458,36,095
+"Schuyler County, New York",1237,36,097
+"Seneca County, New York",1513,36,099
+"Steuben County, New York",3683,36,101
+"Suffolk County, New York",37987,36,103
+"Sullivan County, New York",14110,36,105
+"Tioga County, New York",433,36,107
+"Tompkins County, New York",770,36,109
+"Ulster County, New York",6222,36,111
+"Warren County, New York",8641,36,113
+"Washington County, New York",2476,36,115
+"Wayne County, New York",1869,36,117
+"Westchester County, New York",2770,36,119
+"Wyoming County, New York",1194,36,121
+"Yates County, New York",2868,36,123
+"Alamance County, North Carolina",340,37,001
+"Alexander County, North Carolina",276,37,003
+"Alleghany County, North Carolina",2052,37,005
+"Anson County, North Carolina",120,37,007
+"Ashe County, North Carolina",3505,37,009
+"Avery County, North Carolina",5551,37,011
+"Beaufort County, North Carolina",2140,37,013
+"Bertie County, North Carolina",230,37,015
+"Bladen County, North Carolina",846,37,017
+"Brunswick County, North Carolina",20558,37,019
+"Buncombe County, North Carolina",4618,37,021
+"Burke County, North Carolina",968,37,023
+"Cabarrus County, North Carolina",286,37,025
+"Caldwell County, North Carolina",845,37,027
+"Camden County, North Carolina",41,37,029
+"Carteret County, North Carolina",16782,37,031
+"Caswell County, North Carolina",268,37,033
+"Catawba County, North Carolina",1218,37,035
+"Nowata County, Oklahoma",32,40,105
+"Okfuskee County, Oklahoma",96,40,107
+"Oklahoma County, Oklahoma",1254,40,109
+"Okmulgee County, Oklahoma",140,40,111
+"Osage County, Oklahoma",315,40,113
+"Ottawa County, Oklahoma",319,40,115
+"Pawnee County, Oklahoma",153,40,117
+"Cumberland County, Maine",15237,23,005
+"Winn Parish, Louisiana",303,22,127
+"Androscoggin County, Maine",1349,23,001
+"Aroostook County, Maine",4852,23,003
+"Franklin County, Maine",6607,23,007
+"Hancock County, Maine",12438,23,009
+"Kennebec County, Maine",5717,23,011
+"Knox County, Maine",4748,23,013
+"Lincoln County, Maine",6359,23,015
+"Oxford County, Maine",9136,23,017
+"Penobscot County, Maine",5484,23,019
+"Piscataquis County, Maine",5873,23,021
+"Sagadahoc County, Maine",1796,23,023
+"Somerset County, Maine",5783,23,025
+"Waldo County, Maine",3308,23,027
+"Washington County, Maine",5750,23,029
+"York County, Maine",18529,23,031
+"Allegany County, Maryland",771,24,001
+"Anne Arundel County, Maryland",2790,24,003
+"Baltimore County, Maryland",1544,24,005
+"Hempstead County, Arkansas",133,05,057
+"Hot Spring County, Arkansas",293,05,059
+"Howard County, Arkansas",92,05,061
+"Independence County, Arkansas",192,05,063
+"Izard County, Arkansas",490,05,065
+"Jackson County, Arkansas",91,05,067
+"Jefferson County, Arkansas",212,05,069
+"Johnson County, Arkansas",272,05,071
+"Lafayette County, Arkansas",398,05,073
+"Lawrence County, Arkansas",170,05,075
+"Polk County, Wisconsin",4206,55,095
+"Ozaukee County, Wisconsin",571,55,089
+"Pepin County, Wisconsin",300,55,091
+"Pierce County, Wisconsin",244,55,093
+"Portage County, Wisconsin",697,55,097
+"Price County, Wisconsin",3431,55,099
+"Racine County, Wisconsin",1336,55,101
+"Richland County, Wisconsin",708,55,103
+"Rock County, Wisconsin",1118,55,105
+"Rusk County, Wisconsin",1776,55,107
+"St. Croix County, Wisconsin",481,55,109
+"Sauk County, Wisconsin",2199,55,111
+"Sawyer County, Wisconsin",7187,55,113
+"Fauquier County, Virginia",484,51,061
+"Floyd County, Virginia",594,51,063
+"Fluvanna County, Virginia",291,51,065
+"Franklin County, Virginia",3441,51,067
+"Frederick County, Virginia",346,51,069
+"Giles County, Virginia",294,51,071
+"Gloucester County, Virginia",550,51,073
+"Goochland County, Virginia",127,51,075
+"Grayson County, Virginia",1266,51,077
+"Greene County, Virginia",280,51,079
+"Greensville County, Virginia",100,51,081
+"Halifax County, Virginia",405,51,083
+"Hanover County, Virginia",156,51,085
+"Henrico County, Virginia",412,51,087
+"Henry County, Virginia",305,51,089
+"Highland County, Virginia",529,51,091
+"Isle of Wight County, Virginia",137,51,093
+"James City County, Virginia",719,51,095
+"King and Queen County, Virginia",208,51,097
+"King George County, Virginia",166,51,099
+"Fayette County, Ohio",47,39,047
+"Franklin County, Ohio",2101,39,049
+"Fulton County, Ohio",130,39,051
+"Gallia County, Ohio",262,39,053
+"Geauga County, Ohio",406,39,055
+"Greene County, Ohio",401,39,057
+"Guernsey County, Ohio",1007,39,059
+"Hamilton County, Ohio",1787,39,061
+"Dent County, Missouri",298,29,065
+"Dallas County, Missouri",177,29,059
+"Daviess County, Missouri",415,29,061
+"DeKalb County, Missouri",34,29,063
+"Douglas County, Missouri",156,29,067
+"Dunklin County, Missouri",67,29,069
+"Franklin County, Missouri",824,29,071
+"Gasconade County, Missouri",789,29,073
+"Gentry County, Missouri",38,29,075
+"Greene County, Missouri",537,29,077
+"Grundy County, Missouri",143,29,079
+"Harrison County, Missouri",104,29,081
+"Henry County, Missouri",365,29,083
+"Hickory County, Missouri",1334,29,085
+"Holt County, Missouri",235,29,087
+"Howard County, Missouri",63,29,089
+"Howell County, Missouri",191,29,091
+"Iron County, Missouri",331,29,093
+"Jackson County, Missouri",1743,29,095
+"Jasper County, Missouri",207,29,097
+"Jefferson County, Missouri",687,29,099
+"Johnson County, Missouri",145,29,101
+"Knox County, Missouri",178,29,103
+"Laclede County, Missouri",281,29,105
+"Lafayette County, Missouri",90,29,107
+"Lawrence County, Missouri",111,29,109
+"Lewis County, Missouri",112,29,111
+"Lincoln County, Missouri",315,29,113
+"Linn County, Missouri",123,29,115
+"Livingston County, Missouri",98,29,117
+"McDonald County, Missouri",180,29,119
+"Macon County, Missouri",342,29,121
+"Madison County, Missouri",312,29,123
+"Maries County, Missouri",324,29,125
+"Marion County, Missouri",219,29,127
+"Mercer County, Missouri",202,29,129
+"Miller County, Missouri",1517,29,131
+"Mississippi County, Missouri",31,29,133
+"Moniteau County, Missouri",50,29,135
+"Monroe County, Missouri",457,29,137
+"Montgomery County, Missouri",474,29,139
+"Morgan County, Missouri",5349,29,141
+"New Madrid County, Missouri",47,29,143
+"Newton County, Missouri",240,29,145
+"Nodaway County, Missouri",83,29,147
+"Oregon County, Missouri",125,29,149
+"Osage County, Missouri",440,29,151
+"Ozark County, Missouri",652,29,153
+"Pemiscot County, Missouri",52,29,155
+"Perry County, Missouri",317,29,157
+"Pettis County, Missouri",89,29,159
+"Phelps County, Missouri",384,29,161
+"Pike County, Missouri",324,29,163
+"Union County, South Carolina",129,45,087
+"Saluda County, South Carolina",777,45,081
+"Spartanburg County, South Carolina",722,45,083
+"Sumter County, South Carolina",200,45,085
+"Williamsburg County, South Carolina",371,45,089
+"York County, South Carolina",519,45,091
+"Aurora County, South Dakota",23,46,003
+"Beadle County, South Dakota",186,46,005
+"Bennett County, South Dakota",18,46,007
+"Bon Homme County, South Dakota",91,46,009
+"Brookings County, South Dakota",302,46,011
+"Brown County, South Dakota",299,46,013
+"Brule County, South Dakota",109,46,015
+"Buffalo County, South Dakota",25,46,017
+"Butte County, South Dakota",56,46,019
+"Campbell County, South Dakota",176,46,021
+"Charles Mix County, South Dakota",224,46,023
+"Clark County, South Dakota",77,46,025
+"Clay County, South Dakota",109,46,027
+"Codington County, South Dakota",291,46,029
+"Corson County, South Dakota",29,46,031
+"Custer County, South Dakota",639,46,033
+"Davison County, South Dakota",48,46,035
+"Day County, South Dakota",722,46,037
+"Deuel County, South Dakota",179,46,039
+"Dewey County, South Dakota",27,46,041
+"Douglas County, South Dakota",35,46,043
+"Edmunds County, South Dakota",177,46,045
+"Fall River County, South Dakota",367,46,047
+"Faulk County, South Dakota",90,46,049
+"Grant County, South Dakota",91,46,051
+"Gregory County, South Dakota",163,46,053
+"Haakon County, South Dakota",41,46,055
+"Hamlin County, South Dakota",424,46,057
+"Wayne County, Nebraska",15,31,179
+"Thurston County, Nebraska",12,31,173
+"Valley County, Nebraska",30,31,175
+"Washington County, Nebraska",80,31,177
+"Webster County, Nebraska",94,31,181
+"Wheeler County, Nebraska",124,31,183
+"York County, Nebraska",72,31,185
+"Churchill County, Nevada",90,32,001
+"Clark County, Nevada",17302,32,003
+"Douglas County, Nevada",1862,32,005
+"Elko County, Nevada",451,32,007
+"Esmeralda County, Nevada",56,32,009
+"Eureka County, Nevada",48,32,011
+"Humboldt County, Nevada",226,32,013
+"Lander County, Nevada",118,32,015
+"Lincoln County, Nevada",250,32,017
+"Lyon County, Nevada",266,32,019
+"Mineral County, Nevada",82,32,021
+"Nye County, Nevada",919,32,023
+"Pershing County, Nevada",50,32,027
+"Storey County, Nevada",33,32,029
+"Daggett County, Utah",697,49,009
+"Davis County, Utah",273,49,011
+"Duchesne County, Utah",1407,49,013
+"Emery County, Utah",185,49,015
+"Garfield County, Utah",1339,49,017
+"Grand County, Utah",825,49,019
+"Iron County, Utah",1947,49,021
+"Juab County, Utah",56,49,023
+"Kane County, Utah",2574,49,025
+"Millard County, Utah",231,49,027
+"Morgan County, Utah",42,49,029
+"Piute County, Utah",235,49,031
+"Rich County, Utah",2099,49,033
+"Salt Lake County, Utah",3102,49,035
+"San Juan County, Utah",338,49,037
+"Sanpete County, Utah",1227,49,039
+"Sevier County, Utah",626,49,041
+"Summit County, Utah",8702,49,043
+"Tooele County, Utah",102,49,045
+"Uintah County, Utah",324,49,047
+"Utah County, Utah",1067,49,049
+"Wasatch County, Utah",2787,49,051
+"Washington County, Utah",8391,49,053
+"Wayne County, Utah",481,49,055
+"Weber County, Utah",2044,49,057
+"Addison County, Vermont",1618,50,001
+"Bennington County, Vermont",3651,50,003
+"Caledonia County, Vermont",2199,50,005
+"Chittenden County, Vermont",1681,50,007
+"Essex County, Vermont",1864,50,009
+"Franklin County, Vermont",1656,50,011
+"Grand Isle County, Vermont",1857,50,013
+"Blair County, Pennsylvania",399,42,013
+"Beaver County, Pennsylvania",472,42,007
+"Bedford County, Pennsylvania",1785,42,009
+"Berks County, Pennsylvania",646,42,011
+"Bradford County, Pennsylvania",2432,42,015
+"Bucks County, Pennsylvania",1314,42,017
+"Butler County, Pennsylvania",948,42,019
+"Cambria County, Pennsylvania",1016,42,021
+"Cameron County, Pennsylvania",1514,42,023
+"Carbon County, Pennsylvania",4297,42,025
+"Centre County, Pennsylvania",2142,42,027
+"Chester County, Pennsylvania",956,42,029
+"Clarion County, Pennsylvania",1862,42,031
+"Clearfield County, Pennsylvania",2269,42,033
+"Clinton County, Pennsylvania",2008,42,035
+"Columbia County, Pennsylvania",929,42,037
+"Crawford County, Pennsylvania",5045,42,039
+"Cumberland County, Pennsylvania",571,42,041
+"Dauphin County, Pennsylvania",936,42,043
+"Delaware County, Pennsylvania",656,42,045
+"Elk County, Pennsylvania",2173,42,047
+"Erie County, Pennsylvania",1654,42,049
+"Fayette County, Pennsylvania",1550,42,051
+"Forest County, Pennsylvania",4645,42,053
+"Franklin County, Pennsylvania",898,42,055
+"Fulton County, Pennsylvania",472,42,057
+"Greene County, Pennsylvania",390,42,059
+"Huntingdon County, Pennsylvania",2506,42,061
+"Indiana County, Pennsylvania",538,42,063
+"Greene County, North Carolina",50,37,079
+"Guilford County, North Carolina",979,37,081
+"Halifax County, North Carolina",1041,37,083
+"Harnett County, North Carolina",249,37,085
+"Haywood County, North Carolina",4749,37,087
+"Henderson County, North Carolina",3298,37,089
+"Hertford County, North Carolina",149,37,091
+"Hoke County, North Carolina",61,37,093
+"Hyde County, North Carolina",854,37,095
+"Iredell County, North Carolina",1475,37,097
+"Jackson County, North Carolina",7179,37,099
+"Johnston County, North Carolina",333,37,101
+"Jones County, North Carolina",76,37,103
+"Lee County, North Carolina",198,37,105
+"Lenoir County, North Carolina",177,37,107
+"Lincoln County, North Carolina",452,37,109
+"McDowell County, North Carolina",1396,37,111
+"Macon County, North Carolina",8213,37,113
+"Madison County, North Carolina",895,37,115
+"Martin County, North Carolina",102,37,117
+"Mecklenburg County, North Carolina",2406,37,119
+"Mitchell County, North Carolina",1130,37,121
+"Montgomery County, North Carolina",3096,37,123
+"Moore County, North Carolina",1800,37,125
+"Nash County, North Carolina",299,37,127
+"New Hanover County, North Carolina",5862,37,129
+"Northampton County, North Carolina",1163,37,131
+"Onslow County, North Carolina",4093,37,133
+"Orange County, North Carolina",501,37,135
+"Pamlico County, North Carolina",1092,37,137
+"Pasquotank County, North Carolina",133,37,139
+"Pender County, North Carolina",3726,37,141
+"Perquimans County, North Carolina",564,37,143
+"Ionia County, Michigan",423,26,067
+"Iosco County, Michigan",7040,26,069
+"Iron County, Michigan",2601,26,071
+"Isabella County, Michigan",903,26,073
+"Jackson County, Michigan",2142,26,075
+"Kalamazoo County, Michigan",1049,26,077
+"Kalkaska County, Michigan",3450,26,079
+"Kent County, Michigan",2301,26,081
+"Keweenaw County, Michigan",1094,26,083
+"Lake County, Michigan",7493,26,085
+"Lapeer County, Michigan",874,26,087
+"Leelanau County, Michigan",4985,26,089
+"Lenawee County, Michigan",2307,26,091
+"Livingston County, Michigan",1736,26,093
+"Luce County, Michigan",1321,26,095
+"Mackinac County, Michigan",4577,26,097
+"Macomb County, Michigan",1468,26,099
+"Manistee County, Michigan",3806,26,101
+"Marquette County, Michigan",3626,26,103
+"Mason County, Michigan",3895,26,105
+"Mecosta County, Michigan",3053,26,107
+"Menominee County, Michigan",1732,26,109
+"Midland County, Michigan",624,26,111
+"Missaukee County, Michigan",2199,26,113
+"Monroe County, Michigan",506,26,115
+"Aransas County, Texas",3369,48,007
+"Anderson County, Texas",704,48,001
+"Andrews County, Texas",39,48,003
+"Angelina County, Texas",1076,48,005
+"Archer County, Texas",83,48,009
+"Armstrong County, Texas",21,48,011
+"Atascosa County, Texas",411,48,013
+"Austin County, Texas",863,48,015
+"Bailey County, Texas",16,48,017
+"Bandera County, Texas",1704,48,019
+"Bastrop County, Texas",910,48,021
+"Baylor County, Texas",335,48,023
+"Bee County, Texas",270,48,025
+"Bell County, Texas",596,48,027
+"Bexar County, Texas",4669,48,029
+"Blanco County, Texas",675,48,031
+"Borden County, Texas",37,48,033
+"Bosque County, Texas",937,48,035
+"Bowie County, Texas",295,48,037
+"Brazoria County, Texas",1882,48,039
+"Brazos County, Texas",1000,48,041
+"Brewster County, Texas",839,48,043
+"Briscoe County, Texas",117,48,045
+"Brooks County, Texas",122,48,047
+"Brown County, Texas",1642,48,049
+"Burleson County, Texas",1115,48,051
+"Burnet County, Texas",2690,48,053
+"Caldwell County, Texas",285,48,055
+"Calhoun County, Texas",1845,48,057
+"Callahan County, Texas",237,48,059
+"Cameron County, Texas",9691,48,061
+"Camp County, Texas",386,48,063
+"Carson County, Texas",37,48,065
+"Cass County, Texas",331,48,067
+"Castro County, Texas",17,48,069
+"Chambers County, Texas",212,48,071
+"Cherokee County, Texas",711,48,073
+"Morgan County, Illinois",176,17,137
+"Mercer County, Illinois",119,17,131
+"Monroe County, Illinois",134,17,133
+"Van Wert County, Ohio",79,39,161
+"Vinton County, Ohio",277,39,163
+"Warren County, Ohio",506,39,165
+"Washington County, Ohio",410,39,167
+"Wayne County, Ohio",290,39,169
+"Williams County, Ohio",275,39,171
+"Wood County, Ohio",309,39,173
+"Wyandot County, Ohio",80,39,175
+"Adair County, Oklahoma",104,40,001
+"Alfalfa County, Oklahoma",82,40,003
+"Warren County, Pennsylvania",3369,42,123
+"Tioga County, Pennsylvania",2972,42,117
+"Union County, Pennsylvania",613,42,119
+"Venango County, Pennsylvania",2410,42,121
+"Washington County, Pennsylvania",672,42,125
+"Wayne County, Pennsylvania",9098,42,127
+"Westmoreland County, Pennsylvania",1944,42,129
+"Wyoming County, Pennsylvania",1079,42,131
+"York County, Pennsylvania",850,42,133
+"Bristol County, Rhode Island",578,44,001
+"Kent County, Rhode Island",940,44,003
+"Newport County, Rhode Island",4596,44,005
+"Providence County, Rhode Island",1426,44,007
+"Washington County, Rhode Island",10406,44,009
+"Abbeville County, South Carolina",501,45,001
+"Aiken County, South Carolina",828,45,003
+"Allendale County, South Carolina",100,45,005
+"Anderson County, South Carolina",1759,45,007
+"Bamberg County, South Carolina",241,45,009
+"Barnwell County, South Carolina",162,45,011
+"Beaufort County, South Carolina",14765,45,013
+"Berkeley County, South Carolina",1222,45,015
+"Calhoun County, South Carolina",251,45,017
+"Charleston County, South Carolina",10622,45,019
+"Cherokee County, South Carolina",146,45,021
+"Chester County, South Carolina",163,45,023
+"Chesterfield County, South Carolina",231,45,025
+"Clarendon County, South Carolina",1502,45,027
+"Colleton County, South Carolina",1851,45,029
+"Darlington County, South Carolina",237,45,031
+"Dillon County, South Carolina",95,45,033
+"Dorchester County, South Carolina",312,45,035
+"Edgefield County, South Carolina",414,45,037
+"Fairfield County, South Carolina",536,45,039
+"Florence County, South Carolina",439,45,041
+"Georgetown County, South Carolina",5432,45,043
+"Greenville County, South Carolina",1922,45,045
+"Greenwood County, South Carolina",525,45,047
+"Hampton County, South Carolina",281,45,049
+"Taylor County, Iowa",59,19,173
+"Union County, Iowa",73,19,175
+"Van Buren County, Iowa",153,19,177
+"Wapello County, Iowa",163,19,179
+"Warren County, Iowa",85,19,181
+"Washington County, Iowa",75,19,183
+"Wayne County, Iowa",130,19,185
+"Webster County, Iowa",116,19,187
+"Winnebago County, Iowa",72,19,189
+"Winneshiek County, Iowa",219,19,191
+"Woodbury County, Iowa",154,19,193
+"Worth County, Iowa",54,19,195
+"Wright County, Iowa",222,19,197
+"Allen County, Kansas",71,20,001
+"Anderson County, Kansas",96,20,003
+"Atchison County, Kansas",64,20,005
+"Door County, Wisconsin",8407,55,029
+"Douglas County, Wisconsin",2565,55,031
+"Dunn County, Wisconsin",376,55,033
+"Eau Claire County, Wisconsin",468,55,035
+"Florence County, Wisconsin",2225,55,037
+"Fond du Lac County, Wisconsin",941,55,039
+"Forest County, Wisconsin",4042,55,041
+"Grant County, Wisconsin",734,55,043
+"Green County, Wisconsin",261,55,045
+"Green Lake County, Wisconsin",1880,55,047
+"Iowa County, Wisconsin",481,55,049
+"Iron County, Wisconsin",2130,55,051
+"Jackson County, Wisconsin",933,55,053
+"Jefferson County, Wisconsin",1115,55,055
+"Juneau County, Wisconsin",2829,55,057
+"Kenosha County, Wisconsin",2227,55,059
+"Kewaunee County, Wisconsin",386,55,061
+"La Crosse County, Wisconsin",586,55,063
+"Lafayette County, Wisconsin",169,55,065
+"Langlade County, Wisconsin",2684,55,067
+"Lincoln County, Wisconsin",2730,55,069
+"Manitowoc County, Wisconsin",772,55,071
+"Marathon County, Wisconsin",705,55,073
+"Marinette County, Wisconsin",8990,55,075
+"Marquette County, Wisconsin",2435,55,077
+"Menominee County, Wisconsin",723,55,078
+"Milwaukee County, Wisconsin",1625,55,079
+"Monroe County, Wisconsin",542,55,081
+"Oconto County, Wisconsin",6323,55,083
+"Oneida County, Wisconsin",11778,55,085
+"Outagamie County, Wisconsin",372,55,087
+"Talbot County, Maryland",2028,24,041
+"Washington County, Maryland",638,24,043
+"Wicomico County, Maryland",427,24,045
+"Worcester County, Maryland",29520,24,047
+"Baltimore city, Maryland",941,24,510
+"Barnstable County, Massachusetts",54267,25,001
+"Berkshire County, Massachusetts",7756,25,003
+"Bristol County, Massachusetts",2672,25,005
+"Dukes County, Massachusetts",7747,25,007
+"Essex County, Massachusetts",5742,25,009
+"Franklin County, Massachusetts",1282,25,011
+"Hampden County, Massachusetts",1514,25,013
+"Hampshire County, Massachusetts",1067,25,015
+"Middlesex County, Massachusetts",3291,25,017
+"Nantucket County, Massachusetts",5985,25,019
+"Norfolk County, Massachusetts",1404,25,021
+"Plymouth County, Massachusetts",9441,25,023
+"Suffolk County, Massachusetts",2638,25,025
+"Worcester County, Massachusetts",3436,25,027
+"Alcona County, Michigan",4479,26,001
+"Shawano County, Wisconsin",2101,55,115
+"Sheboygan County, Wisconsin",1218,55,117
+"Taylor County, Wisconsin",752,55,119
+"Trempealeau County, Wisconsin",298,55,121
+"Vernon County, Wisconsin",930,55,123
+"Vilas County, Wisconsin",12717,55,125
+"Walworth County, Wisconsin",8358,55,127
+"Washburn County, Wisconsin",4610,55,129
+"Washington County, Wisconsin",831,55,131
+"Waukesha County, Wisconsin",2386,55,133
+"Waupaca County, Wisconsin",2251,55,135
+"Waushara County, Wisconsin",3679,55,137
+"Winnebago County, Wisconsin",1478,55,139
+"Wood County, Wisconsin",427,55,141
+"Albany County, Wyoming",985,56,001
+"Big Horn County, Wyoming",301,56,003
+"Campbell County, Wyoming",218,56,005
+"Carbon County, Wyoming",821,56,007
+"Converse County, Wyoming",284,56,009
+"Crook County, Wyoming",368,56,011
+"Fremont County, Wyoming",707,56,013
+"Goshen County, Wyoming",150,56,015
+"Hot Springs County, Wyoming",139,56,017
+"Johnson County, Wyoming",484,56,019
+"Laramie County, Wyoming",340,56,021
+"Lincoln County, Wyoming",1130,56,023
+"Natrona County, Wyoming",883,56,025
+"Niobrara County, Wyoming",62,56,027
+"Park County, Wyoming",827,56,029
+"Platte County, Wyoming",272,56,031
+"Sheridan County, Wyoming",667,56,033
+"Sublette County, Wyoming",934,56,035
+"Sweetwater County, Wyoming",170,56,037
+"Teton County, Wyoming",2934,56,039
+"Uinta County, Wyoming",163,56,041
+"Washakie County, Wyoming",107,56,043
+"Weston County, Wyoming",163,56,045
+"Hand County, South Dakota",68,46,059
+"Hanson County, South Dakota",23,46,061
+"Harding County, South Dakota",60,46,063
+"Hughes County, South Dakota",110,46,065
+"Hutchinson County, South Dakota",62,46,067
+"Platte County, Missouri",203,29,165
+"Polk County, Missouri",217,29,167
+"Pulaski County, Missouri",146,29,169
+"Putnam County, Missouri",506,29,171
+"Montgomery County, Illinois",184,17,135
+"Moultrie County, Illinois",60,17,139
+"Ogle County, Illinois",340,17,141
+"Peoria County, Illinois",529,17,143
+"Perry County, Illinois",161,17,145
+"Piatt County, Illinois",38,17,147
+"Pike County, Illinois",333,17,149
+"Pope County, Illinois",365,17,151
+"Pulaski County, Illinois",79,17,153
+"Putnam County, Illinois",417,17,155
+"Randolph County, Illinois",401,17,157
+"Richland County, Illinois",110,17,159
+"Rock Island County, Illinois",419,17,161
+"St. Clair County, Illinois",388,17,163
+"Saline County, Illinois",174,17,165
+"Sangamon County, Illinois",573,17,167
+"Schuyler County, Illinois",181,17,169
+"Scott County, Illinois",61,17,171
+"Shelby County, Illinois",346,17,173
+"Stark County, Illinois",47,17,175
+"Stephenson County, Illinois",391,17,177
+"Tazewell County, Illinois",333,17,179
+"Union County, Illinois",109,17,181
+"Vermilion County, Illinois",252,17,183
+"Wabash County, Illinois",66,17,185
+"Warren County, Illinois",199,17,187
+"Washington County, Illinois",160,17,189
+"Wayne County, Illinois",125,17,191
+"White County, Illinois",129,17,193
+"Whiteside County, Illinois",304,17,195
+"Will County, Illinois",1313,17,197
+"Williamson County, Illinois",433,17,199
+"Winnebago County, Illinois",800,17,201
+"Woodford County, Illinois",181,17,203
+"Adams County, Indiana",63,18,001
+"Allen County, Indiana",708,18,003
+"Bartholomew County, Indiana",426,18,005
+"Benton County, Indiana",30,18,007
+"Blackford County, Indiana",63,18,009
+"Boone County, Indiana",172,18,011
+"Brown County, Indiana",1401,18,013
+"Carroll County, Indiana",767,18,015
+"Cass County, Indiana",112,18,017
+"Clark County, Indiana",361,18,019
+"Clay County, Indiana",174,18,021
+"Clinton County, Indiana",118,18,023
+"Crawford County, Indiana",1098,18,025
+"Daviess County, Indiana",146,18,027
+"Dearborn County, Indiana",204,18,029
+"Decatur County, Indiana",250,18,031
+"DeKalb County, Indiana",212,18,033
+"Delaware County, Indiana",254,18,035
+"Dubois County, Indiana",277,18,037
+"Elkhart County, Indiana",462,18,039
+"Newaygo County, Michigan",3771,26,123
+"Montcalm County, Michigan",2278,26,117
+"Montmorency County, Michigan",3943,26,119
+"Muskegon County, Michigan",1922,26,121
+"Oakland County, Michigan",4262,26,125
+"Oceana County, Michigan",4043,26,127
+"Ogemaw County, Michigan",5154,26,129
+"Washoe County, Nevada",4328,32,031
+"White Pine County, Nevada",236,32,033
+"Carson City, Nevada",132,32,510
+"Belknap County, New Hampshire",9651,33,001
+"Carroll County, New Hampshire",15258,33,003
+"Cheshire County, New Hampshire",2323,33,005
+"Coos County, New Hampshire",4939,33,007
+"Grafton County, New Hampshire",10142,33,009
+"Hillsborough County, New Hampshire",1825,33,011
+"Merrimack County, New Hampshire",2610,33,013
+"Rockingham County, New Hampshire",5266,33,015
+"Strafford County, New Hampshire",1650,33,017
+"Sullivan County, New Hampshire",2420,33,019
+"Atlantic County, New Jersey",17234,34,001
+"Bergen County, New Jersey",1462,34,003
+"Burlington County, New Jersey",723,34,005
+"Camden County, New Jersey",624,34,007
+"Cape May County, New Jersey",52530,34,009
+"Cumberland County, New Jersey",482,34,011
+"Essex County, New Jersey",706,34,013
+"Gloucester County, New Jersey",341,34,015
+"Hudson County, New Jersey",977,34,017
+"Hunterdon County, New Jersey",605,34,019
+"Mercer County, New Jersey",644,34,021
+"Middlesex County, New Jersey",1036,34,023
+"Monmouth County, New Jersey",12469,34,025
+"Morris County, New Jersey",1775,34,027
+"Ocean County, New Jersey",40986,34,029
+"Passaic County, New Jersey",816,34,031
+"Salem County, New Jersey",187,34,033
+"Somerset County, New Jersey",770,34,035
+"Sussex County, New Jersey",3551,34,037
+"Union County, New Jersey",424,34,039
+"Warren County, New Jersey",396,34,041
+"Bernalillo County, New Mexico",1764,35,001
+"Furnas County, Nebraska",100,31,065
+"Fillmore County, Nebraska",31,31,059
+"Franklin County, Nebraska",66,31,061
+"Frontier County, Nebraska",147,31,063
+"Gage County, Nebraska",83,31,067
+"Garden County, Nebraska",113,31,069
+"Garfield County, Nebraska",158,31,071
+"Gosper County, Nebraska",272,31,073
+"Grant County, Nebraska",29,31,075
+"Greeley County, Nebraska",47,31,077
+"Hall County, Nebraska",94,31,079
+"Hamilton County, Nebraska",105,31,081
+"Harlan County, Nebraska",435,31,083
+"Hayes County, Nebraska",22,31,085
+"Hitchcock County, Nebraska",237,31,087
+"Holt County, Nebraska",110,31,089
+"Hooker County, Nebraska",28,31,091
+"Jefferson County, Pennsylvania",1437,42,065
+"Juniata County, Pennsylvania",484,42,067
+"Lackawanna County, Pennsylvania",2069,42,069
+"Lancaster County, Pennsylvania",1055,42,071
+"Lawrence County, Pennsylvania",420,42,073
+"Lebanon County, Pennsylvania",543,42,075
+"Lehigh County, Pennsylvania",644,42,077
+"Luzerne County, Pennsylvania",2773,42,079
+"Lycoming County, Pennsylvania",1995,42,081
+"McKean County, Pennsylvania",1240,42,083
+"Mercer County, Pennsylvania",948,42,085
+"Mifflin County, Pennsylvania",957,42,087
+"Monroe County, Pennsylvania",11427,42,089
+"Montgomery County, Pennsylvania",1172,42,091
+"Montour County, Pennsylvania",56,42,093
+"Northampton County, Pennsylvania",721,42,095
+"Northumberland County, Pennsylvania",567,42,097
+"Perry County, Pennsylvania",663,42,099
+"Philadelphia County, Pennsylvania",2266,42,101
+"Pike County, Pennsylvania",14034,42,103
+"Potter County, Pennsylvania",4413,42,105
+"Schuylkill County, Pennsylvania",1166,42,107
+"Snyder County, Pennsylvania",292,42,109
+"Somerset County, Pennsylvania",4414,42,111
+"Sullivan County, Pennsylvania",2637,42,113
+"Susquehanna County, Pennsylvania",3332,42,115
+"Humphreys County, Tennessee",533,47,085
+"Henry County, Tennessee",1762,47,079
+"Hickman County, Tennessee",307,47,081
+"Houston County, Tennessee",276,47,083
+"Jackson County, Tennessee",311,47,087
+"Jefferson County, Tennessee",1266,47,089
+"Johnson County, Tennessee",563,47,091
+"Knox County, Tennessee",1137,47,093
+"Lake County, Tennessee",53,47,095
+"Lauderdale County, Tennessee",144,47,097
+"Lawrence County, Tennessee",154,47,099
+"Lewis County, Tennessee",123,47,101
+"Lincoln County, Tennessee",237,47,103
+"Loudon County, Tennessee",317,47,105
+"McMinn County, Tennessee",162,47,107
+"McNairy County, Tennessee",112,47,109
+"Macon County, Tennessee",124,47,111
+"Madison County, Tennessee",179,47,113
+"Marion County, Tennessee",415,47,115
+"Marshall County, Tennessee",133,47,117
+"Maury County, Tennessee",259,47,119
+"Meigs County, Tennessee",452,47,121
+"Monroe County, Tennessee",640,47,123
+"Montgomery County, Tennessee",243,47,125
+"Moore County, Tennessee",151,47,127
+"Morgan County, Tennessee",171,47,129
+"Obion County, Tennessee",215,47,131
+"Overton County, Tennessee",247,47,133
+"Perry County, Tennessee",749,47,135
+"Pickett County, Tennessee",810,47,137
+"Polk County, Tennessee",424,47,139
+"Putnam County, Tennessee",273,47,141
+"Rhea County, Tennessee",653,47,143
+"Roane County, Tennessee",662,47,145
+"Childress County, Texas",70,48,075
+"Clay County, Texas",266,48,077
+"Cochran County, Texas",50,48,079
+"Coke County, Texas",452,48,081
+"Coleman County, Texas",598,48,083
+"Collin County, Texas",634,48,085
+"Collingsworth County, Texas",101,48,087
+"Colorado County, Texas",899,48,089
+"Comal County, Texas",3317,48,091
+"Comanche County, Texas",438,48,093
+"Concho County, Texas",242,48,095
+"Cooke County, Texas",613,48,097
+"Coryell County, Texas",404,48,099
+"Cottle County, Texas",75,48,101
+"Crane County, Texas",21,48,103
+"Crockett County, Texas",98,48,105
+"Crosby County, Texas",189,48,107
+"Culberson County, Texas",40,48,109
+"Dallam County, Texas",74,48,111
+"Dallas County, Texas",2247,48,113
+"Dawson County, Texas",42,48,115
+"Howard County, Nebraska",45,31,093
+"Jefferson County, Nebraska",43,31,095
+"Johnson County, Nebraska",47,31,097
+"Kearney County, Nebraska",54,31,099
+"Keith County, Nebraska",1173,31,101
+"Keya Paha County, Nebraska",63,31,103
+"Kimball County, Nebraska",36,31,105
+"Knox County, Nebraska",576,31,107
+"Lancaster County, Nebraska",603,31,109
+"Hyde County, South Dakota",9,46,069
+"Jackson County, South Dakota",62,46,071
+"Jerauld County, South Dakota",59,46,073
+"Jones County, South Dakota",17,46,075
+"Kingsbury County, South Dakota",135,46,077
+"Lake County, South Dakota",568,46,079
+"Lawrence County, South Dakota",1726,46,081
+"Lincoln County, South Dakota",109,46,083
+"Lyman County, South Dakota",89,46,085
+"McCook County, South Dakota",36,46,087
+"McPherson County, South Dakota",101,46,089
+"Marshall County, South Dakota",440,46,091
+"Meade County, South Dakota",257,46,093
+"Mellette County, South Dakota",36,46,095
+"Miner County, South Dakota",77,46,097
+"Minnehaha County, South Dakota",264,46,099
+"Horry County, South Carolina",35786,45,051
+"Jasper County, South Carolina",281,45,053
+"Kershaw County, South Carolina",701,45,055
+"Lancaster County, South Carolina",212,45,057
+"Laurens County, South Carolina",1295,45,059
+"Lee County, South Carolina",74,45,061
+"Lexington County, South Carolina",1571,45,063
+"McCormick County, South Carolina",660,45,065
+"Marion County, South Carolina",164,45,067
+"Marlboro County, South Carolina",151,45,069
+"Newberry County, South Carolina",1191,45,071
+"Oconee County, South Carolina",3841,45,073
+"Orangeburg County, South Carolina",993,45,075
+"Pickens County, South Carolina",1510,45,077
+"Richland County, South Carolina",820,45,079
+"Ontonagon County, Michigan",1835,26,131
+"Osceola County, Michigan",2573,26,133
+"Oscoda County, Michigan",3419,26,135
+"Otsego County, Michigan",3791,26,137
+"Ottawa County, Michigan",2947,26,139
+"Presque Isle County, Michigan",3155,26,141
+"Roscommon County, Michigan",10534,26,143
+"Saginaw County, Michigan",483,26,145
+"St. Clair County, Michigan",2802,26,147
+"St. Joseph County, Michigan",1955,26,149
+"Sanilac County, Michigan",3484,26,151
+"Schoolcraft County, Michigan",1845,26,153
+"Shiawassee County, Michigan",703,26,155
+"Tuscola County, Michigan",839,26,157
+"Van Buren County, Michigan",5037,26,159
+"Washtenaw County, Michigan",1530,26,161
+"Wayne County, Michigan",2674,26,163
+"Wexford County, Michigan",1829,26,165
+"Aitkin County, Minnesota",6071,27,001
+"Anoka County, Minnesota",643,27,003
+"Becker County, Minnesota",4365,27,005
+"Beltrami County, Minnesota",2350,27,007
+"Benton County, Minnesota",136,27,009
+"Big Stone County, Minnesota",444,27,011
+"Blue Earth County, Minnesota",322,27,013
+"Brown County, Minnesota",105,27,015
+"Carlton County, Minnesota",1240,27,017
+"Carver County, Minnesota",350,27,019
+"Cass County, Minnesota",10261,27,021
+"Chippewa County, Minnesota",46,27,023
+"Chisago County, Minnesota",740,27,025
+"Clay County, Minnesota",188,27,027
+"Clearwater County, Minnesota",677,27,029
+"Cook County, Minnesota",2839,27,031
+"Cottonwood County, Minnesota",87,27,033
+"Robertson County, Tennessee",80,47,147
+"Rutherford County, Tennessee",232,47,149
+"Scott County, Tennessee",201,47,151
+"Sequatchie County, Tennessee",178,47,153
+"Sevier County, Tennessee",11680,47,155
+"Shelby County, Tennessee",1054,47,157
+"Smith County, Tennessee",188,47,159
+"Stewart County, Tennessee",513,47,161
+"Sullivan County, Tennessee",631,47,163
+"Sumner County, Tennessee",350,47,165
+"Tipton County, Tennessee",52,47,167
+"Trousdale County, Tennessee",41,47,169
+"Unicoi County, Tennessee",187,47,171
+"Union County, Tennessee",863,47,173
+"Van Buren County, Tennessee",146,47,175
+"Warren County, Tennessee",204,47,177
+"Washington County, Tennessee",454,47,179
+"Wayne County, Tennessee",241,47,181
+"Weakley County, Tennessee",127,47,183
+"White County, Tennessee",160,47,185
+"Williamson County, Tennessee",545,47,187
+"Wilson County, Tennessee",377,47,189
+"Crow Wing County, Minnesota",11996,27,035
+"Dakota County, Minnesota",893,27,037
+"Dodge County, Minnesota",55,27,039
+"Douglas County, Minnesota",4245,27,041
+"Faribault County, Minnesota",144,27,043
+"Fillmore County, Minnesota",371,27,045
+"Freeborn County, Minnesota",148,27,047
+"Goodhue County, Minnesota",485,27,049
+"Grant County, Minnesota",401,27,051
+"Hennepin County, Minnesota",4433,27,053
+"Houston County, Minnesota",239,27,055
+"Hubbard County, Minnesota",5166,27,057
+"Isanti County, Minnesota",426,27,059
+"Itasca County, Minnesota",5047,27,061
+"Attala County, Mississippi",234,28,007
+"Adams County, Mississippi",274,28,001
+"Alcorn County, Mississippi",112,28,003
+"Amite County, Mississippi",513,28,005
+"Benton County, Mississippi",187,28,009
+"Bolivar County, Mississippi",189,28,011
+"Calhoun County, Mississippi",109,28,013
+"Carroll County, Mississippi",211,28,015
+"Chickasaw County, Mississippi",61,28,017
+"Choctaw County, Mississippi",132,28,019
+"Claiborne County, Mississippi",109,28,021
+"Clarke County, Mississippi",224,28,023
+"Lincoln County, Nebraska",382,31,111
+"Logan County, Nebraska",10,31,113
+"Loup County, Nebraska",89,31,115
+"McPherson County, Nebraska",15,31,117
+"Madison County, Nebraska",87,31,119
+"Merrick County, Nebraska",159,31,121
+"Morrill County, Nebraska",50,31,123
+"Nance County, Nebraska",37,31,125
+"Nemaha County, Nebraska",49,31,127
+"Nuckolls County, Nebraska",55,31,129
+"Otoe County, Nebraska",72,31,131
+"Pawnee County, Nebraska",91,31,133
+"Perkins County, Nebraska",30,31,135
+"Phelps County, Nebraska",36,31,137
+"Pierce County, Nebraska",21,31,139
+"Platte County, Nebraska",111,31,141
+"Polk County, Nebraska",149,31,143
+"Red Willow County, Nebraska",66,31,145
+"Richardson County, Nebraska",56,31,147
+"Rock County, Nebraska",57,31,149
+"Saline County, Nebraska",86,31,151
+"Sarpy County, Nebraska",270,31,153
+"Saunders County, Nebraska",647,31,155
+"Scotts Bluff County, Nebraska",253,31,157
+"Seward County, Nebraska",45,31,159
+"Sheridan County, Nebraska",121,31,161
+"Sherman County, Nebraska",296,31,163
+"Sioux County, Nebraska",51,31,165
+"Stanton County, Nebraska",53,31,167
+"Thayer County, Nebraska",47,31,169
+"Thomas County, Nebraska",17,31,171
+"Clay County, Mississippi",108,28,025
+"Coahoma County, Mississippi",170,28,027
+"Copiah County, Mississippi",218,28,029
+"Covington County, Mississippi",120,28,031
+"DeSoto County, Mississippi",164,28,033
+"Forrest County, Mississippi",161,28,035
+"Franklin County, Mississippi",326,28,037
+"George County, Mississippi",240,28,039
+"Greene County, Mississippi",145,28,041
+"Grenada County, Mississippi",127,28,043
+"Hancock County, Mississippi",1684,28,045
+"Harrison County, Mississippi",2127,28,047
+"Hinds County, Mississippi",329,28,049
+"Holmes County, Mississippi",234,28,051
+"Humphreys County, Mississippi",42,28,053
+"Issaquena County, Mississippi",14,28,055
+"Itawamba County, Mississippi",100,28,057
+"Jackson County, Mississippi",815,28,059
+"Jasper County, Mississippi",380,28,061
+"Jefferson County, Mississippi",125,28,063
+"Jefferson Davis County, Mississippi",135,28,065
+"Jones County, Mississippi",290,28,067
+"Kemper County, Mississippi",92,28,069
+"Lafayette County, Mississippi",1656,28,071
+"Lamar County, Mississippi",241,28,073
+"Lauderdale County, Mississippi",285,28,075
+"Lawrence County, Mississippi",256,28,077
+"Leake County, Mississippi",121,28,079
+"Lee County, Mississippi",133,28,081
+"Leflore County, Mississippi",87,28,083
+"Lincoln County, Mississippi",207,28,085
+"Lowndes County, Mississippi",164,28,087
+"Madison County, Mississippi",320,28,089
+"Marion County, Mississippi",219,28,091
+"Marshall County, Mississippi",111,28,093
+"Monroe County, Mississippi",125,28,095
+"Montgomery County, Mississippi",121,28,097
+"Neshoba County, Mississippi",191,28,099
+"Newton County, Mississippi",85,28,101
+"Noxubee County, Mississippi",188,28,103
+"Oktibbeha County, Mississippi",673,28,105
+"Panola County, Mississippi",355,28,107
+"Pearl River County, Mississippi",725,28,109
+"Logan County, Arkansas",215,05,083
+"Lee County, Arkansas",66,05,077
+"Lincoln County, Arkansas",36,05,079
+"Little River County, Arkansas",247,05,081
+"Lonoke County, Arkansas",137,05,085
+"Madison County, Arkansas",382,05,087
+"Marion County, Arkansas",971,05,089
+"Miller County, Arkansas",180,05,091
+"Mississippi County, Arkansas",120,05,093
+"Monroe County, Arkansas",250,05,095
+"Montgomery County, Arkansas",1154,05,097
+"Nevada County, Arkansas",166,05,099
+"Newton County, Arkansas",389,05,101
+"Ouachita County, Arkansas",240,05,103
+"Perry County, Arkansas",233,05,105
+"Phillips County, Arkansas",77,05,107
+"Pike County, Arkansas",463,05,109
+"Poinsett County, Arkansas",109,05,111
+"Polk County, Arkansas",414,05,113
+"Pope County, Arkansas",313,05,115
+"Prairie County, Arkansas",170,05,117
+"Pulaski County, Arkansas",781,05,119
+"Randolph County, Arkansas",250,05,121
+"St. Francis County, Arkansas",55,05,123
+"Saline County, Arkansas",434,05,125
+"Scott County, Arkansas",104,05,127
+"Searcy County, Arkansas",496,05,129
+"Sebastian County, Arkansas",259,05,131
+"Sevier County, Arkansas",172,05,133
+"Sharp County, Arkansas",1055,05,135
+"Stone County, Arkansas",618,05,137
+"Union County, Arkansas",260,05,139
+"Van Buren County, Arkansas",1478,05,141
+"Washington County, Arkansas",1089,05,143
+"White County, Arkansas",369,05,145
+"Woodruff County, Arkansas",119,05,147
+"Yell County, Arkansas",352,05,149
+"Alameda County, California",2087,06,001
+"Alpine County, California",932,06,003
+"Amador County, California",2033,06,005
+"Butte County, California",1663,06,007
+"Calaveras County, California",6937,06,009
+"Colusa County, California",247,06,011
+"Contra Costa County, California",2138,06,013
+"Del Norte County, California",499,06,015
+"El Dorado County, California",13645,06,017
+"Fresno County, California",4466,06,019
+"Glenn County, California",136,06,021
+"Humboldt County, California",1836,06,023
+"Imperial County, California",1754,06,025
+"Inyo County, California",739,06,027
+"Kern County, California",4502,06,029
+"Kings County, California",152,06,031
+"Lake County, California",4074,06,033
+"Lassen County, California",1093,06,035
+"Los Angeles County, California",16889,06,037
