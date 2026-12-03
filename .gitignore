@@ -1,3 +1,5 @@
 writing_sources/
 sources_tracker.xlsx
 .idea/
+__pycache__/
+~$*
