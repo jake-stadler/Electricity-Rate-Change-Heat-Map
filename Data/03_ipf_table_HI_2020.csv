@@ -1,0 +1,9 @@
+fips,county,county model target,IPF total,difference,difference %,households,housing units,utilities listed,Hawaiian Electric Co Inc,Hawaii Electric Light Co Inc,Maui Electric Co Ltd,Kauai Island Utility Cooperative
+15001,Hawaii County,76850.9,75958.0,-892.9,-1.2,73021.0,88691.0,1.0,,75958.0,,
+15003,Honolulu County,280917.1,273777.0,-7140.1,-2.5,336412.0,370665.0,1.0,273777.0,,,
+15005,Kalawao County,91.6,97.4,5.8,6.3,59.0,114.0,1.0,,,97.4,
+15007,Kauai County,25219.2,29510.0,4290.8,17.0,24712.0,30157.0,1.0,,,,29510.0
+15009,Maui County,58915.1,62651.6,3736.4,6.3,56063.0,71439.0,1.0,,,62651.6,
+,IPF total,,,,,,,,273777.0,75958.0,62749.0,29510.0
+,EIA utility target,,,,,,,,273777.0,75958.0,62749.0,29510.0
+,difference,,,,,,,,0.0,0.0,0.0,0.0

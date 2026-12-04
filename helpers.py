@@ -2,6 +2,7 @@
 import re
 import unicodedata
 
+import numpy as np
 import pandas as pd
 
 FIPS_TO_ABBR = {
@@ -33,12 +34,30 @@ TERRITORY_ADDITIONS = [
     (2020, 'GA', 7140, '13051', 'Georgia Power serves Chatham County (Savannah) but EIA 2020 omits it; '
                                 'user checked by web search and the HIFLD territory map, 2026-12-03: '
                                 'https://www.arcgis.com/apps/mapviewer/index.html?layers=597555ce8e4a4892a030784a7c657fdd'),
+    (2020, 'NC', 1891, '37043', 'Blue Ridge Mountain EMC (GA-based) serves Clay and Cherokee Counties NC but EIA 2020 lists only '
+                                'Cherokee; co-op website https://www.brmemc.com and the HIFLD polygon (94% of Clay homes), '
+                                'user checked 2026-12-04'),
 ]
 
 
 # Pairs EIA lists that are wrong, same fields. A move to another county is an addition plus a removal.
 TERRITORY_REMOVALS = [
     (2020, 'AK', 19454, '02013', 'City of Unalaska is in Aleutians West, not Aleutians East (see addition above)'),
+    (2020, 'WA', 14624, '53001', 'Grant PUD territory runs along the Grant-Adams county line; no Adams homes are inside its HIFLD '
+                                 'polygon (EIA lists counties with equipment, not only residential service); user checked '
+                                 'the HIFLD territory map, 2026-12-04'),
+    (2020, 'NM', 5701, '35029', 'El Paso Electric has lines and the Luna station in Luna County, outside its shaded service '
+                                'territory: https://epelectric.com/el-paso-electric/uploads/'
+                                '2021-service-territory-map-update-epe-21-476-generation-station-solar-facilities-map_final4.pdf ; '
+                                'PNM lists Deming (https://www.pnm.com/es/pnmreliability); user decision 2026-12-04'),
+    (2020, 'WA', 20169, '53025', 'Avista Corp does not serve Grant County (no homes there inside its HIFLD polygon); '
+                             'user checked the HIFLD territory map, 2026-12-04'),
+    (2020, 'WA', 1723, '53025', 'Big Bend Electric Coop, Inc does not serve Grant County (no homes there inside its HIFLD polygon); '
+                             'user checked the HIFLD territory map, 2026-12-04'),
+    (2020, 'WA', 14624, '53043', 'PUD No 2 of Grant County does not serve Lincoln County (no homes there inside its HIFLD polygon); '
+                             'user checked the HIFLD territory map, 2026-12-04'),
+    (2020, 'NM', 5701, '35051', 'El Paso Electric Co does not serve Sierra County (no homes there inside its HIFLD polygon); '
+                             'user checked the HIFLD territory map, 2026-12-04'),
 ]
 
 
@@ -130,6 +149,47 @@ def short_form_allocation(sales: pd.DataFrame, short_form: pd.DataFrame):
     u['res_cust'] = (u['tot_cust'] * u['share_used']).where(u['method'] != 'equal split', u['residential'] / u['sf_n']).fillna(0)
     assert abs(u['res_cust'].sum() - g['residential'].sum()) < 1e-6
     return u, g
+
+
+def ipf(seed, row_target, col_target, tol=1e-6, max_iter=5000):
+    """Iterative proportional fitting, as in notebook 03. Returns (table, rounds, max relative row error).
+    Column totals are exact on return."""
+    X = seed.astype(float).copy()
+    err, it = np.inf, 0
+    for it in range(1, max_iter + 1):
+        rs = X.sum(axis=1)
+        X *= np.divide(row_target, rs, out=np.zeros_like(rs), where=rs > 0)[:, None]
+        cs = X.sum(axis=0)
+        X *= np.divide(col_target, cs, out=np.zeros_like(cs), where=cs > 0)[None, :]
+        err = np.max(np.abs(X.sum(axis=1) - row_target) / row_target)
+        if err < tol:
+            break
+    return X, it, err
+
+
+def utility_prices(pairs: pd.DataFrame, sales: pd.DataFrame, short_form: pd.DataFrame) -> pd.DataFrame:
+    """Provisional residential rate ($/kWh) and kWh per customer for each utility-state in `pairs`, as in notebook 03.
+
+    Bundled (Part A) utilities use their own revenue and sales; the others use their state x balancing-authority
+    adjustment row, else the state average of those rows.
+    """
+    s = sales[sales['State'].notna()].copy()
+    for new, old in [('rev', 'Thousand Dollars'), ('mwh', 'Megawatthours'), ('n', 'Count')]:
+        s[new] = pd.to_numeric(s[old], errors='coerce')
+    bu = s[(s['Part'] == 'A') & (s['Utility Number'] != 99999) & (s['Ownership'] != 'Behind the Meter')]
+    bu = bu.groupby(['Utility Number', 'State'])[['rev', 'mwh', 'n']].sum()
+    ok = (bu['mwh'] > 0) & (bu['n'] > 0)
+    own = pd.DataFrame({'rate': (bu['rev'] / bu['mwh']).where(ok), 'kwh_per_cust': (bu['mwh'] * 1000 / bu['n']).where(ok)})
+    sf, groups = short_form_allocation(sales, short_form)
+    by_state = groups[groups['rate'].notna()].groupby(level='State')[['rev', 'mwh', 'residential']].sum()
+    pr = pairs.drop_duplicates(['Utility Number', 'State'])[['Utility Number', 'State', 'res_cust']].merge(
+        own.reset_index(), on=['Utility Number', 'State'], how='left')
+    sfp = sf.drop_duplicates(['Utility Number', 'State']).set_index(['Utility Number', 'State'])[['rate', 'kwh_per_cust']]
+    sfp = sfp.reindex(pd.MultiIndex.from_frame(pr[['Utility Number', 'State']]))
+    for col, fallback in [('rate', by_state['rev'] / by_state['mwh']),
+                          ('kwh_per_cust', by_state['mwh'] * 1000 / by_state['residential'])]:
+        pr[col] = pr[col].fillna(pd.Series(sfp[col].to_numpy(), index=pr.index)).fillna(pr['State'].map(fallback))
+    return pr
 
 
 _SUFFIX = re.compile(r' (county|parish|borough|census area|city and borough|municipality)$')

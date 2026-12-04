@@ -3,3 +3,6 @@ sources_tracker.xlsx
 .idea/
 __pycache__/
 ~$*
+# Large downloads, re-fetched by notebook 04
+Data/blocks_2020/
+Data/territory_polygons/

@@ -645,7 +645,6 @@ Utility Number,utility,State,fips,res_cust,ownership
 1708,Big Sandy Rural Elec Coop Corp,KY,21175,11738.0,Cooperative
 1723,"Big Bend Electric Coop, Inc",WA,53001,5186.0,Cooperative
 1723,"Big Bend Electric Coop, Inc",WA,53021,5186.0,Cooperative
-1723,"Big Bend Electric Coop, Inc",WA,53025,5186.0,Cooperative
 1723,"Big Bend Electric Coop, Inc",WA,53043,5186.0,Cooperative
 1723,"Big Bend Electric Coop, Inc",WA,53075,5186.0,Cooperative
 1726,City of Blue Mound - (KS),KS,20107,119.35214415248042,Municipal
@@ -2495,9 +2494,7 @@ Utility Number,utility,State,fips,res_cust,ownership
 5661,City of Edmond - (OK),OK,40109,36547.0,Municipal
 5692,City of Eitzen - (MN),MN,27055,140.6484199153687,Municipal
 5701,El Paso Electric Co,NM,35013,89951.0,Investor Owned
-5701,El Paso Electric Co,NM,35029,89951.0,Investor Owned
 5701,El Paso Electric Co,NM,35035,89951.0,Investor Owned
-5701,El Paso Electric Co,NM,35051,89951.0,Investor Owned
 5701,El Paso Electric Co,TX,48109,297495.0,Investor Owned
 5701,El Paso Electric Co,TX,48141,297495.0,Investor Owned
 5701,El Paso Electric Co,TX,48229,297495.0,Investor Owned
@@ -7119,11 +7116,9 @@ Utility Number,utility,State,fips,res_cust,ownership
 14606,"Peace River Electric Coop, Inc",FL,12115,41664.0,Cooperative
 14610,Orlando Utilities Comm,FL,12095,221756.0,Municipal
 14610,Orlando Utilities Comm,FL,12097,221756.0,Municipal
-14624,PUD No 2 of Grant County,WA,53001,39638.0,Political Subdivision
 14624,PUD No 2 of Grant County,WA,53017,39638.0,Political Subdivision
 14624,PUD No 2 of Grant County,WA,53025,39638.0,Political Subdivision
 14624,PUD No 2 of Grant County,WA,53037,39638.0,Political Subdivision
-14624,PUD No 2 of Grant County,WA,53043,39638.0,Political Subdivision
 14626,"Pedernales Electric Coop, Inc",TX,48027,334725.0,Cooperative
 14626,"Pedernales Electric Coop, Inc",TX,48029,334725.0,Cooperative
 14626,"Pedernales Electric Coop, Inc",TX,48031,334725.0,Cooperative
@@ -9878,7 +9873,6 @@ Utility Number,utility,State,fips,res_cust,ownership
 20169,Avista Corp,WA,53001,232273.0,Investor Owned
 20169,Avista Corp,WA,53003,232273.0,Investor Owned
 20169,Avista Corp,WA,53019,232273.0,Investor Owned
-20169,Avista Corp,WA,53025,232273.0,Investor Owned
 20169,Avista Corp,WA,53043,232273.0,Investor Owned
 20169,Avista Corp,WA,53051,232273.0,Investor Owned
 20169,Avista Corp,WA,53063,232273.0,Investor Owned
@@ -11125,3 +11119,4 @@ Utility Number,utility,State,fips,res_cust,ownership
 803,Arizona Public Service Co,AZ,04012,1150194.0,Investor Owned
 19454,City of Unalaska - (AK),AK,02016,713.3431718683802,Municipal
 7140,Georgia Power Co,GA,13051,2277256.0,Investor Owned
+1891,Blue Ridge Mountain EMC - (GA),NC,37043,14691.0,Cooperative
