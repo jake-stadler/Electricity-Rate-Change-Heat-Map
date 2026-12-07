@@ -192,6 +192,72 @@ def utility_prices(pairs: pd.DataFrame, sales: pd.DataFrame, short_form: pd.Data
     return pr
 
 
+# California community choice aggregators (CCAs) serving in 2020 -> the utility that delivers their power.
+# Source: CPUC "Community Choice Aggregation Formation Status Report", October 7, 2021:
+# https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/retail-choice/2021-status-report-on-community-choice-aggregation-formation.pdf
+# Central Coast Community Energy's SCE-area service began January 2021, so it is PG&E only for 2020.
+_PGE, _SCE, _SDGE = 14328, 17609, 16609
+CCA_UTILITY_2020 = {
+    56692: _PGE, 59126: _PGE, 60181: _PGE, 60402: _PGE, 60759: _PGE, 60868: _PGE, 61431: _PGE, 61432: _PGE,
+    61475: _PGE, 61462: _PGE, 61570: _PGE, 61858: _PGE,
+    59625: _SCE, 60758: _SCE, 61433: _SCE, 61471: _SCE, 61083: _SCE, 61526: _SCE, 64195: _SCE, 63725: _SCE,
+    63724: _SCE, 63716: _SCE,
+    61503: _SDGE,
+}
+
+
+def split_state_prices(sales: pd.DataFrame, cca_utility: dict = CCA_UTILITY_2020) -> pd.DataFrame:
+    """Rates for delivery utilities in the split delivery/energy states, indexed by (State, Utility Number).
+
+    A delivery utility's customers are its bundled (Part A) plus delivery-only (Part C) customers, the IPF column.
+    Its blended rate is (A revenue + C revenue + energy revenue of its delivery customers) / (A MWh + C MWh).
+    Energy-only (Part B, including adjustment rows) equals Part C in customers and MWh by state x balancing authority
+    (asserted), so energy revenue is attributed at the Part B average price of that state x BA.
+    California: each utility's price comes from the CCAs it delivers for (`cca_utility`), then all are scaled by one
+    factor so the attributed revenue equals total Part B revenue.
+    """
+    s = sales[sales['State'].isin(SPLIT_STATES) & (sales['Ownership'] != 'Behind the Meter')].copy()
+    s['BA'] = s['BA Code'].fillna('none')
+    for new, old in [('n', 'Count'), ('mwh', 'Megawatthours'), ('rev', 'Thousand Dollars')]:
+        s[new] = pd.to_numeric(s[old], errors='coerce').fillna(0)
+    cols = ['n', 'mwh', 'rev']
+    keys = ['State', 'BA']
+    b = s[s['Part'] == 'B'].groupby(keys)[cols].sum()
+    c = s[s['Part'] == 'C'].groupby(keys)[cols].sum()
+    gap = (b[['n', 'mwh']] - c[['n', 'mwh']].reindex(b.index)).abs()
+    assert len(b) == len(c) and (gap <= 1).all().all(), f'Energy-only and delivery-only totals differ:\n{gap}'
+
+    cr = s[s['Part'] == 'C'].join((b['rev'] / b['mwh']).rename('price'), on=keys)
+    cr['energy_rev'] = cr['mwh'] * cr['price']
+    assert (cr['Utility Number'] != 99999).all()
+
+    ca_b = s[(s['Part'] == 'B') & (s['State'] == 'CA')]
+    listed = set(ca_b.loc[ca_b['Ownership'] == 'Community Choice Aggregator', 'Utility Number'].astype(int))
+    assert listed <= set(cca_utility), f'CCAs with no delivery utility assigned: {listed - set(cca_utility)}'
+    m = ca_b.assign(utility=ca_b['Utility Number'].map(cca_utility)).dropna(subset=['utility'])
+    m = m.groupby('utility')[['mwh', 'rev']].sum()
+    ca = cr['State'] == 'CA'
+    price = cr.loc[ca, 'Utility Number'].map(m['rev'] / m['mwh'])
+    assert price.notna().all()
+    raw = cr.loc[ca, 'mwh'] * price
+    cr.loc[ca, 'energy_rev'] = raw * ca_b['rev'].sum() / raw.sum()
+    assert np.isclose(cr['energy_rev'].sum(), b['rev'].sum())
+
+    idx = ['State', 'Utility Number']
+    a = s[(s['Part'] == 'A') & (s['Utility Number'] != 99999)].groupby(idx)[cols].sum()
+    d = cr.groupby(idx)[cols + ['energy_rev']].sum()
+    out = d.add_suffix('_C').rename(columns={'energy_rev_C': 'energy_rev'}).join(a.add_suffix('_A')).fillna(0)
+    out = out[out['mwh_C'] > 0]
+    mwh = out['mwh_A'] + out['mwh_C']
+    out['rate'] = (out['rev_A'] + out['rev_C'] + out['energy_rev']) / mwh                    # $/kWh
+    out['kwh_per_cust'] = mwh * 1000 / (out['n_A'] + out['n_C'])
+    out['rate_bundled'] = (out['rev_A'] / out['mwh_A']).where(out['mwh_A'] > 0)
+    out['rate_split'] = (out['rev_C'] + out['energy_rev']) / out['mwh_C']
+    out['split_share'] = out['n_C'] / (out['n_A'] + out['n_C'])
+    out.index = out.index.set_levels(out.index.levels[1].astype(int), level=1)
+    return out
+
+
 _SUFFIX = re.compile(r' (county|parish|borough|census area|city and borough|municipality)$')
 
 # EIA-861 territory names that predate 2020 Census geography.
