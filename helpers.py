@@ -14,10 +14,15 @@ FIPS_TO_ABBR = {
     '50': 'VT', '51': 'VA', '53': 'WA', '54': 'WV', '55': 'WI', '56': 'WY',
 }  # 50 states + DC
 
+# Notebooks 03-05 price bundled utilities only, so they leave out both sets below; notebook 06 prices those states.
+# DEFERRED_STATES: the five added on 2026-12-07 (notebook 02 uses it to compare the model with and without them).
+# SPLIT_STATES: delivery and energy sold separately, priced by split_state_prices. Texas is priced by texas_prices.
 DEFERRED_STATES = {'TX', 'PA', 'OH', 'IL', 'MD'}
-SPLIT_STATES = {'CA', 'NY', 'MA', 'NJ', 'CT', 'NH', 'ME', 'RI', 'DC', 'DE'}
+SPLIT_STATES = {'CA', 'NY', 'MA', 'NJ', 'CT', 'NH', 'ME', 'RI', 'DC', 'DE', 'PA', 'OH', 'IL', 'MD'}
 
 # Manual corrections to EIA-861 Service_Territory: (year, state, utility number, county FIPS, evidence).
+# `year` is the EIA year in which the problem was found. Every correction applies to ALL years (user decision,
+# 2026-12-08: much of the evidence is a 2022 map). Set CORRECTIONS_ALL_YEARS = False to apply by tagged year.
 # Add a pair only with evidence from outside the IPF that the utility serves the county.
 TERRITORY_ADDITIONS = [
     (2020, 'OK', 8183, '40065', 'Harmon Electric also serves Jackson County but EIA 2020 omits it; '
@@ -37,6 +42,9 @@ TERRITORY_ADDITIONS = [
     (2020, 'NC', 1891, '37043', 'Blue Ridge Mountain EMC (GA-based) serves Clay and Cherokee Counties NC but EIA 2020 lists only '
                                 'Cherokee; co-op website https://www.brmemc.com and the HIFLD polygon (94% of Clay homes), '
                                 'user checked 2026-12-04'),
+    (2020, 'VA', 10171, '51720', 'Kentucky Utilities (as Old Dominion Power) serves Norton city, for which EIA 2020 lists no '
+                                 'utility; the City of Norton information sheet names Old Dominion Power for electricity '
+                                 '(http://www.nortonva.org/DocumentCenter/View/733), user checked 2026-12-07'),
 ]
 
 
@@ -61,25 +69,201 @@ TERRITORY_REMOVALS = [
 ]
 
 
+CORRECTIONS_ALL_YEARS = True
+
+
+def active_corrections(entries: list, year: int) -> list:
+    """The entries of TERRITORY_ADDITIONS or TERRITORY_REMOVALS that apply to `year`."""
+    return [e for e in entries if CORRECTIONS_ALL_YEARS or e[0] == year]
+
+
 def correct_territory_pairs(pairs: pd.DataFrame, year: int) -> pd.DataFrame:
     """Apply TERRITORY_ADDITIONS, then TERRITORY_REMOVALS. Added pairs copy the utility-state's other columns."""
     new = []
-    for y, state, utility, fips, _ in TERRITORY_ADDITIONS:
-        if y != year:
-            continue
+    for _, state, utility, fips, _ in active_corrections(TERRITORY_ADDITIONS, year):
         own = pairs[(pairs['State'] == state) & (pairs['Utility Number'] == utility)]
         assert len(own), f'Utility {utility} has no pairs in {state}'
         if fips not in set(own['fips']):
             new.append(own.iloc[[0]].assign(fips=fips))
     out = pd.concat([pairs, *new], ignore_index=True)
-    for y, state, utility, fips, _ in TERRITORY_REMOVALS:
-        if y != year:
-            continue
+    for _, state, utility, fips, _ in active_corrections(TERRITORY_REMOVALS, year):
         own = (out['State'] == state) & (out['Utility Number'] == utility)
         drop = own & (out['fips'] == fips)
-        assert (own & ~drop).any(), f'Removing {fips} would leave utility {utility} with no county in {state}'
+        assert not drop.any() or (own & ~drop).any(), f'Removing {fips} would leave utility {utility} with no county in {state}'
         out = out[~drop]
     return out.reset_index(drop=True)
+
+
+def add_texas_wires(sales: pd.DataFrame, delivery: pd.DataFrame) -> pd.DataFrame:
+    """Add Texas's wires utilities to Sales_Ult_Cust as Part C rows, for customer counts by wires utility only.
+
+    In the competitive area, retailers report bundled sales on Part D, and the wires companies appear only in
+    Delivery_Companies (same layout, header=2). Part D customers are not added: a co-op's Part D sales (Nueces) are
+    retail sales over other companies' wires (its meter count equals its Part A + delivery customers, notebook 02).
+    Do not use the result for revenue or sales: Part D already includes delivery.
+    """
+    wires = delivery[delivery['State'].notna()]
+    assert (wires['State'] == 'TX').all() and (wires['Part'] == 'C').all()
+    return pd.concat([sales, wires[sales.columns]], ignore_index=True)
+
+
+# Texas utility territories come from the Public Utility Commission of Texas map instead of HIFLD (user decision,
+# 2026-12-07; notebook 04). Its polygons carry no EIA number, so each is matched by name: COMPANY_NAME, plus '[CCN_NO]'
+# where two polygons share a name. The comment on each line is the EIA-861 name. Map viewer:
+# https://experience.arcgis.com/experience/a097c23753814128aba0de41bbd729cd
+PUCT_TX_UTILITY = {
+    'Bailey County Electric Coop Association': 1169,  # Bailey County Elec Coop Assn
+    'Bandera Electric Cooperative, Inc.': 1175,  # Bandera Electric Coop, Inc
+    'Bartlett Electric Cooperative, Inc.': 1273,  # Bartlett Electric Coop, Inc
+    'Big Country Electric Cooperative, Inc.': 1591,  # Big Country Electric Coop, Inc
+    'Bluebonnet Electric Cooperative, Inc.': 1892,  # Bluebonnet Electric Coop, Inc
+    'Bowie-Cass Electric Cooperative, Inc.': 2049,  # Bowie-Cass Electric Coop, Inc
+    'Central Texas Electric Cooperative, Inc.': 3282,  # Central Texas Elec Coop, Inc
+    'Cherokee County Electric Cooperative Association': 3470,  # Cherokee County Elec Coop Assn
+    'Coleman County Electric Cooperative, Inc.': 3938,  # Coleman County Elec Coop, Inc
+    'Comanche Electric Cooperative Association': 4295,  # Comanche County Elec Coop Assn
+    'Concho Valley Electric Cooperative, Inc.': 4146,  # Concho Valley Elec Coop Inc
+    'CoServ Electric Cooperative, Inc.': 5078,  # Denton County Elec Coop, Inc
+    'Deaf Smith Electric Cooperative, Inc.': 4939,  # Deaf Smith Electric Coop, Inc
+    'Deep East Texas Electric Cooperative, Inc.': 4975,  # Deep East Texas Elec Coop Inc
+    'Fannin County Electric Cooperative, Inc.': 6173,  # Fannin County Electric Coop
+    'Farmers Electric Cooperative, Inc. [30054]': 6198,  # Farmers Electric Coop, Inc - (NM)
+    'Farmers Electric Cooperative, Inc. [30055]': 6182,  # Farmers Electric Coop, Inc - (TX)
+    'Fayette Electric Cooperative, Inc.': 6183,  # Fayette Electric Coop, Inc
+    'Fort Belknap Electric Cooperative, Inc.': 6611,  # Fort Belknap Electric Coop Inc
+    'Grayson-Collin Electric Cooperative, Inc.': 7559,  # Grayson-Collin Elec Coop, Inc
+    'Greenbelt Electric Cooperative, Inc.': 7561,  # Greenbelt Electric Coop, Inc
+    'Guadalupe Valley Electric Cooperative, Inc.': 7752,  # Guadalupe Valley Elec Coop Inc
+    'Hamilton County Electric Cooperative Association': 7979,  # Hamilton County Elec Coop Assn
+    'Harmon Electric Association, Inc.': 8183,  # Harmon Electric Assn Inc
+    'Heart of Texas Electric Cooperative, Inc.': 55982,  # Heart of Texas Electric Coop
+    'HILCO Electric Cooperative, Inc.': 8620,  # HILCO Electric Cooperative, Inc.
+    'Houston County Electric Cooperative, Inc.': 8898,  # Houston County Elec Coop Inc
+    'J-A-C Electric Cooperative, Inc.': 9422,  # J-A-C Electric Coop Inc
+    'Jackson Electric Cooperative, Inc.': 9590,  # Jackson Electric Coop, Inc - (TX)
+    'Jasper-Newton Electric Cooperative, Inc.': 9668,  # Jasper-Newton Elec Coop, Inc
+    'Karnes Electric Cooperative, Inc.': 10009,  # Karnes Electric Coop Inc
+    'Lamar County Electric Cooperative Association': 10649,  # Lamar County Elec Coop Assn
+    'Lamb County Electric Cooperative, Inc.': 10625,  # Lamb County Electric Coop, Inc
+    'Lea County Electric Cooperative, Inc.': 10817,  # Lea County Electric Coop, Inc
+    'Lighthouse Electric Cooperative, Inc.': 11014,  # Lighthouse Electric Coop, Inc
+    'Lyntegar Electric Cooperative, Inc.': 11364,  # Lyntegar Electric Coop, Inc
+    'Magic Valley Electric Cooperative, Inc.': 11501,  # Magic Valley Electric Coop Inc
+    'Medina Electric Cooperative, Inc.': 12268,  # Medina Electric Coop, Inc
+    'Mid-South Electric Cooperative Association': 12452,  # Mid-South Electric Coop Assn
+    'Navarro County Electric Cooperative, Inc.': 13332,  # Navarro County Elec Coop, Inc
+    'Navasota Valley Electric Cooperative, Inc.': 16146,  # Navasota Valley Elec Coop, Inc
+    'North Plains Electric Cooperative, Inc.': 13757,  # North Plains Electric Coop Inc
+    'Nueces Electric Cooperative, Inc.': 13830,  # Nueces Electric Cooperative
+    'Panola-Harrison Electric Cooperative, Inc.': 14424,  # Panola-Harrison Elec Coop, Inc
+    'Pedernales Electric Cooperative, Inc.': 14626,  # Pedernales Electric Coop, Inc
+    'PenTex Energy': 4262,  # Cooke County Elec Coop Assn
+    'Rio Grande Electric Cooperative, Inc.': 16057,  # Rio Grande Electric Coop, Inc
+    'Rita Blanca Electric Cooperative, Inc.': 16063,  # Rita Blanca Electric Coop, Inc
+    'Rusk County Electric Cooperative, Inc.': 16461,  # Rusk County Electric Coop, Inc
+    'Sam Houston Electric Cooperative, Inc.': 16613,  # Sam Houston Electric Coop Inc
+    'San Bernard Electric Cooperative, Inc.': 16638,  # San Bernard Electric Coop, Inc
+    'San Patricio Electric Cooperative, Inc.': 16627,  # San Patricio Electric Coop Inc
+    'South Plains Electric Cooperative, Inc.': 17561,  # South Plains Electric Coop Inc
+    'Southwest Arkansas Electric Cooperative Corp.': 17671,  # Southwest Arkansas E C C
+    'Southwest Rural Electric Association, Inc.': 17681,  # Southwest Rural Elec Assn Inc
+    'Southwest Texas Electric Cooperative, Inc.': 17693,  # Southwest Texas Elec Coop, Inc
+    'Southwestern Electric Cooperative, Inc.': 17715,  # Southwestern Electric Coop Inc - (NM)
+    'Swisher Electric Cooperative, Inc.': 18199,  # Swisher Electric Coop, Inc
+    'Taylor Electric Cooperative, Inc.': 27369,  # Taylor Electric Coop Inc - (TX)
+    'Tri-County Electric Cooperative, Inc. [XXXXX]': 19160,  # Tri-County Electric Coop, Inc (OK)
+    'Tri-County Electric Cooperative, Inc. [30162]': 19159,  # Tri-County Electric Coop, Inc (TX)
+    'Trinity Valley Electric Cooperative, Inc.': 18976,  # Trinity Valley Elec Coop Inc
+    'United Electric Cooperative Services, Inc.': 19490,  # United Electric Coop Service Inc - (TX)
+    'Upshur-Rural Electric Cooperative Corp.': 19579,  # Upshur Rural Elec Coop Corp
+    'Victoria Electric Cooperative, Inc.': 19806,  # Victoria Electric Coop, Inc
+    'Wharton County Electric Cooperative, Inc.': 20472,  # Wharton County Elec Coop, Inc
+    'Wise Electric Cooperative, Inc.': 20948,  # Wise Electric Coop Inc
+    'Wood County Electric Cooperative, Inc.': 20927,  # Wood County Electric Coop, Inc
+    'Austin Energy': 1015,  # Austin Energy
+    'Bartlett City of': 1287,  # City of Bartlett - (TX)
+    'Bastrop Power & Light': 1324,  # City of Bastrop - (TX)
+    'Bellville Light & Power System': 1519,  # City of Bellville - (TX)
+    'Boerne Utilities': 1913,  # City of Boerne
+    'Bowie Utilities': 2050,  # City of Bowie - (TX)
+    'Brady Water & Light Works': 2135,  # City of Brady - (TX)
+    'Brenham Municipal Light & Power System': 2194,  # City of Brenham - (TX)
+    'Bridgeport Light & Power System': 2210,  # City of Bridgeport - (TX)
+    'Brownfield Municipal Power & Light': 2404,  # City of Brownfield - (TX)
+    'Brownsville Public Utilities Board': 2409,  # Brownsville Public Utilities Board
+    'BTU Rural Electric Division': 2442,  # City of Bryan - (TX)
+    'Burnet Utilities': 2559,  # City of Burnet - (TX)
+    'Caldwell City Government': 2800,  # City of Caldwell
+    'Castroville Utility System': 3168,  # City of Castroville - (TX)
+    'Coleman Municipal Power & Light Department': 3923,  # City of Coleman - (TX)
+    'College Station Utilities': 3940,  # City of College Station - (TX)
+    'CPS Energy': 16604,  # City of San Antonio - (TX)
+    'Cuero Electric Utility': 4610,  # City of Cuero - (TX)
+    'Denton Municipal Electric': 5063,  # City of Denton - (TX)
+    'Electra Electric Department': 5744,  # City of Electra - (TX)
+    'Farmersville Municipal Light & Power': 6203,  # City of Farmersville - (TX)
+    'Flatonia Electric Department': 6396,  # City of Flatonia - (TX)
+    'Floresville Electric Light & Power System': 6427,  # City of Floresville
+    'Floydada Electric Department': 6472,  # City of Floydada - (TX)
+    'Fredericksburg Electric Utility': 6758,  # City of Fredericksburg - (TX)
+    'Garland Power & Light System': 6958,  # City of Garland - (TX)
+    'Georgetown Utility Systems': 7129,  # City of Georgetown - (TX)
+    'Giddings Light & Power System': 7184,  # City of Giddings - (TX)
+    'Goldsmith City Government': 7419,  # City of Goldsmith - (TX)
+    'Goldthwaite Utilities': 7368,  # City of Goldthwaite - (TX)
+    'Gonzales Electric System': 7370,  # City of Gonzales - (TX)
+    'Granbury Municipal Electric Department': 7480,  # City of Granbury - (TX)
+    'Greenville Electric Utility System': 7634,  # City of Greenville - (TX)
+    'Hallettsville Municipal Utilities': 7958,  # City of Hallettsville - (TX)
+    'Hearne Municipal Electric System': 8359,  # City of Hearne - (TX)
+    'Hemphill City Government': 8432,  # City of Hemphill - (TX)
+    'Hempstead Electric Department': 8435,  # City of Hempstead - (TX)
+    'Hondo Electric System': 8801,  # City of Hondo - (TX)
+    'Jasper Light & Power System': 9664,  # City of Jasper - (TX)
+    'Kerrville Public Utility Board': 28604,  # Kerrville Public Utility Board
+    'Kirbyville Light & Power Company': 10359,  # Kirbyville Light & Power Co
+    'La Grange Utilities': 10532,  # City of La Grange - (TX)
+    'Lampasas Public Utilities': 10656,  # City of Lampasas - (TX)
+    'Lexington Municipal Electric Department': 10969,  # City of Lexington - (TX)
+    'Liberty Municipal Electric System': 10982,  # City of Liberty - (TX)
+    'Livingston Municipal Electric System': 11097,  # City of Livingston - (TX)
+    'Llano Utilities': 11103,  # City of Llano - (TX)
+    'Lockhart Utilities': 11119,  # City of Lockhart - (TX)
+    'Lubbock Power & Light System': 11292,  # City of Lubbock - (TX)
+    'Luling Utilities': 11316,  # City of Luling - (TX)
+    'Mason Utilities': 11793,  # City of Mason - (TX)
+    'Moulton Electric Department': 13025,  # City of Moulton - (TX)
+    'New Braunfels Utilities': 13418,  # City of New Braunfels - (TX)
+    'Newton Municipal Utilities': 13603,  # City of Newton - (TX)
+    'Robstown Utility System': 16175,  # City of Robstown - (TX)
+    'San Augustine Light & Water Department': 16605,  # City of San Augustine - (TX)
+    'San Marcos Electric Utility': 28978,  # City of San Marcos - (TX)
+    'San Saba City of': 28981,  # City of San Saba - (TX)
+    'Sanger Electric System': 16647,  # City of Sanger - (TX)
+    'Schulenburg Utilities Department': 16765,  # City of Schulenburg - (TX)
+    'Seguin Electric System': 16900,  # City of Seguin - (TX)
+    'Seymour City Government': 16961,  # City of Seymour - (TX)
+    'Shiner City of': 17101,  # City of Shiner - (TX)
+    'Smithville Utilities Department': 17453,  # City of Smithville - (TX)
+    'Timpson Light & Water Department': 18933,  # City of Timpson - (TX)
+    'Tulia Municipal Power & Light': 19264,  # City of Tulia
+    'Waelder Electric Department': 19952,  # City of Waelder - (TX)
+    'Weatherford Municipal Utility System': 20230,  # Weatherford Mun Utility System
+    'Weimar Electric Utilities': 20331,  # City of Weimar - (TX)
+    'Whitesboro Electric Utility': 20588,  # City of Whitesboro - (TX)
+    'Yoakum Municipal Utilities': 21108,  # City of Yoakum - (TX)
+    'AEP Texas Inc.': 3278,  # AEP Texas Central Company
+    'CenterPoint Energy Houston Electric, LLC': 8901,  # CenterPoint Energy
+    'El Paso Electric Company': 5701,  # El Paso Electric Co
+    'Entergy Texas, Inc.': 55937,  # Entergy Texas Inc.
+    'Oncor Electric Delivery Company LLC': 44372,  # Oncor Electric Delivery Company LLC
+    'Southwestern Electric Power Company': 17698,  # Southwestern Electric Power Co
+    'Southwestern Public Service Company': 17718,  # Southwestern Public Service Co
+    'Texas-New Mexico Power Company': 40051,  # Texas-New Mexico Power Co
+}
+# The map has one AEP Texas polygon for two EIA companies. 20404 (AEP Texas North) takes the part in the counties EIA
+# lists for it; the rest is 3278 (AEP Texas Central).
+PUCT_TX_SHARED = {20404: 3278}
 
 
 # Short-form (EIA-861S) residential customers. See short_form_allocation.
@@ -247,14 +431,51 @@ def split_state_prices(sales: pd.DataFrame, cca_utility: dict = CCA_UTILITY_2020
     a = s[(s['Part'] == 'A') & (s['Utility Number'] != 99999)].groupby(idx)[cols].sum()
     d = cr.groupby(idx)[cols + ['energy_rev']].sum()
     out = d.add_suffix('_C').rename(columns={'energy_rev_C': 'energy_rev'}).join(a.add_suffix('_A')).fillna(0)
-    out = out[out['mwh_C'] > 0]
+    out = _blend(out[out['mwh_C'] > 0].copy())
+    out.index = out.index.set_levels(out.index.levels[1].astype(int), level=1)
+    return out
+
+
+def _blend(out: pd.DataFrame) -> pd.DataFrame:
+    """Add the blended, bundled-only and delivery-only rates to a table of delivery utilities."""
     mwh = out['mwh_A'] + out['mwh_C']
     out['rate'] = (out['rev_A'] + out['rev_C'] + out['energy_rev']) / mwh                    # $/kWh
     out['kwh_per_cust'] = mwh * 1000 / (out['n_A'] + out['n_C'])
     out['rate_bundled'] = (out['rev_A'] / out['mwh_A']).where(out['mwh_A'] > 0)
     out['rate_split'] = (out['rev_C'] + out['energy_rev']) / out['mwh_C']
     out['split_share'] = out['n_C'] / (out['n_A'] + out['n_C'])
-    out.index = out.index.set_levels(out.index.levels[1].astype(int), level=1)
+    return out
+
+
+def texas_prices(sales: pd.DataFrame, delivery: pd.DataFrame) -> pd.DataFrame:
+    """Rates for the Texas wires companies, indexed and laid out like split_state_prices.
+
+    Competitive-area customers buy from retailers, who report on Part D (delivery revenue included, no territory).
+    The wires companies report delivery customers, MWh and revenue in Delivery_Companies (header=2), as Part C.
+    The two differ slightly in MWh, so delivery MWh and revenue are first scaled to Part D's MWh (delivery price per
+    kWh unchanged). Then one energy price, (Part D revenue - delivery revenue) / Part D MWh, applies everywhere, and
+    each wires company adds its own delivery price. Competitive-area MWh and revenue then equal Part D's.
+    A wires company that also has bundled customers (Nueces Co-op) is blended, as in the split states.
+    """
+    cols = {'Count': 'n', 'Megawatthours': 'mwh', 'Thousand Dollars': 'rev'}
+    def numbers(df):
+        return df.assign(**{new: pd.to_numeric(df[old], errors='coerce').fillna(0) for old, new in cols.items()})
+
+    s = numbers(sales[(sales['State'] == 'TX') & (sales['Ownership'] != 'Behind the Meter')])
+    assert set(s['Part']) <= {'A', 'D'}, 'Texas now has energy-only or delivery-only sales rows'
+    w = numbers(delivery[delivery['State'].notna()])
+    assert (w['State'] == 'TX').all() and (w['Part'] == 'C').all()
+    w = w.groupby('Utility Number')[list(cols.values())].sum()
+    d = s[s['Part'] == 'D'][['mwh', 'rev']].sum()
+
+    scale = d['mwh'] / w['mwh'].sum()
+    out = pd.DataFrame({'n_C': w['n'], 'mwh_C': w['mwh'] * scale, 'rev_C': w['rev'] * scale})
+    out['energy_rev'] = out['mwh_C'] * (d['rev'] - out['rev_C'].sum()) / d['mwh']
+    a = s[(s['Part'] == 'A') & s['Utility Number'].isin(w.index)].groupby('Utility Number')[list(cols.values())].sum()
+    out = out.join(a.add_suffix('_A')).fillna(0)
+    assert np.isclose(out['mwh_C'].sum(), d['mwh']) and np.isclose((out['rev_C'] + out['energy_rev']).sum(), d['rev'])
+    out = _blend(out)
+    out.index = pd.MultiIndex.from_arrays([['TX'] * len(out), out.index.astype(int)], names=['State', 'Utility Number'])
     return out
 
 

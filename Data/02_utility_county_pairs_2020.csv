@@ -1275,6 +1275,50 @@ Utility Number,utility,State,fips,res_cust,ownership
 3273,"Central New Mexico El Coop, Inc",NM,35053,16385.0,Cooperative
 3273,"Central New Mexico El Coop, Inc",NM,35057,16385.0,Cooperative
 3273,"Central New Mexico El Coop, Inc",NM,35061,16385.0,Cooperative
+3278,AEP Texas Central Company,TX,48007,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48013,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48025,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48047,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48055,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48057,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48061,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48089,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48123,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48127,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48131,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48137,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48163,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48175,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48177,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48187,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48215,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48239,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48247,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48249,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48255,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48261,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48271,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48273,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48283,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48297,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48321,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48323,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48311,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48325,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48355,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48385,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48391,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48409,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48427,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48463,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48465,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48469,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48479,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48481,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48489,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48493,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48505,742738.0,Investor Owned
+3278,AEP Texas Central Company,TX,48507,742738.0,Investor Owned
 3282,"Central Texas Elec Coop, Inc",TX,48031,35784.0,Cooperative
 3282,"Central Texas Elec Coop, Inc",TX,48171,35784.0,Cooperative
 3282,"Central Texas Elec Coop, Inc",TX,48259,35784.0,Cooperative
@@ -3725,6 +3769,18 @@ Utility Number,utility,State,fips,res_cust,ownership
 8898,Houston County Elec Coop Inc,TX,48313,20502.0,Cooperative
 8898,Houston County Elec Coop Inc,TX,48455,20502.0,Cooperative
 8898,Houston County Elec Coop Inc,TX,48471,20502.0,Cooperative
+8901,CenterPoint Energy,TX,48015,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48039,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48071,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48089,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48157,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48167,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48201,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48291,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48321,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48339,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48473,2277414.0,Investor Owned
+8901,CenterPoint Energy,TX,48481,2277414.0,Investor Owned
 8911,Howard Electric Coop,MO,29019,3104.495481819359,Cooperative
 8911,Howard Electric Coop,MO,29041,3104.495481819359,Cooperative
 8911,Howard Electric Coop,MO,29089,3104.495481819359,Cooperative
@@ -6432,14 +6488,14 @@ Utility Number,utility,State,fips,res_cust,ownership
 13819,City of Norton,KS,20137,1450.8998748332142,Municipal
 13825,Norwalk Third Taxing District,CT,09001,3114.917201344332,Municipal
 13826,City of Norway,MI,26043,1848.0,Municipal
-13830,Nueces Electric Cooperative,TX,48047,15736.0,Cooperative
-13830,Nueces Electric Cooperative,TX,48131,15736.0,Cooperative
-13830,Nueces Electric Cooperative,TX,48249,15736.0,Cooperative
-13830,Nueces Electric Cooperative,TX,48261,15736.0,Cooperative
-13830,Nueces Electric Cooperative,TX,48273,15736.0,Cooperative
-13830,Nueces Electric Cooperative,TX,48297,15736.0,Cooperative
-13830,Nueces Electric Cooperative,TX,48311,15736.0,Cooperative
-13830,Nueces Electric Cooperative,TX,48355,15736.0,Cooperative
+13830,Nueces Electric Cooperative,TX,48047,16655.0,Cooperative
+13830,Nueces Electric Cooperative,TX,48131,16655.0,Cooperative
+13830,Nueces Electric Cooperative,TX,48249,16655.0,Cooperative
+13830,Nueces Electric Cooperative,TX,48261,16655.0,Cooperative
+13830,Nueces Electric Cooperative,TX,48273,16655.0,Cooperative
+13830,Nueces Electric Cooperative,TX,48297,16655.0,Cooperative
+13830,Nueces Electric Cooperative,TX,48311,16655.0,Cooperative
+13830,Nueces Electric Cooperative,TX,48355,16655.0,Cooperative
 13831,City of Norwich - (CT),CT,09011,18072.0,Municipal
 13838,"Northfork Electric Coop, Inc",OK,40009,5462.002885354171,Cooperative
 13838,"Northfork Electric Coop, Inc",OK,40039,5462.002885354171,Cooperative
@@ -10019,6 +10075,57 @@ Utility Number,utility,State,fips,res_cust,ownership
 20401,West River Electric Assn Inc,SD,46103,16148.0,Cooperative
 20401,West River Electric Assn Inc,SD,46102,16148.0,Cooperative
 20401,West River Electric Assn Inc,SD,46137,16148.0,Cooperative
+20404,AEP Texas North Company,TX,48009,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48023,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48043,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48045,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48049,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48059,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48075,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48081,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48083,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48095,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48101,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48103,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48105,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48125,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48133,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48137,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48151,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48155,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48171,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48191,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48197,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48207,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48235,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48243,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48253,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48263,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48267,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48269,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48275,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48319,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48307,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48327,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48345,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48353,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48371,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48377,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48383,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48389,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48399,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48413,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48417,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48429,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48431,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48433,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48435,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48441,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48447,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48451,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48461,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48485,153171.0,Investor Owned
+20404,AEP Texas North Company,TX,48487,153171.0,Investor Owned
 20413,Mountrail-Williams Elec Coop,ND,38013,12624.0,Cooperative
 20413,Mountrail-Williams Elec Coop,ND,38023,12624.0,Cooperative
 20413,Mountrail-Williams Elec Coop,ND,38055,12624.0,Cooperative
@@ -10718,6 +10825,48 @@ Utility Number,utility,State,fips,res_cust,ownership
 38084,Great Lakes Energy Coop,MI,26139,115907.0,Cooperative
 38084,Great Lakes Energy Coop,MI,26165,115907.0,Cooperative
 40036,Westfield Electric Company,WI,55077,693.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48009,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48023,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48035,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48039,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48077,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48085,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48093,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48097,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48099,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48105,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48113,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48121,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48133,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48143,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48147,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48159,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48167,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48181,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48193,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48217,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48221,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48231,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48237,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48251,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48277,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48321,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48309,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48337,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48363,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48371,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48379,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48387,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48389,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48395,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48425,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48429,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48443,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48449,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48467,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48475,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48495,215649.0,Investor Owned
+40051,Texas-New Mexico Power Co,TX,48503,215649.0,Investor Owned
 40127,Clarke-Washington E M C,AL,01025,18603.0,Cooperative
 40127,Clarke-Washington E M C,AL,01099,18603.0,Cooperative
 40127,Clarke-Washington E M C,AL,01129,18603.0,Cooperative
@@ -10882,6 +11031,105 @@ Utility Number,utility,State,fips,res_cust,ownership
 40548,Unalakleet Valley Elec Coop,AK,02180,270.21635362236975,Cooperative
 40606,City of Grand Island - (NE),NE,31079,21737.0,Municipal
 40606,City of Grand Island - (NE),NE,31121,21737.0,Municipal
+44372,Oncor Electric Delivery Company LLC,TX,48001,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48003,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48005,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48009,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48021,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48023,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48027,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48033,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48035,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48049,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48053,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48073,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48077,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48081,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48083,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48085,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48093,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48095,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48097,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48099,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48103,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48109,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48113,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48115,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48119,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48121,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48133,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48135,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48139,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48143,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48145,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48147,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48151,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48161,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48165,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48173,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48181,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48213,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48215,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48217,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48221,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48223,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48225,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48227,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48231,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48235,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48237,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48251,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48257,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48263,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48277,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48281,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48289,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48293,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48301,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48305,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48317,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48319,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48307,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48309,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48327,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48329,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48331,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48333,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48335,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48337,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48347,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48349,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48353,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48363,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48367,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48371,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48383,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48387,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48389,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48397,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48401,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48411,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48415,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48417,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48423,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48425,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48429,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48431,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48439,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48445,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48451,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48453,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48455,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48461,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48467,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48475,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48485,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48487,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48491,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48495,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48497,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48499,3220740.0,Investor Owned
+44372,Oncor Electric Delivery Company LLC,TX,48503,3220740.0,Investor Owned
 49826,Mohegan Tribal Utility Authority,CT,09011,61.06125878399022,Political Subdivision
 49986,Southwest Iowa Rural Elec Coop,IA,19001,5109.10742917058,Cooperative
 49986,Southwest Iowa Rural Elec Coop,IA,19003,5109.10742917058,Cooperative
@@ -11120,3 +11368,4 @@ Utility Number,utility,State,fips,res_cust,ownership
 19454,City of Unalaska - (AK),AK,02016,713.3431718683802,Municipal
 7140,Georgia Power Co,GA,13051,2277256.0,Investor Owned
 1891,Blue Ridge Mountain EMC - (GA),NC,37043,14691.0,Cooperative
+10171,Kentucky Utilities Co,VA,51720,23170.0,Investor Owned
