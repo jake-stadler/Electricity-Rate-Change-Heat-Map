@@ -8,3 +8,5 @@ Data/blocks_2020/
 Data/territory_polygons/
 # CEC CCA territory layer and TIGER places, re-fetched by notebook 07
 Data/cca_territories/
+# Census county boundaries, re-fetched by notebook 08
+Data/county_boundaries/
