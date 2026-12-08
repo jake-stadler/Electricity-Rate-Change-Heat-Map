@@ -1,9 +1,64 @@
 """Shared lookups and name matching used across the numbered notebooks."""
+import io
+import os
 import re
 import unicodedata
+import zipfile
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import requests
+
+# Two different years run through the pipeline.
+# BASE_YEAR: what is held fixed for every data year (user decision, 2026-12-08): the Census inputs (DHC, ACS, PUMS), the
+#   county model's fitted coefficients, the farm count, and the blocks and territory polygons behind the IPF seed.
+# YEAR: the data year being estimated (EIA-861 files, state totals, utility prices, output file names). It defaults to
+#   BASE_YEAR; set the EIA_YEAR environment variable to run another year.
+BASE_YEAR = 2020
+YEAR = int(os.environ.get('EIA_YEAR', BASE_YEAR))
+
+EIA861_URLS = ['https://www.eia.gov/electricity/data/eia861/archive/zip/f861{}.zip',     # earlier years
+               'https://www.eia.gov/electricity/data/eia861/zip/f861{}.zip']             # latest year
+# Published state totals, 2010 onward, used to check our utility sums
+EIA_STATE_TOTALS_URL = 'https://www.eia.gov/electricity/data/state/xls/861/HS861%202010-.xlsx'
+
+
+def fetch_eia861(year: int, data: Path = Path('Data')) -> Path:
+    """Return the folder with `year`'s EIA-861 files, downloading and unzipping them if they are not there."""
+    out = data / 'eia861' / str(year)
+    if (out / f'Sales_Ult_Cust_{year}.xlsx').exists():
+        return out
+    for url in EIA861_URLS:
+        r = requests.get(url.format(year), timeout=300)
+        if r.ok and r.content[:2] == b'PK':      # a missing year redirects to a web page, not a zip
+            zipfile.ZipFile(io.BytesIO(r.content)).extractall(out)
+            assert (out / f'Sales_Ult_Cust_{year}.xlsx').exists(), f'{url.format(year)} has no Sales_Ult_Cust_{year}.xlsx'
+            return out
+    raise FileNotFoundError(f'No EIA-861 zip found for {year}')
+
+
+def fetch_eia_state_totals(year: int, data: Path = Path('Data')) -> Path:
+    """Return the cached file of EIA's published state totals, downloading it if it does not cover `year`."""
+    path = data / 'eia861' / 'HS861_2010-.xlsx'
+    def covers(p):
+        years = pd.read_excel(p, sheet_name='Total Electric Industry', usecols=[0], header=None)[0]
+        return bool((pd.to_numeric(years, errors='coerce') == year).any())
+    if not (path.exists() and covers(path)):
+        r = requests.get(EIA_STATE_TOTALS_URL, timeout=300)
+        r.raise_for_status()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(r.content)
+        assert covers(path), f'EIA state totals do not include {year}'
+    return path
+
+
+def county_housing_units(year: int, census_units: pd.Series) -> pd.Series:
+    """County housing units for the data year. `census_units` are the BASE_YEAR census counts."""
+    if year == BASE_YEAR:
+        return census_units
+    # Planned: census_units x (Census annual estimate for `year` / the estimate's April 2020 base), by county.
+    raise NotImplementedError(f'County housing units for {year} are not built yet')
 
 FIPS_TO_ABBR = {
     '01': 'AL', '02': 'AK', '04': 'AZ', '05': 'AR', '06': 'CA', '08': 'CO', '09': 'CT', '10': 'DE', '11': 'DC',
@@ -92,6 +147,28 @@ def correct_territory_pairs(pairs: pd.DataFrame, year: int) -> pd.DataFrame:
         assert not drop.any() or (own & ~drop).any(), f'Removing {fips} would leave utility {utility} with no county in {state}'
         out = out[~drop]
     return out.reset_index(drop=True)
+
+
+# Pairs whose utility polygon is known to be wrong, so the seed treats them as having no polygon (weight = county
+# housing units). Same fields as TERRITORY_ADDITIONS, without the year. An entry only matters in years EIA lists the pair.
+_FPL_PANHANDLE = ('FPL took over Gulf Power: EIA lists these counties under Gulf Power (7801) through 2021 and under FPL from 2022. '
+                  'The HIFLD FPL polygon cites a 2012 FPL territory map (validated 2018) and does not reach them, and the layer '
+                  'has no Gulf Power polygon. Weighted as Gulf Power was in 2020; user decision 2026-12-08')
+SEED_NO_POLYGON = [('FL', 6452, fips, _FPL_PANHANDLE) for fips in
+                   ('12005', '12033', '12059', '12063', '12091', '12113', '12131', '12133')]
+# Bay, Escambia, Holmes, Jackson, Okaloosa, Santa Rosa, Walton, Washington
+
+
+def apply_seed_exceptions(polygon_homes: pd.DataFrame) -> pd.DataFrame:
+    """Set 'has polygon' to False for the SEED_NO_POLYGON pairs in a table written by notebook 04."""
+    out = polygon_homes.copy()
+    listed = pd.MultiIndex.from_tuples([e[:3] for e in SEED_NO_POLYGON])
+    hit = pd.MultiIndex.from_frame(out[['State', 'Utility Number', 'fips']]).isin(listed)
+    assert (out.loc[hit, 'homes inside'] == 0).all(), 'A polygon now has homes in an excepted county: review SEED_NO_POLYGON'
+    out.loc[hit, 'has polygon'] = False
+    if hit.any():
+        print(f'Pairs treated as having no polygon (SEED_NO_POLYGON): {hit.sum()}')
+    return out
 
 
 def add_texas_wires(sales: pd.DataFrame, delivery: pd.DataFrame) -> pd.DataFrame:
@@ -388,9 +465,11 @@ CCA_UTILITY_2020 = {
     63724: _SCE, 63716: _SCE,
     61503: _SDGE,
 }
+# One mapping per data year, so a year without its own entry fails instead of borrowing another year's.
+CCA_UTILITY = {2020: CCA_UTILITY_2020}
 
 
-def split_state_prices(sales: pd.DataFrame, cca_utility: dict = CCA_UTILITY_2020) -> pd.DataFrame:
+def split_state_prices(sales: pd.DataFrame, cca_utility: dict) -> pd.DataFrame:
     """Rates for delivery utilities in the split delivery/energy states, indexed by (State, Utility Number).
 
     A delivery utility's customers are its bundled (Part A) plus delivery-only (Part C) customers, the IPF column.
