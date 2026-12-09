@@ -13,3 +13,6 @@ Data/county_boundaries/
 
 # FCC Staff Block Estimates, added by hand (too large for GitHub)
 Data/fcc/
+
+# Executed copies of the notebooks for years other than 2020 (made by the year runner)
+runs/

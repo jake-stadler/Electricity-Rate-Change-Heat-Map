@@ -231,6 +231,15 @@ _AEP_METERS = 'AEP residential meter count jumps 2022-2023 while its customer co
 TX_METER_CHECK_EXEMPT = {(year, utility): _AEP_METERS for year in (2022, 2023) for utility in (3278, 20404)}
 # 3278 AEP Texas Central Company, 20404 AEP Texas North Company
 
+# California: notebook 06 checks that the customers of the CCAs assigned to a delivery utility do not exceed its delivery-only
+# (Part C) customers. In a launch year they can: the utility's count looks like a 12-month average, the CCAs' own counts do not.
+# 2021, SDG&E (16609): 33,869 delivery-only against 50,773 for Clean Energy Alliance (launched May 2021, 44,456), Solana Beach
+# (6,306) and San Diego Community Power (11); 33,869 is two thirds of 50,773, as eight months of an average would give
+# (50,773 x 8/12 = 33,849), while the MWh agree (148,294 delivery-only, 148,173 for the CCAs).
+# Rates use Part C counts and CCA revenue per kWh, so they are not affected; notebook 07a scales the CCAs down to fit.
+_CCA_LAUNCH = 'CCA customers exceed the delivery utility\'s delivery-only count in a launch year; see comment above'
+CCA_COUNT_CHECK_EXEMPT = {(2021, 16609): _CCA_LAUNCH}
+
 
 def add_texas_wires(sales: pd.DataFrame, delivery: pd.DataFrame) -> pd.DataFrame:
     """Add Texas's wires utilities to Sales_Ult_Cust as Part C rows, for customer counts by wires utility only.
@@ -557,8 +566,14 @@ CCA_UTILITY_2020 = {
     63724: _SCE, 63716: _SCE,
     61503: _SDGE,
 }
+# 2021 adds three CCAs (same CPUC report): Clean Energy Alliance (formerly Solana Beach; expansion May 2021) and San Diego
+# Community Power (11 customers in EIA 2021; main launch February 2022) under SDG&E, Santa Barbara Clean Energy (launch
+# October 1, 2021) under SCE. Central Coast Community Energy (61432) serves PG&E and SCE territory, but this mapping holds
+# one utility per CCA, so it stays with PG&E: its SCE area was 34 of 4,507 GWh in 2021 (about 0.8%). The CPUC report plans
+# 543 GWh more in SCE territory from January 2022, so 2022 needs a split or a flag.
+CCA_UTILITY_2021 = {**CCA_UTILITY_2020, 64425: _SDGE, 64289: _SDGE, 64555: _SCE}
 # One mapping per data year, so a year without its own entry fails instead of borrowing another year's.
-CCA_UTILITY = {2020: CCA_UTILITY_2020}
+CCA_UTILITY = {2020: CCA_UTILITY_2020, 2021: CCA_UTILITY_2021}
 
 
 def split_state_prices(sales: pd.DataFrame, cca_utility: dict) -> pd.DataFrame:
