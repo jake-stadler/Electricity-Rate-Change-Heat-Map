@@ -53,12 +53,17 @@ def fetch_eia_state_totals(year: int, data: Path = Path('Data')) -> Path:
     return path
 
 
-def county_housing_units(year: int, census_units: pd.Series) -> pd.Series:
-    """County housing units for the data year. `census_units` are the BASE_YEAR census counts."""
+def county_housing_units(year: int, fips: pd.Series, census_units: pd.Series, data: Path = Path('Data')) -> pd.Series:
+    """County housing units for the data year, aligned with `fips`. `census_units` are the BASE_YEAR census counts.
+
+    Other years come from the table built by notebook 01b (census count x growth in the Census annual estimates).
+    """
     if year == BASE_YEAR:
         return census_units
-    # Planned: census_units x (Census annual estimate for `year` / the estimate's April 2020 base), by county.
-    raise NotImplementedError(f'County housing units for {year} are not built yet')
+    t = pd.read_csv(data / '01b_county_housing_units.csv', dtype={'fips': str}).set_index('fips')
+    assert f'hu_{year}' in t.columns, f'No housing units for {year}: extend notebook 01b'
+    assert (fips.map(t['census_units']) == census_units).all(), 'Notebook 01b is out of date: rerun it'
+    return fips.map(t[f'hu_{year}'])
 
 FIPS_TO_ABBR = {
     '01': 'AL', '02': 'AK', '04': 'AZ', '05': 'AR', '06': 'CA', '08': 'CO', '09': 'CT', '10': 'DE', '11': 'DC',
@@ -74,6 +79,48 @@ FIPS_TO_ABBR = {
 # SPLIT_STATES: delivery and energy sold separately, priced by split_state_prices. Texas is priced by texas_prices.
 DEFERRED_STATES = {'TX', 'PA', 'OH', 'IL', 'MD'}
 SPLIT_STATES = {'CA', 'NY', 'MA', 'NJ', 'CT', 'NH', 'ME', 'RI', 'DC', 'DE', 'PA', 'OH', 'IL', 'MD'}
+
+# Utilities that merged during a data year while both still reported it, so customers are counted twice:
+# (year, state, absorbed utility, successor, evidence). The entry applies to that year only.
+UTILITY_MERGES = [
+    (2020, 'AK', 599, 3522, 'Chugach Electric absorbed Anchorage Municipal Light & Power on 2020-10-30 (Mergers_2020.xlsx). '
+                            "Chugach's residential customers went from 71,794 (2019) to 96,362 (2020) while ML&P also reported "
+                            '24,881 (notebook 01b section 6); user decision 2026-12-08'),
+]
+
+
+def merge_sales(sales: pd.DataFrame, year: int) -> pd.DataFrame:
+    """Apply UTILITY_MERGES to Sales_Ult_Cust (original column names, footnote rows already dropped).
+
+    Residential revenue and sales are added to the successor, its customer count is kept (it already includes the
+    absorbed utility's customers), and the absorbed utility's row is dropped. Other sectors' columns are not merged.
+    """
+    out = sales.copy()
+    for y, state, old, new, _ in UTILITY_MERGES:
+        if y != year:
+            continue
+        gone = (out['State'] == state) & (out['Utility Number'] == old)
+        kept = (out['State'] == state) & (out['Utility Number'] == new)
+        assert gone.sum() == 1 and kept.sum() == 1, f'Expected one row each for utilities {old} and {new}'
+        assert out.loc[gone, 'Part'].item() == out.loc[kept, 'Part'].item()
+        for col in ['Thousand Dollars', 'Megawatthours']:
+            out.loc[kept, col] = pd.to_numeric(out.loc[kept, col]).item() + pd.to_numeric(out.loc[gone, col]).item()
+        out = out[~gone]
+    return out
+
+
+def merge_territory(territory: pd.DataFrame, year: int) -> pd.DataFrame:
+    """Drop the absorbed utilities of UTILITY_MERGES from Service_Territory; the successor must list their counties."""
+    out = territory
+    for y, state, old, new, _ in UTILITY_MERGES:
+        if y != year:
+            continue
+        gone = (out['State'] == state) & (out['Utility Number'] == old)
+        kept = (out['State'] == state) & (out['Utility Number'] == new)
+        assert set(out.loc[gone, 'County']) <= set(out.loc[kept, 'County']), f'Utility {new} does not list all of {old}'
+        out = out[~gone]
+    return out
+
 
 # Manual corrections to EIA-861 Service_Territory: (year, state, utility number, county FIPS, evidence).
 # `year` is the EIA year in which the problem was found. Every correction applies to ALL years (user decision,
@@ -94,6 +141,10 @@ TERRITORY_ADDITIONS = [
     (2020, 'GA', 7140, '13051', 'Georgia Power serves Chatham County (Savannah) but EIA 2020 omits it; '
                                 'user checked by web search and the HIFLD territory map, 2026-12-03: '
                                 'https://www.arcgis.com/apps/mapviewer/index.html?layers=597555ce8e4a4892a030784a7c657fdd'),
+    (2025, 'FL', 6452, '12071', 'Florida Power & Light serves Lee County (Fort Myers) but EIA 2025 omits it (EIA 2020-2024 list it); '
+                                'Lee County Electric Coop has 237K customers against a county target of 475K. FPL service territory '
+                                'map, 2025, user checked 2026-12-09: https://www.fpl.com/content/dam/fplgp/us/en/partner/pdf/'
+                                'consent-agreement-map.pdf'),
     (2020, 'NC', 1891, '37043', 'Blue Ridge Mountain EMC (GA-based) serves Clay and Cherokee Counties NC but EIA 2020 lists only '
                                 'Cherokee; co-op website https://www.brmemc.com and the HIFLD polygon (94% of Clay homes), '
                                 'user checked 2026-12-04'),
@@ -169,6 +220,16 @@ def apply_seed_exceptions(polygon_homes: pd.DataFrame) -> pd.DataFrame:
     if hit.any():
         print(f'Pairs treated as having no polygon (SEED_NO_POLYGON): {hit.sum()}')
     return out
+
+
+# Texas wires company-years excused from notebook 02's check against Advanced_Meters (customers within 2% of residential
+# meters): (year, EIA utility number) -> why. The customer counts are kept (user decision, 2026-12-09). The meter file is
+# the odd one out here: AEP Texas Central's customers grow 1-1.7% a year (761K in 2022, 774K in 2023) while its meters jump
+# 4% in 2022 (791K) and fall back in 2024 (785K); AEP Texas North shows the same. Cause unknown: a reporting change at AEP,
+# or inactive meters counted in the meter total (not settled; ERCOT retail-market reports could show active vs inactive).
+_AEP_METERS = 'AEP residential meter count jumps 2022-2023 while its customer count grows steadily; see comment above'
+TX_METER_CHECK_EXEMPT = {(year, utility): _AEP_METERS for year in (2022, 2023) for utility in (3278, 20404)}
+# 3278 AEP Texas Central Company, 20404 AEP Texas North Company
 
 
 def add_texas_wires(sales: pd.DataFrame, delivery: pd.DataFrame) -> pd.DataFrame:
@@ -358,9 +419,20 @@ def short_form_allocation(sales: pd.DataFrame, short_form: pd.DataFrame):
       plus BTM  positive row with Behind-the-Meter customers: row + that count.
       netted    negative row: row + that count.
       fallback  a 'plus BTM' or 'netted' share outside NETTED_SHARE_RANGE: the median share of the others is used.
-    `added` in the groups table is what this adds to EIA's rows as published in state sums (negative rows removed).
+      unplaced  positive row in a state x BA with no short-form utility at all (15 rows, 59.8K customers, in 2025): there
+                is nobody to give the customers to, so they get no residential customers and are removed from the
+                state total (user decision, 2026-12-09).
+    `added` in the groups table is what this adds to EIA's rows as published in state sums (negative rows removed;
+    unplaced rows are therefore subtracted).
     A positive row whose BA utilities report no customer total is split equally among them.
-    Revenue and MWh come from the same Part A adjustment rows.
+    Revenue and MWh come from the same Part A adjustment rows, except in flagged groups (see FLAG RULE below).
+    FLAG RULE (user decision, 2026-12-09): a group is flagged when its row's residential MWh exceeds the total MWh that
+    its short-form utilities report (all sectors), which is impossible. That never happens in 2021-2024 (and in 2020 only
+    where the utilities report no sales at all, so nothing is flagged there); in 2025 it affects 11 groups. A flagged
+    group keeps the row's own rate (rev / mwh), which looks plausible because the inflated revenue and MWh scale together,
+    and its kWh per customer is replaced by that of the state's unflagged groups, or the national figure if the state has
+    none (CT, MD, NJ in 2025). User decision, 2026-12-09. Its rev and mwh are recomputed to match; the published values
+    stay in rev_row and mwh_row.
     Returns (utilities, groups).
     """
     s = sales[sales['State'].notna()].copy()
@@ -376,8 +448,9 @@ def short_form_allocation(sales: pd.DataFrame, short_form: pd.DataFrame):
     u = short_form[short_form['State'].notna()].copy()
     u['BA'] = u['BA Code'].fillna('none')
     u['tot_cust'] = pd.to_numeric(u['Total Customers'], errors='coerce').fillna(0)
-    sf = u.groupby(keys).agg(sf_total=('tot_cust', 'sum'), sf_n=('tot_cust', 'size'))
-    g = g.join(sf, how='outer').fillna({'res': 0, 'rev': 0, 'mwh': 0, 'sf_total': 0, 'sf_n': 0})
+    u['tot_mwh'] = pd.to_numeric(u['Total Sales (MWh)'], errors='coerce').fillna(0)
+    sf = u.groupby(keys).agg(sf_total=('tot_cust', 'sum'), sf_n=('tot_cust', 'size'), sf_mwh=('tot_mwh', 'sum'))
+    g = g.join(sf, how='outer').fillna({'res': 0, 'rev': 0, 'mwh': 0, 'sf_total': 0, 'sf_n': 0, 'sf_mwh': 0})
     g['btm'] = btm.reindex(g.index).fillna(0)
 
     has = (g['res'] != 0) & (g['sf_total'] > 0)
@@ -387,8 +460,8 @@ def short_form_allocation(sales: pd.DataFrame, short_form: pd.DataFrame):
     good = adjusted & share.between(*NETTED_SHARE_RANGE)
     typical = share[direct | good].median()
     netted = adjusted
-    equal = (g['res'] > 0) & (g['sf_total'] == 0)
-    assert (g.loc[equal, 'sf_n'] > 0).all(), 'Positive adjustment row with no short-form utility to receive it'
+    equal = (g['res'] > 0) & (g['sf_total'] == 0) & (g['sf_n'] > 0)
+    unplaced = (g['res'] > 0) & (g['sf_n'] == 0)
 
     g['method'] = 'none'
     g.loc[direct, 'method'] = 'direct'
@@ -396,6 +469,7 @@ def short_form_allocation(sales: pd.DataFrame, short_form: pd.DataFrame):
     g.loc[good & (g['res'] < 0), 'method'] = 'netted'
     g.loc[netted & ~good, 'method'] = 'fallback'
     g.loc[equal, 'method'] = 'equal split'
+    g.loc[unplaced, 'method'] = 'unplaced'
     g['residential'] = 0.0
     g.loc[direct | equal, 'residential'] = g['res']
     g.loc[good, 'residential'] = g['res'] + g['btm']
@@ -406,7 +480,22 @@ def short_form_allocation(sales: pd.DataFrame, short_form: pd.DataFrame):
     g['rate'] = (g['rev'] / g['mwh']).where(priced)                       # $/kWh
     g['kwh_per_cust'] = (g['mwh'] * 1000 / g['residential']).where(priced)
 
-    u = u.join(g[['method', 'share_used', 'residential', 'sf_total', 'sf_n', 'rate', 'kwh_per_cust']], on=keys)
+    # FLAG RULE: residential MWh above everything the group's short-form utilities sold
+    g['rev_row'], g['mwh_row'] = g['rev'], g['mwh']
+    g['flagged'] = priced & (g['sf_mwh'] > 0) & (g['mwh'] > g['sf_mwh'])
+    ok = priced & ~g['flagged']
+    st = g[ok].groupby(level='State')[['rev', 'mwh', 'residential']].sum()
+    nat = g.loc[ok, ['rev', 'mwh', 'residential']].sum()
+    state_kwh = (st['mwh'] * 1000 / st['residential']).reindex(g.index.get_level_values('State')).to_numpy()
+    g['replaced_by'] = np.where(g['flagged'], np.where(np.isnan(state_kwh), 'national kWh', 'state kWh'), '')
+    new_rate = (g['rev_row'] / g['mwh_row'].where(g['mwh_row'] > 0)).to_numpy()
+    new_kwh = np.where(np.isnan(state_kwh), nat['mwh'] * 1000 / nat['residential'], state_kwh)
+    g.loc[g['flagged'], 'rate'] = new_rate[g['flagged'].to_numpy()]
+    g.loc[g['flagged'], 'kwh_per_cust'] = new_kwh[g['flagged'].to_numpy()]
+    g.loc[g['flagged'], 'mwh'] = (g['residential'] * g['kwh_per_cust'] / 1000)[g['flagged']]
+    g.loc[g['flagged'], 'rev'] = (g['mwh'] * g['rate'])[g['flagged']]
+
+    u = u.join(g[['method', 'share_used', 'residential', 'sf_total', 'sf_n', 'rate', 'kwh_per_cust', 'flagged']], on=keys)
     u['res_cust'] = (u['tot_cust'] * u['share_used']).where(u['method'] != 'equal split', u['residential'] / u['sf_n']).fillna(0)
     assert abs(u['res_cust'].sum() - g['residential'].sum()) < 1e-6
     return u, g
@@ -432,7 +521,8 @@ def utility_prices(pairs: pd.DataFrame, sales: pd.DataFrame, short_form: pd.Data
     """Provisional residential rate ($/kWh) and kWh per customer for each utility-state in `pairs`, as in notebook 03.
 
     Bundled (Part A) utilities use their own revenue and sales; the others use their state x balancing-authority
-    adjustment row, else the state average of those rows.
+    adjustment row, else the state average of those rows. `flagged` marks utilities whose group's row failed the
+    FLAG RULE of short_form_allocation (their kWh per customer is the state's other short-form groups', not their own row's).
     """
     s = sales[sales['State'].notna()].copy()
     for new, old in [('rev', 'Thousand Dollars'), ('mwh', 'Megawatthours'), ('n', 'Count')]:
@@ -447,6 +537,8 @@ def utility_prices(pairs: pd.DataFrame, sales: pd.DataFrame, short_form: pd.Data
         own.reset_index(), on=['Utility Number', 'State'], how='left')
     sfp = sf.drop_duplicates(['Utility Number', 'State']).set_index(['Utility Number', 'State'])[['rate', 'kwh_per_cust']]
     sfp = sfp.reindex(pd.MultiIndex.from_frame(pr[['Utility Number', 'State']]))
+    flagged = sf.drop_duplicates(['Utility Number', 'State']).set_index(['Utility Number', 'State'])['flagged']      # FLAG RULE
+    pr['flagged'] = flagged.reindex(pd.MultiIndex.from_frame(pr[['Utility Number', 'State']])).fillna(False).astype(bool).to_numpy()
     for col, fallback in [('rate', by_state['rev'] / by_state['mwh']),
                           ('kwh_per_cust', by_state['mwh'] * 1000 / by_state['residential'])]:
         pr[col] = pr[col].fillna(pd.Series(sfp[col].to_numpy(), index=pr.index)).fillna(pr['State'].map(fallback))

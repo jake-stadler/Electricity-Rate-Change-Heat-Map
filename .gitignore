@@ -10,3 +10,6 @@ Data/territory_polygons/
 Data/cca_territories/
 # Census county boundaries, re-fetched by notebook 08
 Data/county_boundaries/
+
+# FCC Staff Block Estimates, added by hand (too large for GitHub)
+Data/fcc/
