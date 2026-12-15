@@ -122,69 +122,116 @@ def merge_territory(territory: pd.DataFrame, year: int) -> pd.DataFrame:
     return out
 
 
-# Manual corrections to EIA-861 Service_Territory: (year, state, utility number, county FIPS, evidence).
-# `year` is the EIA year in which the problem was found. Every correction applies to ALL years (user decision,
-# 2026-12-08: much of the evidence is a 2022 map). Set CORRECTIONS_ALL_YEARS = False to apply by tagged year.
-# Add a pair only with evidence from outside the IPF that the utility serves the county.
-TERRITORY_ADDITIONS = [
-    (2020, 'OK', 8183, '40065', 'Harmon Electric also serves Jackson County but EIA 2020 omits it; '
-                               'user checked the HIFLD territory map, 2026-12-03: '
-                               'https://www.arcgis.com/apps/mapviewer/index.html?layers=597555ce8e4a4892a030784a7c657fdd'),
-    (2020, 'OK', 8183, '40055', 'Harmon Electric also serves Greer County but EIA 2020 omits it; '
-                               'user checked the HIFLD territory map, 2026-12-03: '
-                               'https://www.arcgis.com/apps/mapviewer/index.html?layers=597555ce8e4a4892a030784a7c657fdd'),
-    (2020, 'AZ', 803, '04012', 'Arizona Public Service serves much of La Paz County but EIA 2020 omits it; '
-                               'user checked the HIFLD territory map, 2026-12-03: '
-                               'https://www.arcgis.com/apps/mapviewer/index.html?layers=597555ce8e4a4892a030784a7c657fdd'),
-    (2020, 'AK', 19454, '02016', 'City of Unalaska is in Aleutians West; user checked Wikipedia, 2026-12-03: '
-                                 'https://en.wikipedia.org/wiki/Unalaska,_Alaska'),
-    (2020, 'GA', 7140, '13051', 'Georgia Power serves Chatham County (Savannah) but EIA 2020 omits it; '
-                                'user checked by web search and the HIFLD territory map, 2026-12-03: '
-                                'https://www.arcgis.com/apps/mapviewer/index.html?layers=597555ce8e4a4892a030784a7c657fdd'),
-    (2025, 'FL', 6452, '12071', 'Florida Power & Light serves Lee County (Fort Myers) but EIA 2025 omits it (EIA 2020-2024 list it); '
-                                'Lee County Electric Coop has 237K customers against a county target of 475K. FPL service territory '
-                                'map, 2025, user checked 2026-12-09: https://www.fpl.com/content/dam/fplgp/us/en/partner/pdf/'
-                                'consent-agreement-map.pdf'),
-    (2020, 'NC', 1891, '37043', 'Blue Ridge Mountain EMC (GA-based) serves Clay and Cherokee Counties NC but EIA 2020 lists only '
-                                'Cherokee; co-op website https://www.brmemc.com and the HIFLD polygon (94% of Clay homes), '
-                                'user checked 2026-12-04'),
-    (2020, 'VA', 10171, '51720', 'Kentucky Utilities (as Old Dominion Power) serves Norton city, for which EIA 2020 lists no '
-                                 'utility; the City of Norton information sheet names Old Dominion Power for electricity '
-                                 '(http://www.nortonva.org/DocumentCenter/View/733), user checked 2026-12-07'),
-]
+# --- Territory and seed exceptions -------------------------------------------------------------------------------
+# Every manual exception lives in territory_exceptions.csv (one row each, with its evidence and source), not in code.
+#   add_pair      EIA's county list omits a county the utility serves
+#   remove_pair   EIA lists a county the utility does not serve (equipment only, gas-only service, wrong county)
+#   set_homes     the seed weight of a listed pair is `homes` homes (replaces its polygon homes, before the floor)
+#   no_polygon    the utility's polygon is known to be wrong in that county: the pair gets the county's housing units
+#   cap_ratio     the pair holds at most `cap_ratio` x the polygon homes in that county (after any set_homes) customers:
+#                 the IPF freezes the pair at its cap and refits the rest, and what no longer fits shows up as misplaced
+#                 customers. Only the polygon-seed runs (notebooks 05 and 06) apply it; the binary-seed run (03) does not.
+# `years` is blank (all years), one year, or ranges such as 2021-2023,2025. `status` is applied (used), proposed (a claim
+# not yet verified, ignored) or rejected (checked and not accepted, kept as a record). Only applied rows change results.
+# add_pair and remove_pair change the pair lists, so rerun from notebook 02; set_homes, no_polygon and cap_ratio only
+# change the seed and flows, so rerun from notebook 05. See CLAUDE.md for the evidence standard.
+EXCEPTIONS_FILE = Path(__file__).parent / 'territory_exceptions.csv'
+EXCEPTION_ACTIONS = ('add_pair', 'remove_pair', 'set_homes', 'no_polygon', 'cap_ratio')
+EXCEPTION_STATUSES = ('applied', 'proposed', 'rejected')
+EXCEPTION_COLUMNS = ['action', 'state', 'utility_number', 'fips', 'homes', 'cap_ratio', 'years', 'status', 'found_year', 'checked_by',
+                     'date_checked', 'utility', 'county', 'evidence', 'source_url']
 
 
-# Pairs EIA lists that are wrong, same fields. A move to another county is an addition plus a removal.
-TERRITORY_REMOVALS = [
-    (2020, 'AK', 19454, '02013', 'City of Unalaska is in Aleutians West, not Aleutians East (see addition above)'),
-    (2020, 'WA', 14624, '53001', 'Grant PUD territory runs along the Grant-Adams county line; no Adams homes are inside its HIFLD '
-                                 'polygon (EIA lists counties with equipment, not only residential service); user checked '
-                                 'the HIFLD territory map, 2026-12-04'),
-    (2020, 'NM', 5701, '35029', 'El Paso Electric has lines and the Luna station in Luna County, outside its shaded service '
-                                'territory: https://epelectric.com/el-paso-electric/uploads/'
-                                '2021-service-territory-map-update-epe-21-476-generation-station-solar-facilities-map_final4.pdf ; '
-                                'PNM lists Deming (https://www.pnm.com/es/pnmreliability); user decision 2026-12-04'),
-    (2020, 'WA', 20169, '53025', 'Avista Corp does not serve Grant County (no homes there inside its HIFLD polygon); '
-                             'user checked the HIFLD territory map, 2026-12-04'),
-    (2020, 'WA', 1723, '53025', 'Big Bend Electric Coop, Inc does not serve Grant County (no homes there inside its HIFLD polygon); '
-                             'user checked the HIFLD territory map, 2026-12-04'),
-    (2020, 'WA', 14624, '53043', 'PUD No 2 of Grant County does not serve Lincoln County (no homes there inside its HIFLD polygon); '
-                             'user checked the HIFLD territory map, 2026-12-04'),
-    (2020, 'NM', 5701, '35051', 'El Paso Electric Co does not serve Sierra County (no homes there inside its HIFLD polygon); '
-                             'user checked the HIFLD territory map, 2026-12-04'),
-]
+def _parse_years(spec: str):
+    """'' -> None (every year); '2021', '2021-2023' or '2020,2022-2023' -> frozenset of years."""
+    spec = str(spec).strip()
+    if not spec:
+        return None
+    years = set()
+    for part in spec.split(','):
+        first, _, last = part.strip().partition('-')
+        years.update(range(int(first), int(last or first) + 1))
+    return frozenset(years)
 
 
-CORRECTIONS_ALL_YEARS = True
+def _applies(years, year: int) -> bool:
+    return not isinstance(years, frozenset) or year in years
+
+
+def load_exceptions(path: Path = EXCEPTIONS_FILE) -> pd.DataFrame:
+    """Read and check territory_exceptions.csv. Stops with a message on any malformed row."""
+    df = pd.read_csv(path, dtype=str, keep_default_na=False)
+    assert list(df.columns) == EXCEPTION_COLUMNS, f'{path.name} columns must be {EXCEPTION_COLUMNS}'
+    where = lambda bad: f'{path.name}: rows {list(df.index[bad] + 2)}'      # spreadsheet row numbers
+    assert df['action'].isin(EXCEPTION_ACTIONS).all(), where(~df['action'].isin(EXCEPTION_ACTIONS)) + ': unknown action'
+    assert df['status'].isin(EXCEPTION_STATUSES).all(), where(~df['status'].isin(EXCEPTION_STATUSES)) + ': unknown status'
+    bad = ~df['fips'].str.fullmatch(r'\d{5}') | ~df['state'].str.fullmatch(r'[A-Z]{2}') | ~df['utility_number'].str.fullmatch(r'\d+')
+    assert not bad.any(), where(bad) + ': state, utility_number or fips malformed (fips keeps its leading zero, 5 digits)'
+    bad = ~df['years'].str.strip().str.fullmatch(r'|\d{4}(-\d{4})?(\s*,\s*\d{4}(-\d{4})?)*')
+    assert not bad.any(), where(bad) + ': years must be blank, 2021, 2021-2023 or 2020,2022-2023'
+    df['years_set'] = pd.Series([_parse_years(s) for s in df['years']], index=df.index, dtype=object)
+    homes = pd.to_numeric(df['homes'].replace('', np.nan), errors='coerce')
+    bad = (df['action'] == 'set_homes') & ~(homes > 0)
+    assert not bad.any(), where(bad) + ': set_homes needs homes > 0'
+    bad = (df['action'] != 'set_homes') & homes.notna()
+    assert not bad.any(), where(bad) + ': homes only applies to set_homes'
+    df['homes'] = homes
+    ratio = pd.to_numeric(df['cap_ratio'].replace('', np.nan), errors='coerce')
+    bad = (df['action'] == 'cap_ratio') & ~(ratio > 0)
+    assert not bad.any(), where(bad) + ': cap_ratio needs a cap_ratio above 0'
+    bad = (df['action'] != 'cap_ratio') & ratio.notna()
+    assert not bad.any(), where(bad) + ': cap_ratio only applies to the cap_ratio action'
+    df['cap_ratio'] = ratio
+    used = df['status'] == 'applied'
+    for col in ['evidence', 'checked_by', 'date_checked']:
+        bad = used & (df[col].str.strip() == '')
+        assert not bad.any(), where(bad) + f': an applied exception needs {col}'
+    bad = used & ~df['date_checked'].str.fullmatch(r'\d{4}-\d{2}-\d{2}')
+    assert not bad.any(), where(bad) + ': date_checked must be YYYY-MM-DD'
+    # one applied row per pair and action in any year, and no pair both re-weighted and given no polygon
+    rows = df[used].assign(utility_number=lambda d: d['utility_number'].astype(int))
+    for (a, b) in [(i, j) for i in rows.index for j in rows.index if i < j]:
+        x, y = rows.loc[a], rows.loc[b]
+        if (x['state'], x['utility_number'], x['fips']) != (y['state'], y['utility_number'], y['fips']):
+            continue
+        overlap = x['years_set'] is None or y['years_set'] is None or bool(x['years_set'] & y['years_set'])
+        assert not overlap or {x['action'], y['action']} not in ({x['action']}, {'set_homes', 'no_polygon'}, {'add_pair', 'remove_pair'}), \
+            f'{path.name}: rows {a + 2} and {b + 2} conflict (same pair, {x["action"]} and {y["action"]}, overlapping years)'
+    return df
+
+
+EXCEPTIONS = load_exceptions()
+
+
+def _entries(action: str) -> list:
+    """Applied rows of one action as (years, state, utility number, county FIPS, evidence), plus homes for set_homes."""
+    d = EXCEPTIONS[(EXCEPTIONS['action'] == action) & (EXCEPTIONS['status'] == 'applied')]
+    out = [(r.years_set, r.state, int(r.utility_number), r.fips, r.evidence) for r in d.itertuples()]
+    extra = {'set_homes': 'homes', 'cap_ratio': 'cap_ratio'}.get(action)
+    return [e + (n,) for e, n in zip(out, d[extra])] if extra else out
+
+
+TERRITORY_ADDITIONS = _entries('add_pair')
+TERRITORY_REMOVALS = _entries('remove_pair')
+SEED_SET_HOMES = _entries('set_homes')
+SEED_CAP_RATIO = _entries('cap_ratio')
+SEED_NO_POLYGON = _entries('no_polygon')
 
 
 def active_corrections(entries: list, year: int) -> list:
-    """The entries of TERRITORY_ADDITIONS or TERRITORY_REMOVALS that apply to `year`."""
-    return [e for e in entries if CORRECTIONS_ALL_YEARS or e[0] == year]
+    """The entries of TERRITORY_ADDITIONS, TERRITORY_REMOVALS, SEED_SET_HOMES or SEED_NO_POLYGON that apply to `year`."""
+    return [e for e in entries if _applies(e[0], year)]
+
+
+def exceptions_report(year: int = None, statuses=('applied',)) -> pd.DataFrame:
+    """The exceptions table for a year (every year if None), for notebooks and for the published list of corrections."""
+    d = EXCEPTIONS[EXCEPTIONS['status'].isin(statuses)]
+    d = d[[year is None or _applies(s, year) for s in d['years_set']]]
+    return d.drop(columns='years_set').reset_index(drop=True)
 
 
 def correct_territory_pairs(pairs: pd.DataFrame, year: int) -> pd.DataFrame:
-    """Apply TERRITORY_ADDITIONS, then TERRITORY_REMOVALS. Added pairs copy the utility-state's other columns."""
+    """Apply the add_pair, then the remove_pair exceptions. Added pairs copy the utility-state's other columns."""
     new = []
     for _, state, utility, fips, _ in active_corrections(TERRITORY_ADDITIONS, year):
         own = pairs[(pairs['State'] == state) & (pairs['Utility Number'] == utility)]
@@ -200,26 +247,72 @@ def correct_territory_pairs(pairs: pd.DataFrame, year: int) -> pd.DataFrame:
     return out.reset_index(drop=True)
 
 
-# Pairs whose utility polygon is known to be wrong, so the seed treats them as having no polygon (weight = county
-# housing units). Same fields as TERRITORY_ADDITIONS, without the year. An entry only matters in years EIA lists the pair.
-_FPL_PANHANDLE = ('FPL took over Gulf Power: EIA lists these counties under Gulf Power (7801) through 2021 and under FPL from 2022. '
-                  'The HIFLD FPL polygon cites a 2012 FPL territory map (validated 2018) and does not reach them, and the layer '
-                  'has no Gulf Power polygon. Weighted as Gulf Power was in 2020; user decision 2026-12-08')
-SEED_NO_POLYGON = [('FL', 6452, fips, _FPL_PANHANDLE) for fips in
-                   ('12005', '12033', '12059', '12063', '12091', '12113', '12131', '12133')]
-# Bay, Escambia, Holmes, Jackson, Okaloosa, Santa Rosa, Walton, Washington
+def apply_seed_exceptions(polygon_homes: pd.DataFrame, year: int = None) -> pd.DataFrame:
+    """Apply the no_polygon and set_homes exceptions to the table of polygon homes written by notebook 04.
 
-
-def apply_seed_exceptions(polygon_homes: pd.DataFrame) -> pd.DataFrame:
-    """Set 'has polygon' to False for the SEED_NO_POLYGON pairs in a table written by notebook 04."""
+    no_polygon: 'has polygon' becomes False, so the pair gets the county's housing units as its weight.
+    set_homes: 'homes inside', 'homes equal' and 'homes smallest' all become the given number of homes (at most the
+    county's), and 'has polygon' becomes True. A weight only counts against the other pairs listed in the same county.
+    cap_ratio: a column 'max customers' = cap_ratio x 'homes inside' (after set_homes) is added; it is NaN for every other
+    pair. The pair must have polygon homes in the county (a cap of 0 would be a hard zero).
+    A row that matches no listed pair in the year is skipped (EIA may not list the pair that year).
+    """
+    year = YEAR if year is None else year
     out = polygon_homes.copy()
-    listed = pd.MultiIndex.from_tuples([e[:3] for e in SEED_NO_POLYGON])
-    hit = pd.MultiIndex.from_frame(out[['State', 'Utility Number', 'fips']]).isin(listed)
-    assert (out.loc[hit, 'homes inside'] == 0).all(), 'A polygon now has homes in an excepted county: review SEED_NO_POLYGON'
+    key = pd.MultiIndex.from_frame(out[['State', 'Utility Number', 'fips']])
+    listed = pd.MultiIndex.from_tuples([e[1:4] for e in active_corrections(SEED_NO_POLYGON, year)])
+    hit = key.isin(listed)
+    assert (out.loc[hit, 'homes inside'] == 0).all(), 'A polygon now has homes in an excepted county: review the no_polygon rows'
     out.loc[hit, 'has polygon'] = False
     if hit.any():
-        print(f'Pairs treated as having no polygon (SEED_NO_POLYGON): {hit.sum()}')
+        print(f'Pairs treated as having no polygon (no_polygon exceptions): {hit.sum()}')
+    n_set = 0
+    for _, state, utility, fips, _, homes in active_corrections(SEED_SET_HOMES, year):
+        hit = (out['State'] == state) & (out['Utility Number'] == utility) & (out['fips'] == fips)
+        if hit.any():
+            assert (out.loc[hit, 'county homes'] >= homes).all(), f'set_homes {homes} exceeds the homes of county {fips}'
+            out.loc[hit, ['homes inside', 'homes equal', 'homes smallest']] = homes
+            out.loc[hit, 'has polygon'] = True
+            n_set += 1
+    if n_set:
+        print(f'Pairs given a set number of homes (set_homes exceptions): {n_set}')
+    out['max customers'] = np.nan
+    n_cap = 0
+    for _, state, utility, fips, _, ratio in active_corrections(SEED_CAP_RATIO, year):
+        hit = (out['State'] == state) & (out['Utility Number'] == utility) & (out['fips'] == fips)
+        if hit.any():
+            assert (out.loc[hit, 'homes inside'] > 0).all(), f'cap_ratio on {state} {utility} {fips}: the polygon has no homes there'
+            out.loc[hit, 'max customers'] = ratio * out.loc[hit, 'homes inside']
+            n_cap += 1
+    if n_cap:
+        print(f'Pairs capped at a ratio of their polygon homes (cap_ratio exceptions): {n_cap}')
     return out
+
+
+# --- Seed weights, shared by notebooks 05 and 06 --------------------------------------------------------------------
+SEED_FLOOR = 0.001      # share of the county's homes added to every listed pair's weight (user's decision, 2026-12-08)
+
+
+def seed_fallback(p: pd.DataFrame):
+    """Which listed pairs of a table with notebook 04's columns take the county's housing units as weight.
+
+    Returns (fallback, unusable, no_homes): `no_homes` marks pairs whose polygon holds no homes in the county, `unusable`
+    those whose utility-state has no homes in any listed county (its polygon cannot be used), and `fallback` the pairs
+    with no polygon or an unusable one.
+    """
+    no_homes = p['has polygon'] & (p['homes inside'] == 0)
+    unusable = p['has polygon'] & no_homes.groupby([p['Utility Number'], p['State']]).transform('all')
+    return ~p['has polygon'] | unusable, unusable, no_homes
+
+
+def seed_weights(p: pd.DataFrame, rule: str, floor: float = SEED_FLOOR, fallback=None) -> np.ndarray:
+    """Polygon-seed weight of each listed pair: polygon homes under `rule` ('equal' or 'smallest') plus `floor` of the
+    county's homes; the county's housing units where the polygon is missing or unusable (`seed_fallback`)."""
+    if fallback is None:
+        fallback = seed_fallback(p)[0]
+    w = np.where(fallback, p['county homes'], p[f'homes {rule}'] + floor * p['county homes'])
+    assert (w[p['county homes'] > 0] > 0).all()
+    return w
 
 
 # Texas wires company-years excused from notebook 02's check against Advanced_Meters (customers within 2% of residential
@@ -510,9 +603,7 @@ def short_form_allocation(sales: pd.DataFrame, short_form: pd.DataFrame):
     return u, g
 
 
-def ipf(seed, row_target, col_target, tol=1e-6, max_iter=5000):
-    """Iterative proportional fitting, as in notebook 03. Returns (table, rounds, max relative row error).
-    Column totals are exact on return."""
+def _ipf_plain(seed, row_target, col_target, tol, max_iter):
     X = seed.astype(float).copy()
     err, it = np.inf, 0
     for it in range(1, max_iter + 1):
@@ -520,10 +611,37 @@ def ipf(seed, row_target, col_target, tol=1e-6, max_iter=5000):
         X *= np.divide(row_target, rs, out=np.zeros_like(rs), where=rs > 0)[:, None]
         cs = X.sum(axis=0)
         X *= np.divide(col_target, cs, out=np.zeros_like(cs), where=cs > 0)[None, :]
-        err = np.max(np.abs(X.sum(axis=1) - row_target) / row_target)
+        err = np.max(np.divide(np.abs(X.sum(axis=1) - row_target), row_target, out=np.zeros(len(rs)), where=row_target > 0))
         if err < tol:
             break
     return X, it, err
+
+
+def ipf(seed, row_target, col_target, tol=1e-6, max_iter=5000, cap=None):
+    """Iterative proportional fitting, as in notebook 03. Returns (table, rounds, max relative row error).
+    Column totals are exact on return (unless a column's cells are all capped).
+
+    `cap` (same shape as `seed`, np.inf where uncapped) sets an upper limit on cells: a cell that exceeds its cap is frozen
+    at the cap, the margins are reduced by the frozen cells, and the rest is refitted, repeating until no cell exceeds its
+    cap. What the caps leave unplaced stays in the row error (misplaced customers). Without a cap this is plain IPF."""
+    if cap is None or not np.isfinite(cap).any():
+        return _ipf_plain(seed, row_target, col_target, tol, max_iter)
+    seed = seed.astype(float)
+    fixed, free = np.zeros_like(seed), seed > 0
+    for _ in range(100):
+        rt = np.clip(row_target - fixed.sum(axis=1), 0, None)
+        ct = np.clip(col_target - fixed.sum(axis=0), 0, None)
+        X, it, _ = _ipf_plain(np.where(free, seed, 0), rt, ct, tol, max_iter)
+        X = np.where(free, X, 0)
+        over = free & (X > cap + 1e-9)
+        if not over.any():
+            break
+        fixed, free = np.where(over, cap, fixed), free & ~over
+    else:
+        raise AssertionError('capped IPF did not settle')
+    T = X + fixed
+    err = np.max(np.divide(np.abs(T.sum(axis=1) - row_target), row_target, out=np.zeros(len(row_target)), where=row_target > 0))
+    return T, it, err
 
 
 def utility_prices(pairs: pd.DataFrame, sales: pd.DataFrame, short_form: pd.DataFrame) -> pd.DataFrame:

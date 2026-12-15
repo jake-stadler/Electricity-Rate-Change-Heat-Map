@@ -4818,7 +4818,6 @@ MI,"Barry County, Michigan",26015,WOLVERINE POWER SUPPLY COOP,20910,polygon only
 MI,"Barry County, Michigan",26015,Great Lakes Energy Coop,38084,both,True,True,1 cites a web page or map,10517.0,0.38451976161749113,0.38451976161749113
 MI,"Bay County, Michigan",26017,City of Bay City - (MI),1366,both,True,True,3 EIA/FERC + Census places or urban areas,32557.0,0.6704213170791977,0.6704213170791977
 MI,"Bay County, Michigan",26017,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,48536.0,0.9994646019521437,0.32904328487294593
-MI,"Bay County, Michigan",26017,DTE Electric Company,5109,EIA only,True,True,1 cites a web page or map,0.0,0.0,0.0
 MI,"Benzie County, Michigan",26019,Cherryland Electric Coop Inc,3436,both,True,True,1 cites a web page or map,12099.0,1.0,1.0
 MI,"Benzie County, Michigan",26019,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,12099.0,1.0,0.0
 MI,"Benzie County, Michigan",26019,DTE Electric Company,5109,polygon only,False,True,1 cites a web page or map,10173.0,0.8408132903545747,0.0
@@ -4861,7 +4860,7 @@ MI,"Crawford County, Michigan",26039,WOLVERINE POWER SUPPLY COOP,20910,polygon o
 MI,"Crawford County, Michigan",26039,Great Lakes Energy Coop,38084,both,True,True,1 cites a web page or map,3672.0,0.36091999213681936,0.36091999213681936
 MI,"Delta County, Michigan",26041,Alger-Delta Coop Electric Assn,305,both,True,True,4 EIA/FERC + TIGER lines,19786.0,1.0,0.0
 MI,"Delta County, Michigan",26041,Cloverland Electric Co-op,3828,both,True,True,1 cites a web page or map,915.0,0.0462448195693925,0.0
-MI,"Delta County, Michigan",26041,DTE Electric Company,5109,both,True,True,1 cites a web page or map,12109.0,0.6119983826948348,0.0
+MI,"Delta County, Michigan",26041,DTE Electric Company,5109,polygon only,False,True,1 cites a web page or map,12109.0,0.6119983826948348,0.0
 MI,"Delta County, Michigan",26041,City of Gladstone,7265,both,True,True,4 EIA/FERC + TIGER lines,19786.0,1.0,0.47877286970585264
 MI,"Delta County, Michigan",26041,Upper Peninsula Power Company,19578,both,True,True,4 EIA/FERC + TIGER lines,19786.0,1.0,0.0
 MI,"Delta County, Michigan",26041,Wisconsin Electric Power Co,20847,polygon only,False,False,1 cites a web page or map,1827.0,0.0923380167795411,0.0
@@ -4904,7 +4903,7 @@ MI,"Grand Traverse County, Michigan",26055,City of Traverse City - (MI),19125,bo
 MI,"Grand Traverse County, Michigan",26055,WOLVERINE POWER SUPPLY COOP,20910,polygon only,False,False,4 EIA/FERC + TIGER lines,45776.0,1.0,0.0
 MI,"Grand Traverse County, Michigan",26055,Great Lakes Energy Coop,38084,EIA only,True,True,1 cites a web page or map,0.0,0.0,0.0
 MI,"Gratiot County, Michigan",26057,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,16032.0,1.0,0.3003368263473054
-MI,"Gratiot County, Michigan",26057,DTE Electric Company,5109,both,True,True,1 cites a web page or map,2276.0,0.14196606786427146,0.01528193612774451
+MI,"Gratiot County, Michigan",26057,DTE Electric Company,5109,polygon only,False,True,1 cites a web page or map,2276.0,0.14196606786427146,0.01528193612774451
 MI,"Gratiot County, Michigan",26057,City of St Louis - (MI),17886,both,True,True,3 EIA/FERC + Census places or urban areas,5274.0,0.32896706586826346,0.32896706586826346
 MI,"Gratiot County, Michigan",26057,Tri-County Electric Coop (MI),19396,both,True,True,1 cites a web page or map,8207.0,0.5119136726546906,0.35541417165668665
 MI,"Hillsdale County, Michigan",26059,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,21396.0,1.0,0.7798653954010095
@@ -4933,7 +4932,7 @@ MI,"Iron County, Michigan",26071,Upper Peninsula Power Company,19578,both,True,T
 MI,"Iron County, Michigan",26071,Wisconsin Electric Power Co,20847,polygon only,False,False,1 cites a web page or map,8878.0,1.0,0.0
 MI,"Iron County, Michigan",26071,Upper Michigan Energy Resources Corp.,60631,both,True,True,1 cites a web page or map,8755.0,0.9861455282721333,0.0
 MI,"Isabella County, Michigan",26073,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,28489.0,1.0,0.1410368914317807
-MI,"Isabella County, Michigan",26073,DTE Electric Company,5109,both,True,True,1 cites a web page or map,21090.0,0.7402857243146478,0.5072484116676612
+MI,"Isabella County, Michigan",26073,DTE Electric Company,5109,polygon only,False,True,1 cites a web page or map,21090.0,0.7402857243146478,0.5072484116676612
 MI,"Isabella County, Michigan",26073,Tri-County Electric Coop (MI),19396,both,True,True,1 cites a web page or map,10020.0,0.3517146969005581,0.3517146969005581
 MI,"Isabella County, Michigan",26073,WOLVERINE POWER SUPPLY COOP,20910,polygon only,False,False,4 EIA/FERC + TIGER lines,28489.0,1.0,0.0
 MI,"Jackson County, Michigan",26075,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,69025.0,1.0,0.8881130025353133
@@ -5007,7 +5006,6 @@ MI,"Menominee County, Michigan",26109,Upper Peninsula Power Company,19578,both,T
 MI,"Menominee County, Michigan",26109,Wisconsin Electric Power Co,20847,polygon only,False,False,1 cites a web page or map,2951.0,0.22335755373902513,0.0
 MI,"Menominee County, Michigan",26109,Upper Michigan Energy Resources Corp.,60631,both,True,True,1 cites a web page or map,11300.0,0.8552830759915229,0.0
 MI,"Midland County, Michigan",26111,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,36867.0,1.0,0.9978300377030949
-MI,"Midland County, Michigan",26111,DTE Electric Company,5109,EIA only,True,True,1 cites a web page or map,0.0,0.0,0.0
 MI,"Missaukee County, Michigan",26113,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,8615.0,1.0,0.9175856065002902
 MI,"Missaukee County, Michigan",26113,DTE Electric Company,5109,polygon only,False,True,1 cites a web page or map,594.0,0.06894950667440511,0.060591990713871155
 MI,"Missaukee County, Michigan",26113,WOLVERINE POWER SUPPLY COOP,20910,polygon only,False,False,4 EIA/FERC + TIGER lines,8615.0,1.0,0.0
@@ -5016,7 +5014,7 @@ MI,"Monroe County, Michigan",26115,Consumers Energy Co,4254,both,True,True,1 cit
 MI,"Monroe County, Michigan",26115,DTE Electric Company,5109,both,True,True,1 cites a web page or map,48733.0,0.7401169413015415,0.0
 MI,"Monroe County, Michigan",26115,Midwest Energy Cooperative,12377,both,True,True,4 EIA/FERC + TIGER lines,65845.0,1.0,1.0
 MI,"Montcalm County, Michigan",26117,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,27894.0,1.0,0.05151645515164552
-MI,"Montcalm County, Michigan",26117,DTE Electric Company,5109,both,True,True,1 cites a web page or map,16862.0,0.6045027604502761,0.2112282211228221
+MI,"Montcalm County, Michigan",26117,DTE Electric Company,5109,polygon only,False,True,1 cites a web page or map,16862.0,0.6045027604502761,0.2112282211228221
 MI,"Montcalm County, Michigan",26117,Tri-County Electric Coop (MI),19396,both,True,True,1 cites a web page or map,15609.0,0.5595827059582706,0.5595827059582706
 MI,"Montcalm County, Michigan",26117,WOLVERINE POWER SUPPLY COOP,20910,polygon only,False,False,4 EIA/FERC + TIGER lines,27894.0,1.0,0.0
 MI,"Montcalm County, Michigan",26117,Great Lakes Energy Coop,38084,both,True,True,1 cites a web page or map,5521.0,0.19792786979278698,0.1776726177672618
@@ -5078,7 +5076,6 @@ MI,"Presque Isle County, Michigan",26141,WOLVERINE POWER SUPPLY COOP,20910,polyg
 MI,"Roscommon County, Michigan",26143,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,23069.0,1.0,0.015388616758420392
 MI,"Roscommon County, Michigan",26143,DTE Electric Company,5109,polygon only,False,True,1 cites a web page or map,22714.0,0.9846113832415796,0.9846113832415796
 MI,"Saginaw County, Michigan",26145,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,85953.0,1.0,0.9904366339743813
-MI,"Saginaw County, Michigan",26145,DTE Electric Company,5109,EIA only,True,True,1 cites a web page or map,0.0,0.0,0.0
 MI,"Saginaw County, Michigan",26145,Tri-County Electric Coop (MI),19396,both,True,True,1 cites a web page or map,822.0,0.009563366025618652,0.009563366025618652
 MI,"St. Clair County, Michigan",26147,DTE Electric Company,5109,both,True,True,1 cites a web page or map,71783.0,0.9957138101314986,0.9957138101314986
 MI,"St. Joseph County, Michigan",26149,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,14252.0,0.526273032753591,0.37291828219046563
@@ -5093,7 +5090,6 @@ MI,"Schoolcraft County, Michigan",26153,Cloverland Electric Co-op,3828,both,True
 MI,"Schoolcraft County, Michigan",26153,Upper Peninsula Power Company,19578,both,True,True,4 EIA/FERC + TIGER lines,5955.0,1.0,0.0
 MI,"Schoolcraft County, Michigan",26153,Upper Michigan Energy Resources Corp.,60631,polygon only,False,True,1 cites a web page or map,1580.0,0.2653232577665827,0.033753148614609575
 MI,"Shiawassee County, Michigan",26155,Consumers Energy Co,4254,both,True,True,1 cites a web page or map,30231.0,1.0,0.9511759452217922
-MI,"Shiawassee County, Michigan",26155,DTE Electric Company,5109,EIA only,True,True,1 cites a web page or map,0.0,0.0,0.0
 MI,"Shiawassee County, Michigan",26155,Tri-County Electric Coop (MI),19396,polygon only,False,True,1 cites a web page or map,1378.0,0.04558234924415335,0.04558234924415335
 MI,"Tuscola County, Michigan",26157,Consumers Energy Co,4254,EIA only,True,True,1 cites a web page or map,0.0,0.0,0.0
 MI,"Tuscola County, Michigan",26157,DTE Electric Company,5109,both,True,True,1 cites a web page or map,23933.0,1.0,0.0

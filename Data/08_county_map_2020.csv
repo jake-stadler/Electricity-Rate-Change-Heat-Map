@@ -1231,87 +1231,87 @@ fips,county,state,rate_cents,state_avg_cents,vs_state_pct,utilities,n_utilities_
 25023,Plymouth County,MA,22.1,22.08,0.1,Massachusetts Electric Co 43% at 24.2¢; NSTAR Electric Company 39% at 22.8¢; Town of Middleborough - (MA) 9% at 14.4¢,5,8.0,0.0,False
 25025,Suffolk County,MA,22.85,22.08,3.4,NSTAR Electric Company 96% at 22.8¢; Massachusetts Electric Co 4% at 24.2¢,2,0.0,0.0,False
 25027,Worcester County,MA,22.81,22.08,3.3,Massachusetts Electric Co 82% at 24.2¢; Town of Shrewsbury - (MA) 6% at 12.1¢; Fitchburg Gas & Elec Light Co 3% at 25.1¢,7,8.0,0.0,False
-26001,Alcona County,MI,15.39,16.26,-5.4,Consumers Energy Co 74% at 15.6¢; Presque Isle Elec & Gas Coop 14% at 15.4¢; Alpena Power Co 12% at 14.1¢,3,0.0,0.0,False
-26003,Alger County,MI,18.72,16.26,15.1,Upper Peninsula Power Company 44% at 22.3¢; Upper Michigan Energy Resources Corp. 40% at 14.2¢; Alger-Delta Coop Electric Assn 15% at 20.3¢,3,0.0,0.0,False
+26001,Alcona County,MI,15.36,16.26,-5.6,Consumers Energy Co 68% at 15.6¢; Presque Isle Elec & Gas Coop 18% at 15.4¢; Alpena Power Co 14% at 14.1¢,3,0.0,0.0,False
+26003,Alger County,MI,18.66,16.26,14.7,Upper Peninsula Power Company 44% at 22.3¢; Upper Michigan Energy Resources Corp. 41% at 14.2¢; Alger-Delta Coop Electric Assn 15% at 20.3¢,3,0.0,0.0,False
 26005,Allegan County,MI,15.38,16.26,-5.4,Consumers Energy Co 68% at 15.6¢; Great Lakes Energy Coop 16% at 15.5¢; Indiana Michigan Power Co 11% at 15.2¢,4,0.0,0.0,False
-26007,Alpena County,MI,14.82,16.26,-8.9,Presque Isle Elec & Gas Coop 54% at 15.4¢; Alpena Power Co 46% at 14.1¢,2,0.0,0.0,False
+26007,Alpena County,MI,14.85,16.26,-8.7,Presque Isle Elec & Gas Coop 56% at 15.4¢; Alpena Power Co 44% at 14.1¢,2,0.0,0.0,False
 26009,Antrim County,MI,15.55,16.26,-4.4,Consumers Energy Co 71% at 15.6¢; Great Lakes Energy Coop 29% at 15.5¢,2,0.0,0.0,False
 26011,Arenac County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢,1,0.0,0.0,False
-26013,Baraga County,MI,16.61,16.26,2.2,Upper Michigan Energy Resources Corp. 34% at 14.2¢; Upper Peninsula Power Company 34% at 22.3¢; Village of L'Anse - (MI) 15% at 13.4¢,5,7.0,0.0,False
+26013,Baraga County,MI,16.53,16.26,1.6,Upper Michigan Energy Resources Corp. 34% at 14.2¢; Upper Peninsula Power Company 33% at 22.3¢; Village of L'Anse - (MI) 16% at 13.4¢,5,8.0,0.0,False
 26015,Barry County,MI,15.55,16.26,-4.4,Consumers Energy Co 73% at 15.6¢; Great Lakes Energy Coop 26% at 15.5¢; Tri-County Electric Coop (MI) 1% at 14.7¢,3,0.0,0.0,False
-26017,Bay County,MI,14.88,16.26,-8.5,Consumers Energy Co 64% at 15.6¢; City of Bay City - (MI) 36% at 13.6¢,2,0.0,0.0,False
-26019,Benzie County,MI,14.86,16.26,-8.6,Consumers Energy Co 63% at 15.6¢; Cherryland Electric Coop Inc 37% at 13.6¢,2,0.0,0.0,False
+26017,Bay County,MI,14.89,16.26,-8.5,Consumers Energy Co 65% at 15.6¢; City of Bay City - (MI) 35% at 13.6¢,2,0.0,0.0,False
+26019,Benzie County,MI,14.87,16.26,-8.6,Consumers Energy Co 63% at 15.6¢; Cherryland Electric Coop Inc 37% at 13.6¢,2,0.0,0.0,False
 26021,Berrien County,MI,15.03,16.26,-7.6,Indiana Michigan Power Co 76% at 15.2¢; Midwest Energy Cooperative 18% at 14.7¢; City of Niles - (MI) 5% at 13.3¢,3,5.0,0.0,False
 26023,Branch County,MI,14.46,16.26,-11.1,Consumers Energy Co 68% at 15.6¢; Coldwater Board of Public Util 26% at 11.9¢; Village of Union City - (MI) 6% at 13.0¢,3,6.0,0.0,False
 26025,Calhoun County,MI,15.43,16.26,-5.1,Consumers Energy Co 94% at 15.6¢; City of Marshall - (MI) 6% at 13.0¢,2,6.0,0.0,False
 26027,Cass County,MI,14.96,16.26,-8.0,Indiana Michigan Power Co 65% at 15.2¢; Midwest Energy Cooperative 29% at 14.7¢; City of Dowagiac 6% at 13.3¢,3,6.0,0.0,False
 26029,Charlevoix County,MI,14.99,16.26,-7.8,Consumers Energy Co 46% at 15.6¢; Great Lakes Energy Coop 33% at 15.5¢; City of Charlevoix - (MI) 21% at 13.0¢,3,21.0,0.0,False
-26031,Cheboygan County,MI,15.53,16.26,-4.5,Consumers Energy Co 55% at 15.6¢; Great Lakes Energy Coop 32% at 15.5¢; Presque Isle Elec & Gas Coop 13% at 15.4¢,3,0.0,0.0,False
+26031,Cheboygan County,MI,15.53,16.26,-4.5,Consumers Energy Co 53% at 15.6¢; Great Lakes Energy Coop 30% at 15.5¢; Presque Isle Elec & Gas Coop 17% at 15.4¢,3,0.0,0.0,False
 26033,Chippewa County,MI,12.89,16.26,-20.7,Cloverland Electric Co-op 100% at 12.9¢,1,0.0,0.0,False
-26035,Clare County,MI,15.57,16.26,-4.2,Consumers Energy Co 95% at 15.6¢; Great Lakes Energy Coop 4% at 15.5¢; Tri-County Electric Coop (MI) 1% at 14.7¢,3,0.0,0.0,False
-26037,Clinton County,MI,15.68,16.26,-3.5,Consumers Energy Co 62% at 15.6¢; City of Lansing - (MI) 24% at 16.5¢; Tri-County Electric Coop (MI) 14% at 14.7¢,3,0.0,0.0,False
+26035,Clare County,MI,15.58,16.26,-4.2,Consumers Energy Co 95% at 15.6¢; Great Lakes Energy Coop 4% at 15.5¢; Tri-County Electric Coop (MI) 1% at 14.7¢,3,0.0,0.0,False
+26037,Clinton County,MI,15.69,16.26,-3.5,Consumers Energy Co 62% at 15.6¢; City of Lansing - (MI) 25% at 16.5¢; Tri-County Electric Coop (MI) 14% at 14.7¢,3,0.0,0.0,False
 26039,Crawford County,MI,15.56,16.26,-4.3,Consumers Energy Co 75% at 15.6¢; Great Lakes Energy Coop 25% at 15.5¢,2,0.0,0.0,False
-26041,Delta County,MI,15.35,16.26,-5.6,City of Escanaba 36% at 13.0¢; Upper Peninsula Power Company 18% at 22.3¢; Upper Michigan Energy Resources Corp. 16% at 14.2¢,6,36.0,0.0,False
-26043,Dickinson County,MI,17.95,16.26,10.4,Upper Michigan Energy Resources Corp. 36% at 14.2¢; Upper Peninsula Power Company 36% at 22.3¢; City of Norway 16% at 15.0¢,4,0.0,0.0,False
+26041,Delta County,MI,15.69,16.26,-3.5,City of Escanaba 37% at 13.0¢; Upper Peninsula Power Company 21% at 22.3¢; Upper Michigan Energy Resources Corp. 19% at 14.2¢,6,37.0,0.0,False
+26043,Dickinson County,MI,17.89,16.26,10.0,Upper Michigan Energy Resources Corp. 37% at 14.2¢; Upper Peninsula Power Company 35% at 22.3¢; City of Norway 17% at 15.0¢,4,0.0,0.0,False
 26045,Eaton County,MI,15.54,16.26,-4.4,Consumers Energy Co 53% at 15.6¢; City of Lansing - (MI) 26% at 16.5¢; Tri-County Electric Coop (MI) 15% at 14.7¢,4,6.0,0.0,False
-26047,Emmet County,MI,14.59,16.26,-10.3,Consumers Energy Co 28% at 15.6¢; Great Lakes Energy Coop 26% at 15.5¢; City of Petoskey - (MI) 22% at 13.0¢,5,37.0,0.0,False
+26047,Emmet County,MI,14.58,16.26,-10.3,Consumers Energy Co 27% at 15.6¢; Great Lakes Energy Coop 25% at 15.5¢; City of Petoskey - (MI) 22% at 13.0¢,5,37.0,0.0,False
 26049,Genesee County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢; DTE Electric Company 0% at 17.3¢,1,0.0,0.0,False
 26051,Gladwin County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢,1,0.0,0.0,False
-26053,Gogebic County,MI,12.63,16.26,-22.3,Northern States Power Co 63% at 12.2¢; Ontonagon County R E A 17% at 13.0¢; Upper Michigan Energy Resources Corp. 11% at 14.2¢,4,26.0,0.0,False
+26053,Gogebic County,MI,12.62,16.26,-22.4,Northern States Power Co 64% at 12.2¢; Ontonagon County R E A 17% at 13.0¢; Upper Michigan Energy Resources Corp. 10% at 14.2¢,4,26.0,0.0,False
 26055,Grand Traverse County,MI,14.21,16.26,-12.6,Consumers Energy Co 56% at 15.6¢; Cherryland Electric Coop Inc 27% at 13.6¢; City of Traverse City - (MI) 16% at 10.4¢,3,0.0,0.0,False
-26057,Gratiot County,MI,15.35,16.26,-5.6,Consumers Energy Co 77% at 15.6¢; City of St Louis - (MI) 10% at 13.0¢; Tri-County Electric Coop (MI) 9% at 14.7¢,4,10.0,0.0,False
+26057,Gratiot County,MI,15.26,16.26,-6.2,Consumers Energy Co 81% at 15.6¢; City of St Louis - (MI) 10% at 13.0¢; Tri-County Electric Coop (MI) 9% at 14.7¢,3,10.0,0.0,False
 26059,Hillsdale County,MI,15.02,16.26,-7.6,Consumers Energy Co 78% at 15.6¢; Hillsdale Board of Public Wks 22% at 13.0¢,2,22.0,0.0,False
-26061,Houghton County,MI,17.7,16.26,8.9,Upper Michigan Energy Resources Corp. 46% at 14.2¢; Upper Peninsula Power Company 45% at 22.3¢; Ontonagon County R E A 10% at 13.0¢,3,10.0,0.0,False
-26063,Huron County,MI,16.48,16.26,1.4,DTE Electric Company 81% at 17.3¢; Thumb Electric Coop of Mich 14% at 13.0¢; City of Sebewaing - (MI) 5% at 13.0¢,3,19.0,0.0,False
-26065,Ingham County,MI,16.06,16.26,-1.3,City of Lansing - (MI) 48% at 16.5¢; Consumers Energy Co 45% at 15.6¢; DTE Electric Company 4% at 17.3¢,4,0.0,0.0,False
+26061,Houghton County,MI,17.62,16.26,8.4,Upper Michigan Energy Resources Corp. 46% at 14.2¢; Upper Peninsula Power Company 44% at 22.3¢; Ontonagon County R E A 10% at 13.0¢,3,10.0,0.0,False
+26063,Huron County,MI,16.49,16.26,1.4,DTE Electric Company 81% at 17.3¢; Thumb Electric Coop of Mich 14% at 13.0¢; City of Sebewaing - (MI) 5% at 13.0¢,3,19.0,0.0,False
+26065,Ingham County,MI,16.06,16.26,-1.2,City of Lansing - (MI) 48% at 16.5¢; Consumers Energy Co 44% at 15.6¢; DTE Electric Company 4% at 17.3¢,4,0.0,0.0,False
 26067,Ionia County,MI,15.34,16.26,-5.7,Consumers Energy Co 87% at 15.6¢; City of Portland - (MI) 8% at 13.0¢; Tri-County Electric Coop (MI) 5% at 14.7¢,3,8.0,0.0,False
 26069,Iosco County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢,1,0.0,0.0,False
-26071,Iron County,MI,17.88,16.26,9.9,Upper Michigan Energy Resources Corp. 43% at 14.2¢; Upper Peninsula Power Company 43% at 22.3¢; City of Crystal Falls 15% at 15.7¢,3,0.0,0.0,False
+26071,Iron County,MI,17.82,16.26,9.6,Upper Michigan Energy Resources Corp. 43% at 14.2¢; Upper Peninsula Power Company 42% at 22.3¢; City of Crystal Falls 15% at 15.7¢,3,0.0,0.0,False
 26073,Isabella County,MI,15.53,16.26,-4.5,Consumers Energy Co 94% at 15.6¢; Tri-County Electric Coop (MI) 6% at 14.7¢,2,0.0,0.0,False
 26075,Jackson County,MI,15.58,16.26,-4.2,Consumers Energy Co 98% at 15.6¢; Tri-County Electric Coop (MI) 2% at 14.7¢,2,0.0,0.0,False
 26077,Kalamazoo County,MI,15.47,16.26,-4.9,Consumers Energy Co 74% at 15.6¢; Indiana Michigan Power Co 21% at 15.2¢; Midwest Energy Cooperative 5% at 14.7¢,3,0.0,0.0,False
 26079,Kalkaska County,MI,15.01,16.26,-7.7,Consumers Energy Co 47% at 15.6¢; Cherryland Electric Coop Inc 28% at 13.6¢; Great Lakes Energy Coop 25% at 15.5¢,3,0.0,0.0,False
 26081,Kent County,MI,15.57,16.26,-4.3,Consumers Energy Co 97% at 15.6¢; Great Lakes Energy Coop 2% at 15.5¢; City of Lowell - (MI) 1% at 13.0¢,2,1.0,0.0,False
-26083,Keweenaw County,MI,20.66,16.26,27.0,Upper Peninsula Power Company 82% at 22.3¢; Ontonagon County R E A 18% at 13.0¢,2,18.0,0.0,False
+26083,Keweenaw County,MI,20.56,16.26,26.4,Upper Peninsula Power Company 81% at 22.3¢; Ontonagon County R E A 19% at 13.0¢,2,19.0,0.0,False
 26085,Lake County,MI,15.51,16.26,-4.6,Great Lakes Energy Coop 58% at 15.5¢; Consumers Energy Co 42% at 15.6¢,2,0.0,0.0,False
 26087,Lapeer County,MI,17.32,16.26,6.5,DTE Electric Company 100% at 17.3¢; Consumers Energy Co 0% at 15.6¢,1,0.0,0.0,False
 26089,Leelanau County,MI,14.84,16.26,-8.8,Consumers Energy Co 65% at 15.6¢; Cherryland Electric Coop Inc 33% at 13.6¢; City of Traverse City - (MI) 2% at 10.4¢,3,0.0,0.0,False
-26091,Lenawee County,MI,15.65,16.26,-3.7,Consumers Energy Co 86% at 15.6¢; DTE Electric Company 7% at 17.3¢; Midwest Energy Cooperative 6% at 14.7¢,3,0.0,0.0,False
-26093,Livingston County,MI,17.05,16.26,4.8,DTE Electric Company 84% at 17.3¢; Consumers Energy Co 16% at 15.6¢,2,0.0,0.0,False
-26095,Luce County,MI,12.92,16.26,-20.6,Cloverland Electric Co-op 72% at 12.9¢; Newberry Water & Light Board 28% at 13.0¢,2,28.0,0.0,False
-26097,Mackinac County,MI,13.79,16.26,-15.2,Cloverland Electric Co-op 65% at 12.9¢; Presque Isle Elec & Gas Coop 35% at 15.4¢,2,0.0,0.0,False
+26091,Lenawee County,MI,15.67,16.26,-3.7,Consumers Energy Co 86% at 15.6¢; DTE Electric Company 8% at 17.3¢; Midwest Energy Cooperative 6% at 14.7¢,3,1.0,0.0,False
+26093,Livingston County,MI,17.07,16.26,5.0,DTE Electric Company 86% at 17.3¢; Consumers Energy Co 14% at 15.6¢,2,0.0,0.0,False
+26095,Luce County,MI,12.92,16.26,-20.6,Cloverland Electric Co-op 71% at 12.9¢; Newberry Water & Light Board 29% at 13.0¢,2,29.0,0.0,False
+26097,Mackinac County,MI,13.01,16.26,-20.0,Cloverland Electric Co-op 95% at 12.9¢; Presque Isle Elec & Gas Coop 5% at 15.4¢,2,0.0,0.0,False
 26099,Macomb County,MI,17.32,16.26,6.5,DTE Electric Company 100% at 17.3¢,1,0.0,0.0,False
-26101,Manistee County,MI,14.91,16.26,-8.3,Consumers Energy Co 61% at 15.6¢; Cherryland Electric Coop Inc 35% at 13.6¢; Great Lakes Energy Coop 5% at 15.5¢,3,0.0,0.0,False
-26103,Marquette County,MI,16.95,16.26,4.3,City of Marquette - (MI) 49% at 15.5¢; Upper Michigan Energy Resources Corp. 20% at 14.2¢; Upper Peninsula Power Company 19% at 22.3¢,5,0.0,0.0,False
+26101,Manistee County,MI,14.91,16.26,-8.3,Consumers Energy Co 61% at 15.6¢; Cherryland Electric Coop Inc 34% at 13.6¢; Great Lakes Energy Coop 5% at 15.5¢,3,0.0,0.0,False
+26103,Marquette County,MI,16.89,16.26,3.9,City of Marquette - (MI) 50% at 15.5¢; Upper Michigan Energy Resources Corp. 20% at 14.2¢; Upper Peninsula Power Company 19% at 22.3¢,5,0.0,0.0,False
 26105,Mason County,MI,15.56,16.26,-4.3,Consumers Energy Co 76% at 15.6¢; Great Lakes Energy Coop 24% at 15.5¢,2,0.0,0.0,False
 26107,Mecosta County,MI,15.41,16.26,-5.2,Consumers Energy Co 65% at 15.6¢; Great Lakes Energy Coop 18% at 15.5¢; Tri-County Electric Coop (MI) 17% at 14.7¢,3,0.0,0.0,False
-26109,Menominee County,MI,18.57,16.26,14.2,Upper Peninsula Power Company 43% at 22.3¢; Upper Michigan Energy Resources Corp. 37% at 14.2¢; Alger-Delta Coop Electric Assn 15% at 20.3¢,5,5.0,0.0,False
-26111,Midland County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢; DTE Electric Company 0% at 17.3¢,1,0.0,0.0,False
+26109,Menominee County,MI,18.5,16.26,13.8,Upper Peninsula Power Company 43% at 22.3¢; Upper Michigan Energy Resources Corp. 37% at 14.2¢; Alger-Delta Coop Electric Assn 14% at 20.3¢,5,5.0,0.0,False
+26111,Midland County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢,1,0.0,0.0,False
 26113,Missaukee County,MI,15.59,16.26,-4.1,Consumers Energy Co 98% at 15.6¢; Great Lakes Energy Coop 2% at 15.5¢,2,0.0,0.0,False
-26115,Monroe County,MI,16.44,16.26,1.1,DTE Electric Company 52% at 17.3¢; Consumers Energy Co 42% at 15.6¢; Midwest Energy Cooperative 6% at 14.7¢,3,0.0,0.0,False
-26117,Montcalm County,MI,15.87,16.26,-2.4,Consumers Energy Co 57% at 15.6¢; DTE Electric Company 22% at 17.3¢; Great Lakes Energy Coop 11% at 15.5¢,4,0.0,0.0,False
-26119,Montmorency County,MI,15.0,16.26,-7.8,Presque Isle Elec & Gas Coop 39% at 15.4¢; Alpena Power Co 33% at 14.1¢; Great Lakes Energy Coop 25% at 15.5¢,4,0.0,0.0,False
+26115,Monroe County,MI,16.49,16.26,1.4,DTE Electric Company 55% at 17.3¢; Consumers Energy Co 39% at 15.6¢; Midwest Energy Cooperative 6% at 14.7¢,3,0.0,0.0,False
+26117,Montcalm County,MI,15.48,16.26,-4.8,Consumers Energy Co 74% at 15.6¢; Great Lakes Energy Coop 16% at 15.5¢; Tri-County Electric Coop (MI) 10% at 14.7¢,3,0.0,0.0,False
+26119,Montmorency County,MI,14.99,16.26,-7.8,Presque Isle Elec & Gas Coop 43% at 15.4¢; Alpena Power Co 34% at 14.1¢; Great Lakes Energy Coop 21% at 15.5¢,4,0.0,0.0,False
 26121,Muskegon County,MI,15.59,16.26,-4.1,Consumers Energy Co 97% at 15.6¢; Great Lakes Energy Coop 3% at 15.5¢,2,0.0,0.0,False
 26123,Newaygo County,MI,15.54,16.26,-4.4,Consumers Energy Co 61% at 15.6¢; Great Lakes Energy Coop 39% at 15.5¢,2,0.0,0.0,False
-26125,Oakland County,MI,17.29,16.26,6.3,DTE Electric Company 98% at 17.3¢; Consumers Energy Co 2% at 15.6¢,2,0.0,0.0,False
+26125,Oakland County,MI,17.29,16.26,6.4,DTE Electric Company 99% at 17.3¢; Consumers Energy Co 1% at 15.6¢,2,0.0,0.0,False
 26127,Oceana County,MI,15.37,16.26,-5.5,Consumers Energy Co 64% at 15.6¢; Great Lakes Energy Coop 29% at 15.5¢; City of Hart Hydro - (MI) 7% at 13.0¢,3,7.0,0.0,False
 26129,Ogemaw County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢,1,0.0,0.0,False
-26131,Ontonagon County,MI,16.4,16.26,0.8,Upper Peninsula Power Company 35% at 22.3¢; Northern States Power Co 29% at 12.2¢; Upper Michigan Energy Resources Corp. 28% at 14.2¢,4,8.0,0.0,False
+26131,Ontonagon County,MI,16.23,16.26,-0.2,Upper Peninsula Power Company 34% at 22.3¢; Northern States Power Co 30% at 12.2¢; Upper Michigan Energy Resources Corp. 28% at 14.2¢,4,8.0,0.0,False
 26133,Osceola County,MI,15.51,16.26,-4.6,Great Lakes Energy Coop 56% at 15.5¢; Consumers Energy Co 44% at 15.6¢; Tri-County Electric Coop (MI) 0% at 14.7¢,2,0.0,0.0,False
-26135,Oscoda County,MI,15.54,16.26,-4.5,Consumers Energy Co 60% at 15.6¢; Great Lakes Energy Coop 28% at 15.5¢; Presque Isle Elec & Gas Coop 12% at 15.4¢,3,0.0,0.0,False
-26137,Otsego County,MI,15.5,16.26,-4.7,Great Lakes Energy Coop 59% at 15.5¢; Consumers Energy Co 33% at 15.6¢; Presque Isle Elec & Gas Coop 8% at 15.4¢,3,0.0,0.0,False
-26139,Ottawa County,MI,14.39,16.26,-11.5,Consumers Energy Co 59% at 15.6¢; City of Holland 18% at 12.2¢; City of Grand Haven - (MI) 11% at 13.9¢,5,0.0,0.0,False
-26141,Presque Isle County,MI,15.19,16.26,-6.6,Consumers Energy Co 48% at 15.6¢; Presque Isle Elec & Gas Coop 28% at 15.4¢; Alpena Power Co 24% at 14.1¢,3,0.0,0.0,False
+26135,Oscoda County,MI,15.53,16.26,-4.5,Consumers Energy Co 58% at 15.6¢; Great Lakes Energy Coop 27% at 15.5¢; Presque Isle Elec & Gas Coop 15% at 15.4¢,3,0.0,0.0,False
+26137,Otsego County,MI,15.5,16.26,-4.7,Great Lakes Energy Coop 58% at 15.5¢; Consumers Energy Co 32% at 15.6¢; Presque Isle Elec & Gas Coop 11% at 15.4¢,3,0.0,0.0,False
+26139,Ottawa County,MI,14.4,16.26,-11.5,Consumers Energy Co 59% at 15.6¢; City of Holland 18% at 12.2¢; City of Grand Haven - (MI) 11% at 13.9¢,5,0.0,0.0,False
+26141,Presque Isle County,MI,15.16,16.26,-6.8,Consumers Energy Co 42% at 15.6¢; Presque Isle Elec & Gas Coop 32% at 15.4¢; Alpena Power Co 26% at 14.1¢,3,0.0,0.0,False
 26143,Roscommon County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢,1,0.0,0.0,False
-26145,Saginaw County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢; Tri-County Electric Coop (MI) 0% at 14.7¢; DTE Electric Company 0% at 17.3¢,1,0.0,0.0,False
+26145,Saginaw County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢; Tri-County Electric Coop (MI) 0% at 14.7¢,1,0.0,0.0,False
 26147,St. Clair County,MI,17.32,16.26,6.5,DTE Electric Company 100% at 17.3¢,1,0.0,0.0,False
 26149,St. Joseph County,MI,15.26,16.26,-6.1,Consumers Energy Co 61% at 15.6¢; City of Sturgis 21% at 14.4¢; Indiana Michigan Power Co 18% at 15.2¢,3,0.0,0.0,False
 26151,Sanilac County,MI,16.47,16.26,1.3,DTE Electric Company 81% at 17.3¢; Thumb Electric Coop of Mich 14% at 13.0¢; City of Croswell - (MI) 5% at 13.0¢,3,19.0,0.0,False
-26153,Schoolcraft County,MI,13.91,16.26,-14.5,Cloverland Electric Co-op 89% at 12.9¢; Upper Peninsula Power Company 8% at 22.3¢; Alger-Delta Coop Electric Assn 3% at 20.3¢,3,0.0,0.0,False
-26155,Shiawassee County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢; DTE Electric Company 0% at 17.3¢,1,0.0,0.0,False
+26153,Schoolcraft County,MI,16.05,16.26,-1.3,Cloverland Electric Co-op 65% at 12.9¢; Upper Peninsula Power Company 26% at 22.3¢; Alger-Delta Coop Electric Assn 9% at 20.3¢,3,0.0,0.0,False
+26155,Shiawassee County,MI,15.59,16.26,-4.1,Consumers Energy Co 100% at 15.6¢,1,0.0,0.0,False
 26157,Tuscola County,MI,16.66,16.26,2.5,DTE Electric Company 85% at 17.3¢; Thumb Electric Coop of Mich 15% at 13.0¢; Consumers Energy Co 0% at 15.6¢,2,15.0,0.0,False
 26159,Van Buren County,MI,14.95,16.26,-8.1,Consumers Energy Co 37% at 15.6¢; Indiana Michigan Power Co 32% at 15.2¢; City of South Haven - (MI) 16% at 13.3¢,5,19.0,0.0,False
-26161,Washtenaw County,MI,17.12,16.26,5.3,DTE Electric Company 92% at 17.3¢; Consumers Energy Co 6% at 15.6¢; Village of Chelsea - (MI) 1% at 13.0¢,3,2.0,0.0,False
+26161,Washtenaw County,MI,17.13,16.26,5.4,DTE Electric Company 92% at 17.3¢; Consumers Energy Co 6% at 15.6¢; Village of Chelsea - (MI) 1% at 13.0¢,3,2.0,0.0,False
 26163,Wayne County,MI,17.28,16.26,6.3,DTE Electric Company 99% at 17.3¢; Wyandotte Municipal Serv Comm 1% at 14.6¢,2,0.0,0.0,False
 26165,Wexford County,MI,14.95,16.26,-8.1,Consumers Energy Co 54% at 15.6¢; Cherryland Electric Coop Inc 32% at 13.6¢; Great Lakes Energy Coop 14% at 15.5¢,3,0.0,0.0,False
 27001,Aitkin County,MN,14.61,13.17,10.9,Mille Lacs Energy Cooperative 48% at 14.9¢; Lake Country Power 34% at 15.0¢; Aitkin Public Utilities Comm 13% at 12.6¢,4,13.0,0.0,False
@@ -1828,68 +1828,68 @@ fips,county,state,rate_cents,state_avg_cents,vs_state_pct,utilities,n_utilities_
 35057,Torrance County,NM,17.31,12.93,33.9,"Central New Mexico El Coop, Inc 100% at 17.3¢; Socorro Electric Coop, Inc 0% at 15.5¢; Public Service Co of NM 0% at 14.0¢",1,0.0,0.0,False
 35059,Union County,NM,21.45,12.93,65.9,"Southwestern Electric Coop Inc - (NM) 49% at 26.2¢; Springer Electric Coop, Inc 34% at 18.4¢; Public Service Co of NM 17% at 14.0¢",3,0.0,0.0,False
 35061,Valencia County,NM,14.05,12.93,8.6,"Public Service Co of NM 99% at 14.0¢; Continental Divide El Coop Inc 1% at 13.7¢; Socorro Electric Coop, Inc 0% at 15.5¢",1,0.0,0.0,False
-36001,Albany County,NY,13.51,18.36,-26.4,Niagara Mohawk Power Corp. 94% at 13.4¢; Central Hudson Gas & Elec Corp 5% at 18.3¢; Village of Green Island - (NY) 2% at 7.5¢,3,2.0,0.0,False
-36003,Allegany County,NY,11.95,18.36,-34.9,Rochester Gas & Electric Corp 43% at 13.2¢; Niagara Mohawk Power Corp. 26% at 13.4¢; Village of Wellsville - (NY) 14% at 7.5¢,6,21.0,0.0,False
+36001,Albany County,NY,13.49,18.36,-26.6,Niagara Mohawk Power Corp. 94% at 13.4¢; Central Hudson Gas & Elec Corp 4% at 18.3¢; Village of Green Island - (NY) 2% at 7.5¢,3,2.0,0.0,False
+36003,Allegany County,NY,11.96,18.36,-34.9,Rochester Gas & Electric Corp 38% at 13.2¢; Niagara Mohawk Power Corp. 27% at 13.4¢; New York State Elec & Gas Corp 14% at 12.3¢,6,20.0,0.0,False
 36005,Bronx County,NY,26.26,18.36,43.0,Consolidated Edison Co-NY Inc 100% at 26.3¢,1,0.0,0.0,False
-36007,Broome County,NY,12.04,18.36,-34.4,New York State Elec & Gas Corp 95% at 12.3¢; Village of Endicott - (NY) 5% at 7.5¢; Village of Marathon - (NY) 0% at 7.5¢,2,5.0,0.0,False
-36009,Cattaraugus County,NY,11.95,18.36,-34.9,"Niagara Mohawk Power Corp. 72% at 13.4¢; City of Salamanca - (NY) 12% at 7.5¢; Steuben Rural Elec Coop, Inc 5% at 7.5¢",6,24.0,0.0,False
-36011,Cayuga County,NY,12.33,18.36,-32.9,New York State Elec & Gas Corp 96% at 12.3¢; Niagara Mohawk Power Corp. 4% at 13.4¢,2,0.0,0.0,False
-36013,Chautauqua County,NY,11.07,18.36,-39.7,Niagara Mohawk Power Corp. 52% at 13.4¢; Jamestown Board of Public Util 29% at 8.5¢; Village of Westfield - (NY) 6% at 7.5¢,7,14.0,0.0,False
-36015,Chemung County,NY,12.26,18.36,-33.2,New York State Elec & Gas Corp 99% at 12.3¢; Pennsylvania Electric Co 1% at 10.5¢,2,0.0,0.0,False
-36017,Chenango County,NY,10.94,18.36,-40.4,New York State Elec & Gas Corp 70% at 12.3¢; Village of Sherburne - (NY) 12% at 7.5¢; Village of Greene - (NY) 6% at 7.5¢,6,29.0,0.0,False
-36019,Clinton County,NY,9.09,18.36,-50.5,New York State Elec & Gas Corp 47% at 12.3¢; City of Plattsburgh - (NY) 41% at 4.7¢; Niagara Mohawk Power Corp. 8% at 13.4¢,4,4.0,0.0,False
-36021,Columbia County,NY,13.41,18.36,-27.0,Niagara Mohawk Power Corp. 58% at 13.4¢; New York State Elec & Gas Corp 34% at 12.3¢; Central Hudson Gas & Elec Corp 8% at 18.3¢,3,0.0,0.0,False
-36023,Cortland County,NY,13.08,18.36,-28.8,Niagara Mohawk Power Corp. 91% at 13.4¢; New York State Elec & Gas Corp 5% at 12.3¢; Village of Marathon - (NY) 4% at 7.5¢,3,4.0,0.0,False
-36025,Delaware County,NY,11.93,18.36,-35.0,New York State Elec & Gas Corp 93% at 12.3¢; Delaware County Elec Coop Inc 7% at 7.5¢,2,7.0,0.0,False
-36027,Dutchess County,NY,18.04,18.36,-1.8,Central Hudson Gas & Elec Corp 96% at 18.3¢; New York State Elec & Gas Corp 4% at 12.3¢; Niagara Mohawk Power Corp. 0% at 13.4¢,2,0.0,0.0,False
-36029,Erie County,NY,13.01,18.36,-29.2,Niagara Mohawk Power Corp. 73% at 13.4¢; New York State Elec & Gas Corp 25% at 12.3¢; Village of Springville - (NY) 1% at 7.5¢,2,2.0,0.0,False
-36031,Essex County,NY,11.61,18.36,-36.8,"Niagara Mohawk Power Corp. 51% at 13.4¢; Lake Placid Village, Inc - (NY) 26% at 7.5¢; New York State Elec & Gas Corp 23% at 12.3¢",3,26.0,0.0,False
-36033,Franklin County,NY,12.26,18.36,-33.3,Niagara Mohawk Power Corp. 76% at 13.4¢; Village of Tupper Lake - (NY) 18% at 7.5¢; New York State Elec & Gas Corp 6% at 12.3¢,3,18.0,0.0,False
+36007,Broome County,NY,12.06,18.36,-34.3,New York State Elec & Gas Corp 95% at 12.3¢; Village of Endicott - (NY) 4% at 7.5¢; Village of Marathon - (NY) 0% at 7.5¢,2,5.0,0.0,False
+36009,Cattaraugus County,NY,11.93,18.36,-35.1,Niagara Mohawk Power Corp. 70% at 13.4¢; City of Salamanca - (NY) 12% at 7.5¢; New York State Elec & Gas Corp 7% at 12.3¢,6,24.0,0.0,False
+36011,Cayuga County,NY,12.31,18.36,-33.0,New York State Elec & Gas Corp 98% at 12.3¢; Niagara Mohawk Power Corp. 2% at 13.4¢,2,0.0,0.0,False
+36013,Chautauqua County,NY,11.1,18.36,-39.6,Niagara Mohawk Power Corp. 50% at 13.4¢; Jamestown Board of Public Util 28% at 8.5¢; New York State Elec & Gas Corp 7% at 12.3¢,7,14.0,0.0,False
+36015,Chemung County,NY,12.27,18.36,-33.2,New York State Elec & Gas Corp 99% at 12.3¢; Pennsylvania Electric Co 1% at 10.5¢,2,0.0,0.0,False
+36017,Chenango County,NY,11.02,18.36,-40.0,New York State Elec & Gas Corp 72% at 12.3¢; Village of Sherburne - (NY) 11% at 7.5¢; Village of Greene - (NY) 6% at 7.5¢,6,27.0,0.0,False
+36019,Clinton County,NY,9.17,18.36,-50.1,New York State Elec & Gas Corp 51% at 12.3¢; City of Plattsburgh - (NY) 40% at 4.7¢; Niagara Mohawk Power Corp. 6% at 13.4¢,4,4.0,0.0,False
+36021,Columbia County,NY,13.21,18.36,-28.1,Niagara Mohawk Power Corp. 50% at 13.4¢; New York State Elec & Gas Corp 43% at 12.3¢; Central Hudson Gas & Elec Corp 6% at 18.3¢,3,0.0,0.0,False
+36023,Cortland County,NY,13.04,18.36,-29.0,Niagara Mohawk Power Corp. 88% at 13.4¢; New York State Elec & Gas Corp 7% at 12.3¢; Village of Marathon - (NY) 5% at 7.5¢,3,5.0,0.0,False
+36025,Delaware County,NY,11.97,18.36,-34.8,New York State Elec & Gas Corp 93% at 12.3¢; Delaware County Elec Coop Inc 7% at 7.5¢,2,7.0,0.0,False
+36027,Dutchess County,NY,17.88,18.36,-2.6,Central Hudson Gas & Elec Corp 93% at 18.3¢; New York State Elec & Gas Corp 7% at 12.3¢; Niagara Mohawk Power Corp. 0% at 13.4¢,2,0.0,0.0,False
+36029,Erie County,NY,12.92,18.36,-29.6,Niagara Mohawk Power Corp. 65% at 13.4¢; New York State Elec & Gas Corp 33% at 12.3¢; Village of Springville - (NY) 1% at 7.5¢,2,2.0,0.0,False
+36031,Essex County,NY,11.59,18.36,-36.9,"Niagara Mohawk Power Corp. 45% at 13.4¢; New York State Elec & Gas Corp 30% at 12.3¢; Lake Placid Village, Inc - (NY) 25% at 7.5¢",3,25.0,0.0,False
+36033,Franklin County,NY,12.27,18.36,-33.2,Niagara Mohawk Power Corp. 74% at 13.4¢; Village of Tupper Lake - (NY) 17% at 7.5¢; New York State Elec & Gas Corp 9% at 12.3¢,3,17.0,0.0,False
 36035,Fulton County,NY,13.39,18.36,-27.1,Niagara Mohawk Power Corp. 100% at 13.4¢,1,0.0,0.0,False
-36037,Genesee County,NY,13.17,18.36,-28.3,Niagara Mohawk Power Corp. 96% at 13.4¢; Village of Bergen - (NY) 4% at 7.5¢; Rochester Gas & Electric Corp 0% at 13.2¢,2,4.0,0.0,False
-36039,Greene County,NY,17.92,18.36,-2.4,Central Hudson Gas & Elec Corp 94% at 18.3¢; New York State Elec & Gas Corp 6% at 12.3¢; Niagara Mohawk Power Corp. 0% at 13.4¢,2,0.0,0.0,False
-36041,Hamilton County,NY,13.27,18.36,-27.7,Niagara Mohawk Power Corp. 89% at 13.4¢; New York State Elec & Gas Corp 11% at 12.3¢,2,0.0,0.0,False
-36043,Herkimer County,NY,11.45,18.36,-37.6,Niagara Mohawk Power Corp. 66% at 13.4¢; Village of Ilion - (NY) 16% at 7.5¢; Village of Frankfort - (NY) 7% at 7.5¢,6,33.0,0.0,False
+36037,Genesee County,NY,13.18,18.36,-28.2,Niagara Mohawk Power Corp. 96% at 13.4¢; Village of Bergen - (NY) 4% at 7.5¢; Rochester Gas & Electric Corp 0% at 13.2¢,2,4.0,0.0,False
+36039,Greene County,NY,17.69,18.36,-3.7,Central Hudson Gas & Elec Corp 90% at 18.3¢; New York State Elec & Gas Corp 10% at 12.3¢; Niagara Mohawk Power Corp. 0% at 13.4¢,2,0.0,0.0,False
+36041,Hamilton County,NY,13.22,18.36,-28.0,Niagara Mohawk Power Corp. 85% at 13.4¢; New York State Elec & Gas Corp 15% at 12.3¢,2,0.0,0.0,False
+36043,Herkimer County,NY,11.47,18.36,-37.6,Niagara Mohawk Power Corp. 66% at 13.4¢; Village of Ilion - (NY) 16% at 7.5¢; Village of Frankfort - (NY) 6% at 7.5¢,6,32.0,0.0,False
 36045,Jefferson County,NY,13.23,18.36,-28.0,Niagara Mohawk Power Corp. 97% at 13.4¢; Village of Philadelphia - (NY) 2% at 7.5¢; Village of Theresa - (NY) 1% at 7.5¢,3,3.0,0.0,False
 36047,Kings County,NY,26.26,18.36,43.0,Consolidated Edison Co-NY Inc 100% at 26.3¢,1,0.0,0.0,False
 36049,Lewis County,NY,13.35,18.36,-27.3,Niagara Mohawk Power Corp. 99% at 13.4¢; Village of Boonville - (NY) 1% at 7.5¢; New York State Elec & Gas Corp 0% at 12.3¢,1,1.0,0.0,False
-36051,Livingston County,NY,13.09,18.36,-28.7,Niagara Mohawk Power Corp. 56% at 13.4¢; New York State Elec & Gas Corp 23% at 12.3¢; Rochester Gas & Electric Corp 20% at 13.2¢,3,0.0,0.0,False
-36053,Madison County,NY,12.29,18.36,-33.1,Niagara Mohawk Power Corp. 67% at 13.4¢; New York State Elec & Gas Corp 17% at 12.3¢; Village of Hamilton - (NY) 7% at 7.5¢,5,15.0,0.0,False
-36055,Monroe County,NY,12.39,18.36,-32.5,Rochester Gas & Electric Corp 85% at 13.2¢; Village of Fairport - (NY) 10% at 5.7¢; Niagara Mohawk Power Corp. 4% at 13.4¢,4,2.0,0.0,False
+36051,Livingston County,NY,13.01,18.36,-29.2,Niagara Mohawk Power Corp. 52% at 13.4¢; New York State Elec & Gas Corp 32% at 12.3¢; Rochester Gas & Electric Corp 16% at 13.2¢,3,0.0,0.0,False
+36053,Madison County,NY,12.24,18.36,-33.4,Niagara Mohawk Power Corp. 62% at 13.4¢; New York State Elec & Gas Corp 23% at 12.3¢; Village of Hamilton - (NY) 7% at 7.5¢,5,15.0,0.0,False
+36055,Monroe County,NY,12.42,18.36,-32.4,Rochester Gas & Electric Corp 85% at 13.2¢; Village of Fairport - (NY) 9% at 5.7¢; Niagara Mohawk Power Corp. 4% at 13.4¢,4,2.0,0.0,False
 36057,Montgomery County,NY,13.39,18.36,-27.1,Niagara Mohawk Power Corp. 100% at 13.4¢,1,0.0,0.0,False
-36059,Nassau County,NY,20.55,18.36,11.9,Long Island Power Authority 94% at 21.2¢; Village of Freeport - (NY) 3% at 12.6¢; Village of Rockville Centre - (NY) 3% at 7.5¢,3,3.0,0.0,False
+36059,Nassau County,NY,20.53,18.36,11.8,Long Island Power Authority 94% at 21.2¢; Village of Freeport - (NY) 3% at 12.6¢; Village of Rockville Centre - (NY) 3% at 7.5¢,3,3.0,0.0,False
 36061,New York County,NY,26.26,18.36,43.0,Consolidated Edison Co-NY Inc 100% at 26.3¢,1,0.0,0.0,False
-36063,Niagara County,NY,13.21,18.36,-28.1,Niagara Mohawk Power Corp. 84% at 13.4¢; New York State Elec & Gas Corp 16% at 12.3¢,2,0.0,0.0,False
-36065,Oneida County,NY,12.82,18.36,-30.2,Niagara Mohawk Power Corp. 88% at 13.4¢; Village of Boonville - (NY) 5% at 7.5¢; City of Sherrill - (NY) 2% at 7.5¢,5,9.0,0.0,False
-36067,Onondaga County,NY,13.0,18.36,-29.2,Niagara Mohawk Power Corp. 92% at 13.4¢; Village of Solvay - (NY) 4% at 5.9¢; New York State Elec & Gas Corp 3% at 12.3¢,4,1.0,0.0,False
-36069,Ontario County,NY,13.01,18.36,-29.1,Rochester Gas & Electric Corp 70% at 13.2¢; New York State Elec & Gas Corp 22% at 12.3¢; Niagara Mohawk Power Corp. 7% at 13.4¢,3,0.0,0.0,False
-36071,Orange County,NY,19.02,18.36,3.5,Orange & Rockland Utils Inc 67% at 19.6¢; Central Hudson Gas & Elec Corp 30% at 18.3¢; New York State Elec & Gas Corp 2% at 12.3¢,3,0.0,0.0,False
-36073,Orleans County,NY,12.59,18.36,-31.4,Niagara Mohawk Power Corp. 60% at 13.4¢; New York State Elec & Gas Corp 32% at 12.3¢; Village of Holley - (NY) 8% at 7.5¢,3,8.0,0.0,False
+36063,Niagara County,NY,13.14,18.36,-28.4,Niagara Mohawk Power Corp. 78% at 13.4¢; New York State Elec & Gas Corp 22% at 12.3¢,2,0.0,0.0,False
+36065,Oneida County,NY,12.82,18.36,-30.2,Niagara Mohawk Power Corp. 88% at 13.4¢; Village of Boonville - (NY) 4% at 7.5¢; New York State Elec & Gas Corp 3% at 12.3¢,5,9.0,0.0,False
+36067,Onondaga County,NY,13.0,18.36,-29.2,Niagara Mohawk Power Corp. 91% at 13.4¢; Village of Solvay - (NY) 4% at 5.9¢; New York State Elec & Gas Corp 4% at 12.3¢,4,1.0,0.0,False
+36069,Ontario County,NY,12.92,18.36,-29.6,Rochester Gas & Electric Corp 60% at 13.2¢; New York State Elec & Gas Corp 32% at 12.3¢; Niagara Mohawk Power Corp. 7% at 13.4¢,3,0.0,0.0,False
+36071,Orange County,NY,18.9,18.36,2.9,Orange & Rockland Utils Inc 66% at 19.6¢; Central Hudson Gas & Elec Corp 30% at 18.3¢; New York State Elec & Gas Corp 4% at 12.3¢,3,0.0,0.0,False
+36073,Orleans County,NY,12.52,18.36,-31.8,Niagara Mohawk Power Corp. 52% at 13.4¢; New York State Elec & Gas Corp 41% at 12.3¢; Village of Holley - (NY) 7% at 7.5¢,3,7.0,0.0,False
 36075,Oswego County,NY,13.39,18.36,-27.1,Niagara Mohawk Power Corp. 100% at 13.4¢,1,0.0,0.0,False
-36077,Otsego County,NY,11.73,18.36,-36.1,New York State Elec & Gas Corp 78% at 12.3¢; Niagara Mohawk Power Corp. 8% at 13.4¢; Delaware County Elec Coop Inc 7% at 7.5¢,4,14.0,0.0,False
-36079,Putnam County,NY,13.97,18.36,-23.9,New York State Elec & Gas Corp 72% at 12.3¢; Central Hudson Gas & Elec Corp 28% at 18.3¢,2,0.0,0.0,False
-36081,Queens County,NY,25.15,18.36,36.9,Consolidated Edison Co-NY Inc 78% at 26.3¢; Long Island Power Authority 22% at 21.2¢; North Shore Towers Apts Inc 0% at 27.5¢,2,0.0,0.0,False
-36083,Rensselaer County,NY,13.3,18.36,-27.6,Niagara Mohawk Power Corp. 91% at 13.4¢; New York State Elec & Gas Corp 9% at 12.3¢,2,0.0,0.0,False
+36077,Otsego County,NY,11.77,18.36,-35.9,New York State Elec & Gas Corp 82% at 12.3¢; Delaware County Elec Coop Inc 7% at 7.5¢; Niagara Mohawk Power Corp. 6% at 13.4¢,4,12.0,0.0,False
+36079,Putnam County,NY,13.41,18.36,-27.0,New York State Elec & Gas Corp 81% at 12.3¢; Central Hudson Gas & Elec Corp 19% at 18.3¢,2,0.0,0.0,False
+36081,Queens County,NY,24.83,18.36,35.2,Consolidated Edison Co-NY Inc 71% at 26.3¢; Long Island Power Authority 28% at 21.2¢; North Shore Towers Apts Inc 0% at 27.5¢,2,0.0,0.0,False
+36083,Rensselaer County,NY,13.26,18.36,-27.8,Niagara Mohawk Power Corp. 88% at 13.4¢; New York State Elec & Gas Corp 12% at 12.3¢,2,0.0,0.0,False
 36085,Richmond County,NY,26.26,18.36,43.0,Consolidated Edison Co-NY Inc 100% at 26.3¢,1,0.0,0.0,False
 36087,Rockland County,NY,19.58,18.36,6.6,Orange & Rockland Utils Inc 100% at 19.6¢,1,0.0,0.0,False
-36089,St. Lawrence County,NY,11.18,18.36,-39.1,Niagara Mohawk Power Corp. 73% at 13.4¢; Town of Massena - (NY) 27% at 5.1¢,2,0.0,0.0,False
-36091,Saratoga County,NY,13.29,18.36,-27.6,Niagara Mohawk Power Corp. 91% at 13.4¢; New York State Elec & Gas Corp 9% at 12.3¢,2,0.0,0.0,False
+36089,St. Lawrence County,NY,11.26,18.36,-38.7,Niagara Mohawk Power Corp. 74% at 13.4¢; Town of Massena - (NY) 26% at 5.1¢,2,0.0,0.0,False
+36091,Saratoga County,NY,13.25,18.36,-27.8,Niagara Mohawk Power Corp. 88% at 13.4¢; New York State Elec & Gas Corp 12% at 12.3¢,2,0.0,0.0,False
 36093,Schenectady County,NY,13.39,18.36,-27.1,Niagara Mohawk Power Corp. 100% at 13.4¢,1,0.0,0.0,False
-36095,Schoharie County,NY,12.34,18.36,-32.8,Niagara Mohawk Power Corp. 73% at 13.4¢; New York State Elec & Gas Corp 11% at 12.3¢; Village of Richmondville - (NY) 10% at 7.5¢,4,16.0,0.0,False
-36097,Schuyler County,NY,11.16,18.36,-39.2,"New York State Elec & Gas Corp 77% at 12.3¢; Village of Watkins Glen - (NY) 18% at 7.5¢; Steuben Rural Elec Coop, Inc 6% at 7.5¢",3,23.0,0.0,False
+36095,Schoharie County,NY,12.24,18.36,-33.3,Niagara Mohawk Power Corp. 68% at 13.4¢; New York State Elec & Gas Corp 16% at 12.3¢; Village of Richmondville - (NY) 9% at 7.5¢,4,17.0,0.0,False
+36097,Schuyler County,NY,11.25,18.36,-38.8,"New York State Elec & Gas Corp 78% at 12.3¢; Village of Watkins Glen - (NY) 17% at 7.5¢; Steuben Rural Elec Coop, Inc 5% at 7.5¢",3,22.0,0.0,False
 36099,Seneca County,NY,12.29,18.36,-33.1,New York State Elec & Gas Corp 100% at 12.3¢; Niagara Mohawk Power Corp. 0% at 13.4¢,1,0.0,0.0,False
-36101,Steuben County,NY,11.4,18.36,-37.9,"New York State Elec & Gas Corp 82% at 12.3¢; Bath Electric Gas & Water 12% at 7.5¢; Steuben Rural Elec Coop, Inc 6% at 7.5¢",3,18.0,0.0,False
+36101,Steuben County,NY,11.48,18.36,-37.5,"New York State Elec & Gas Corp 83% at 12.3¢; Bath Electric Gas & Water 12% at 7.5¢; Steuben Rural Elec Coop, Inc 5% at 7.5¢",3,17.0,0.0,False
 36103,Suffolk County,NY,21.16,18.36,15.2,Long Island Power Authority 99% at 21.2¢; Village of Greenport - (NY) 0% at 7.5¢; Fishers Island Utility Co Inc 0% at 30.3¢,1,0.0,0.0,False
-36105,Sullivan County,NY,15.23,18.36,-17.1,New York State Elec & Gas Corp 60% at 12.3¢; Orange & Rockland Utils Inc 40% at 19.6¢,2,0.0,0.0,False
-36107,Tioga County,NY,12.0,18.36,-34.6,New York State Elec & Gas Corp 85% at 12.3¢; Pennsylvania Electric Co 15% at 10.5¢,2,0.0,0.0,False
-36109,Tompkins County,NY,12.13,18.36,-34.0,New York State Elec & Gas Corp 97% at 12.3¢; Village of Groton - (NY) 3% at 7.5¢,2,3.0,0.0,False
-36111,Ulster County,NY,18.16,18.36,-1.1,Central Hudson Gas & Elec Corp 98% at 18.3¢; New York State Elec & Gas Corp 2% at 12.3¢,2,0.0,0.0,False
+36105,Sullivan County,NY,14.34,18.36,-21.9,New York State Elec & Gas Corp 72% at 12.3¢; Orange & Rockland Utils Inc 28% at 19.6¢,2,0.0,0.0,False
+36107,Tioga County,NY,12.01,18.36,-34.6,New York State Elec & Gas Corp 85% at 12.3¢; Pennsylvania Electric Co 15% at 10.5¢,2,0.0,0.0,False
+36109,Tompkins County,NY,12.13,18.36,-33.9,New York State Elec & Gas Corp 97% at 12.3¢; Village of Groton - (NY) 3% at 7.5¢,2,3.0,0.0,False
+36111,Ulster County,NY,18.08,18.36,-1.6,Central Hudson Gas & Elec Corp 96% at 18.3¢; New York State Elec & Gas Corp 4% at 12.3¢,2,0.0,0.0,False
 36113,Warren County,NY,13.39,18.36,-27.1,Niagara Mohawk Power Corp. 100% at 13.4¢,1,0.0,0.0,False
-36115,Washington County,NY,13.2,18.36,-28.1,Niagara Mohawk Power Corp. 83% at 13.4¢; New York State Elec & Gas Corp 17% at 12.3¢,2,0.0,0.0,False
-36117,Wayne County,NY,12.92,18.36,-29.7,Rochester Gas & Electric Corp 69% at 13.2¢; New York State Elec & Gas Corp 31% at 12.3¢; Niagara Mohawk Power Corp. 0% at 13.4¢,2,0.0,0.0,False
-36119,Westchester County,NY,17.57,18.36,-4.3,New York State Elec & Gas Corp 62% at 12.3¢; Consolidated Edison Co-NY Inc 38% at 26.3¢,2,0.0,0.0,False
-36121,Wyoming County,NY,11.28,18.36,-38.6,New York State Elec & Gas Corp 52% at 12.3¢; Village of Arcade - (NY) 18% at 7.5¢; Niagara Mohawk Power Corp. 16% at 13.4¢,6,26.0,0.0,False
-36123,Yates County,NY,11.0,18.36,-40.1,New York State Elec & Gas Corp 73% at 12.3¢; Village of Penn Yan - (NY) 27% at 7.5¢,2,27.0,0.0,False
+36115,Washington County,NY,13.13,18.36,-28.5,Niagara Mohawk Power Corp. 76% at 13.4¢; New York State Elec & Gas Corp 24% at 12.3¢,2,0.0,0.0,False
+36117,Wayne County,NY,12.81,18.36,-30.3,Rochester Gas & Electric Corp 57% at 13.2¢; New York State Elec & Gas Corp 43% at 12.3¢; Niagara Mohawk Power Corp. 0% at 13.4¢,2,0.0,0.0,False
+36119,Westchester County,NY,23.5,18.36,28.0,Consolidated Edison Co-NY Inc 80% at 26.3¢; New York State Elec & Gas Corp 20% at 12.3¢,2,0.0,0.0,False
+36121,Wyoming County,NY,11.32,18.36,-38.4,New York State Elec & Gas Corp 60% at 12.3¢; Village of Arcade - (NY) 17% at 7.5¢; Niagara Mohawk Power Corp. 13% at 13.4¢,6,24.0,0.0,False
+36123,Yates County,NY,11.05,18.36,-39.8,New York State Elec & Gas Corp 74% at 12.3¢; Village of Penn Yan - (NY) 26% at 7.5¢,2,26.0,0.0,False
 37001,Alamance County,NC,11.0,11.38,-3.4,"Duke Energy Progress - (NC) 49% at 11.5¢; Duke Energy Carolinas, LLC 49% at 10.4¢; Piedmont Electric Member Corp 1% at 13.9¢",2,0.0,0.0,False
 37003,Alexander County,NC,10.79,11.38,-5.2,"Duke Energy Carolinas, LLC 61% at 10.4¢; EnergyUnited Elec Member Corp 38% at 11.4¢; Blue Ridge Elec Member Corp - (NC) 0% at 12.9¢",2,0.0,0.0,False
 37005,Alleghany County,NC,12.86,11.38,13.0,Blue Ridge Elec Member Corp - (NC) 100% at 12.9¢,1,0.0,0.0,False
