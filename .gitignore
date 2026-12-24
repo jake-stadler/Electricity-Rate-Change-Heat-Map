@@ -1,5 +1,7 @@
 writing_sources/
 sources_tracker.xlsx
+# Personal Claude Code settings and the hook they run (local only)
+.claude/
 .idea/
 __pycache__/
 ~$*
